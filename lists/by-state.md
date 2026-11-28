@@ -203,7 +203,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-11-27 | [New Jersey: Growing Apprenticeship in Nontraditional Sectors Program 2027](https://us.fundsforngos.org/type-of-grantgrant/new-jersey-growing-apprenticeship-in-nontraditional-sectors-program-2027/) | New Jersey Department of Labor & Workforce Development | More than $1 million |
 | 2027-01-15 | [Impact100 Garden State Grant Program 2027 – New Jersey](https://us.fundsforngos.org/type-of-grantgrant/impact100-garden-state-grant-program-2027-new-jersey/) | Impact100 Garden State | $10,000 to $100,000 |
 
 ## New Mexico

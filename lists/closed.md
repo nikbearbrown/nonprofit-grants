@@ -4,6 +4,7 @@ Past deadlines. Many programs repeat every year.
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
+| Closed 2026-11-27 | [New Jersey: Growing Apprenticeship in Nontraditional Sectors Program 2027](https://us.fundsforngos.org/type-of-grantgrant/new-jersey-growing-apprenticeship-in-nontraditional-sectors-program-2027/) | New Jersey Department of Labor & Workforce Development | More than $1 million | New Jersey |
 | Closed 2026-11-24 | [Applications Open for Scale For ClimateTech Innovators Cohort 7 Grant Program – New York](https://us.fundsforngos.org/type-of-grantprogram/applications-open-for-scale-for-climatetech-innovators-cohort-7-grant-program-new-york/) | ClimateTech | Not Available | New York |
 | Closed 2026-11-23 | [2027 Arts Education Grant Program – New York](https://us.fundsforngos.org/type-of-grantgrant/2027-arts-education-grant-program-new-york/) | Lower Adirondack Regional Arts Council | Not Available | New York |
 | Closed 2026-11-20 | [Mozilla Foundation Human-Scale AI Incubator](https://www.impactopen.org/opportunities/mozilla-human-scale-ai-incubator) | Mozilla Foundation | Up to $500K over three years | - |
