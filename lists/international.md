@@ -8,6 +8,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 |---|---|---|
 | [10 Foundations That Fund Nigerian NGOs and What Each Looks for in a Partner](https://www.fundsforngos.org/how-to-apply/10-foundations-that-fund-nigerian-ngos-and-what-each-looks-for-in-a-partner/) |  |  |
 | [5 Education Funds to Research for Children Returning to School After Displacement](https://www.fundsforngos.org/how-to-apply/5-education-funds-to-research-for-children-returning-to-school-after-displacement/) |  |  |
+| [5 Foundations Funding NGOs That Work With Women’s Cooperatives in Morocco](https://www.fundsforngos.org/how-to-apply/5-foundations-funding-ngos-that-work-with-womens-cooperatives-in-morocco/) |  |  |
 | [7 Clauses African NGOs Should Review Before Signing a Subgrant Agreement](https://www.fundsforngos.org/how-to-apply/7-clauses-african-ngos-should-review-before-signing-a-subgrant-agreement/) |  |  |
 | [Advancing Patient-Centered Comparative Effectiveness Research (US)](https://www.fundsforngos.org/how-to-apply/advancing-patient-centered-comparative-effectiveness-research-us/) |  |  |
 | [Applications open for Age-Friendly Communities Grant (Canada)](https://www.fundsforngos.org/how-to-apply/applications-open-for-age-friendly-communities-grant-canada/) |  |  |
