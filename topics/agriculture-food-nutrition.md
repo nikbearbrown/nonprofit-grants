@@ -4,9 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-11-29 | [Agriculture in the Classroom Teacher Supplement Grants – Iowa](https://us.fundsforngos.org/type-of-grantgrant/agriculture-in-the-classroom-teacher-supplement-grants-iowa/) | Iowa Agriculture Literacy Foundation | […] The post Agriculture in the Classroom Teacher Supplement Grants – Iowa first appeared on fundsforNGOs - United States . | Iowa |
-| 2026-11-30 | [Apply now for Episcopal Health Foundation Grant Program – Texas](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-episcopal-health-foundation-grant-program-texas/) | Episcopal Health Foundation | Not Available | Texas |
-| 2026-11-30 | [Apply now for KWPB&S Green Schools Grant Program (Florida)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-kwpbs-green-schools-grant-program-florida/) | City of Winter Park | $1000 to $10,000 | Florida |
 | 2026-12-11 | [2026 Agriculture Leadership Grant Program (Maine)](https://us.fundsforngos.org/type-of-grantgrant/2026-agriculture-leadership-grant-program-maine/) | Maine Agriculture in the Classroom | Less than $1000 | Maine |
 | 2026-12-11 | [Maine: Statewide Agriculture Education Organization Grant Program](https://us.fundsforngos.org/type-of-grantgrant/maine-statewide-agriculture-education-organization-grant-program/) | Maine Agriculture in the Classroom | $1000 to $10,000 | Maine |
 | 2026-12-17 | [Apply now for Partners in Conservation Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-partners-in-conservation-grant-program-oregon/) | East Multnomah Soil and Water Conservation District | $10,000 to $100,000 | Oregon |
@@ -17,5 +14,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-01-10 | [Applications Open for Farm Grants (Georgia)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-farm-grants-georgia/) | Food Well Alliance | $10,000 to $100,000 | Georgia |
 | 2027-01-15 | [Applications Open for Community Grant Program (Arkansas)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-community-grant-program-arkansas/) | Arkansas Farm Bureau Foundation | $1000 to $10,000 | Arkansas |
 | 2027-01-15 | [Apply now for Community Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-grant-program-wisconsin/) | Eau Claire Community Foundation (ECCF) | $10,000 to $100,000 | Wisconsin |
+| 2027-01-31 | [Call for Applications for Ola Maui Nui Grant Program (Hawaii)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-ola-maui-nui-grant-program-hawaii/) | Maui United Way (MUW) | $10,000 to $100,000 | Hawaii |
 | 2027-02-05 | [Applications Open for Research Grant Program](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-research-grant-program/) | Nate’s Hives | $10,000 to $100,000 | All States |
 | Rolling or not stated | [Applications open for Grocery Rescue Program (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-grocery-rescue-program-illinois/) |  |  | - |

@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-11-30 | [Apply now for KWPB&S Green Schools Grant Program (Florida)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-kwpbs-green-schools-grant-program-florida/) | City of Winter Park | $1000 to $10,000 | Florida |
 | 2026-12-01 | [Maryland: Request for Applications for Promoting Health Equity and Expanding Health Care Access](https://us.fundsforngos.org/type-of-grantgrant/maryland-request-for-applications-for-promoting-health-equity-and-expanding-health-care-access/) | Community Health Resources Commission | $500,000 to $1 million | Maryland |
 | 2026-12-08 | [Submit Applications for Arts Alive Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-arts-alive-grant-program-new-york/) | ArtsWestchester | $1000 to $10,000 | New York |
 | 2027-01-06 | [Apply now for Community Fund (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-fund-massachusetts/) | Cambridge Community Foundation | Not Available | Massachusetts |

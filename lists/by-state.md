@@ -7,6 +7,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-02 | [Request for Applications for United Way of Calhoun County Grant Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-united-way-of-calhoun-county-grant-program-alabama/) | United Way of Calhoun County | Not Available |
+| 2027-01-29 | [Apply now for Community Trust Grants Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-trust-grants-program-alabama/) | Central Alabama Community Foundation | $1000 to $10,000 |
 | 2027-02-15 | [Call for Applications for Rural Grant Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-rural-grant-program-alabama/) | The Daniel Foundation of Alabama | Not Available |
 
 ## Arizona
@@ -15,6 +16,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2026-12-10 | [Neighborhood Block Watch Grant Program 2027 – Arizona](https://us.fundsforngos.org/type-of-grantgrant/neighborhood-block-watch-grant-program-2027-arizona/) | City of Phoenix | $10,000 to $100,000 |
 | 2026-12-14 | [Call for Applications for Non-Profit Grant & Banner Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-non-profit-grant-banner-program-arizona/) | Town of Queen Creek | Not Available |
+| 2027-01-08 | [Summer Youth Program Fund in Arizona](https://us.fundsforngos.org/type-of-grantgrant/summer-youth-program-fund-in-arizona/) | Arizona Community Foundation | $10,000 to $100,000 |
 | Rolling or not stated | [Apply now for CORE Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-core-grants-arizona/) | Community Foundation for Southern Arizona |  |
 
 ## Arkansas
@@ -50,7 +52,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-11-30 | [The Mohegan Challenge Grant Program 2026 (Connecticut)](https://us.fundsforngos.org/type-of-grantgrant/the-mohegan-challenge-grant-program-2026-connecticut/) | Mohegan Tribes | Not Available |
 | 2027-01-15 | [Call for Applications for Community Impact Grants – Connecticut](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-community-impact-grants-connecticut/) | Community Foundation of Eastern Connecticut | Not Available |
 
 ## Connecticut, New Jersey, New York
@@ -69,17 +70,21 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-11-30 | [Apply now for KWPB&S Green Schools Grant Program (Florida)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-kwpbs-green-schools-grant-program-florida/) | City of Winter Park | $1000 to $10,000 |
 | 2026-12-11 | [Submit Applications for Scientific Research Grants 2026 – Florida](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-scientific-research-grants-2026-florida/) | Florida Breast Cancer Foundation (FBCF) | $10,000 to $100,000 |
 | 2026-12-16 | [Community Development Block Grant Program in Florida](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-florida/) | City of Delray Beach | $10,000 to $100,000 |
+| 2027-01-08 | [Community Foundation Tampa Bay Grant Program – Florida](https://us.fundsforngos.org/type-of-grantgrant/community-foundation-tampa-bay-grant-program-florida/) | Community Foundation Tampa Bay | […] The post Community Foundation Tampa Bay Grant Program – Florida first appeared on fundsforNGOs - United States . |
 
 ## Georgia
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-11-30 | [Applications Open for Legacy of Love Scholarship 2026 (Georgia)](https://us.fundsforngos.org/type-of-grantscholarship/applications-open-for-legacy-of-love-scholarship-2026-georgia/) | Life Interrupted Foundation | Less than $1000 |
-| 2026-11-30 | [Call for Applications for Compassion in Crisis Grants (Georgia)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-compassion-in-crisis-grants-georgia/) | Life Interrupted Foundation | $1000 to $10,000 |
 | 2027-01-10 | [Applications Open for Farm Grants (Georgia)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-farm-grants-georgia/) | Food Well Alliance | $10,000 to $100,000 |
+
+## Hawaii
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2027-01-31 | [Call for Applications for Ola Maui Nui Grant Program (Hawaii)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-ola-maui-nui-grant-program-hawaii/) | Maui United Way (MUW) | $10,000 to $100,000 |
 
 ## Illinois
 
@@ -93,13 +98,14 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-01 | [Applications Open for Education Grants (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-education-grants-indiana/) | Steuben County Community Foundation | Not Available |
+| 2026-12-31 | [Submit Applications for AEI Youth Sports Fund (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-aei-youth-sports-fund-indiana/) | Heritage Fund – The Community Foundation of Bartholomew County | Not Available |
+| 2027-01-04 | [The Neighborhood Match Grant Program 2027- Indiana](https://us.fundsforngos.org/type-of-grantgrant/the-neighborhood-match-grant-program-2027-indiana/) | City of Noblesville | $1000 to $10,000 […] The post The Neighborhood Match Grant Program 2027- Indiana first appeared on fundsforNGOs - United States . |
 | 2027-09-07 | [Apply now for Moonshot Microgrants & Approved Programs (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-moonshot-microgrants-approved-programs-indiana/) | Hendricks County Community Foundation | $1000 to $10,000 |
 
 ## Iowa
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-11-29 | [Agriculture in the Classroom Teacher Supplement Grants – Iowa](https://us.fundsforngos.org/type-of-grantgrant/agriculture-in-the-classroom-teacher-supplement-grants-iowa/) | Iowa Agriculture Literacy Foundation | […] The post Agriculture in the Classroom Teacher Supplement Grants – Iowa first appeared on fundsforNGOs - United States . |
 | Rolling or not stated | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  |
 
 ## Iowa, Nebraska, South Dakota, Wyoming
@@ -167,8 +173,8 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-11-30 | [Apply now for Human Services Grant Program (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-human-services-grant-program-massachusetts/) | Town of Provincetown | Not Available |
 | 2027-01-06 | [Apply now for Community Fund (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-fund-massachusetts/) | Cambridge Community Foundation | Not Available |
+| 2027-01-15 | [Submit Applications for CDBG Grant Program 2027-2028(Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-cdbg-grant-program-2027-2028massachusetts/) | Town of Arlington | Not Available |
 | 2027-02-26 | [Equity Workforce Training Implementation Grants 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/equity-workforce-training-implementation-grants-2027-massachusetts/) | Massachusetts Clean Energy Technology Center (MassCEC) | $500,000 to $1 million |
 | Rolling or not stated | [Applications Open for Tourism Fund Grants (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-tourism-fund-grants-massachusetts/) | Town of Provincetown | Not Available |
 
@@ -177,6 +183,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-01-08 | [Submit Applications for Youth Fund – Michigan](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-youth-fund-michigan/) | Grand Rapids Community Foundation | $1000 to […] The post Submit Applications for Youth Fund – Michigan first appeared on fundsforNGOs - United States . |
+| 2027-01-29 | [Apply now for Greenville Youth Advisory Council Grants – Michigan](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-greenville-youth-advisory-council-grants-michigan/) | Greenville Area Community Foundation | Not Available |
 | 2027-02-14 | [Apply now for Michigan Baseball Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-michigan-baseball-foundation-grant-program/) | Michigan Baseball Foundation (MBF) | Not Available Grant […] The post Apply now for Michigan Baseball Foundation Grant Program first appeared on fundsforNGOs - United States . |
 
 ## Minnesota
@@ -222,6 +229,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2026-12-17 | [Applications Open for William F. Thiel Grants -New York](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-william-f-thiel-grants-new-york/) | Community Foundation for Greater Buffalo | Not Available |
 | 2027-01-15 | [Apply now for Capacity Building Project Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-capacity-building-project-program-new-york/) | University of Rochester Environmental Health Sciences Center (EHSC) | $1000 to $10,000 |
 | 2027-01-31 | [Call for Applications for DCLA Premier Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-dcla-premier-grants-new-york/) | Staten Island Arts | $1000 to $10,000 |
+| 2027-02-01 | [Apply now for Neighborhood Business Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-neighborhood-business-grant-program-new-york/) | Citizens Committee for New York City | $1000 to $10,000 |
 | 2027-02-01 | [Submit Applications for Community Leaders Grants in New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-leaders-grants-in-new-york/) | Citizens Committee for New York City | $1000 to $10,000 |
 | Rolling or not stated | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  |
 
@@ -304,7 +312,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-11-30 | [Apply now for Episcopal Health Foundation Grant Program – Texas](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-episcopal-health-foundation-grant-program-texas/) | Episcopal Health Foundation | Not Available |
 | 2026-12-31 | [Emergency Responder Health & Wellness Grant Program 2027 – Texas](https://us.fundsforngos.org/type-of-grantgrant/emergency-responder-health-wellness-grant-program-2027-texas/) | VFIS of Texas | $1000 to $10,000 Grant […] The post Emergency Responder Health & Wellness Grant Program 2027 – Texas first appeared on fundsforNGOs - United States . |
 | 2027-01-05 | [Applications Open for Student Art Scholarship (Texas)](https://us.fundsforngos.org/type-of-grantscholarship/applications-open-for-student-art-scholarship-texas/) | The Woodlands Arts Council (TWAC) | $1000 to $10,000 |
 | 2027-01-15 | [Applications Open for Quarterly Micro Grant Program (Texas)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-quarterly-micro-grant-program-texas/) | Texas Historical Foundation | $10,000 to $100,000 |

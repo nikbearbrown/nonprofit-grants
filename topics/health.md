@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-11-30 | [Apply now for Episcopal Health Foundation Grant Program – Texas](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-episcopal-health-foundation-grant-program-texas/) | Episcopal Health Foundation | Not Available | Texas |
 | 2026-12-01 | [Maryland: Request for Applications for Promoting Health Equity and Expanding Health Care Access](https://us.fundsforngos.org/type-of-grantgrant/maryland-request-for-applications-for-promoting-health-equity-and-expanding-health-care-access/) | Community Health Resources Commission | $500,000 to $1 million | Maryland |
 | 2026-12-01 | [Salem Community Foundation’s Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/salem-community-foundations-grant-program-ohio/) | Salem Community Foundation | Not Available | Ohio |
 | 2026-12-04 | [Request for Proposals for Strategic Priorities Grants Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-strategic-priorities-grants-program-new-york/) | United Way of Broome County | $10,000 to $100,000 | New York |
@@ -24,6 +23,8 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-01-15 | [Impact100 Garden State Grant Program 2027 – New Jersey](https://us.fundsforngos.org/type-of-grantgrant/impact100-garden-state-grant-program-2027-new-jersey/) | Impact100 Garden State | $10,000 to $100,000 | New Jersey |
 | 2027-01-15 | [Nemaha County STEP Foundation Grants (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/nemaha-county-step-foundation-grants-kansas/) | Nemaha County STEP Foundation | Not Available | Kansas |
 | 2027-01-18 | [Felix Martin Jr. Foundation Community Grants Program 2027 (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/felix-martin-jr-foundation-community-grants-program-2027-kentucky/) | Felix Martin Jr. Foundation | Not Available | Kentucky |
+| 2027-01-29 | [Apply now for Greenville Youth Advisory Council Grants – Michigan](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-greenville-youth-advisory-council-grants-michigan/) | Greenville Area Community Foundation | Not Available | Michigan |
+| 2027-01-31 | [Call for Applications for Ola Maui Nui Grant Program (Hawaii)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-ola-maui-nui-grant-program-hawaii/) | Maui United Way (MUW) | $10,000 to $100,000 | Hawaii |
 | 2027-01-31 | [PATH Mini Grant Program 2027 (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/path-mini-grant-program-2027-kentucky/) | Lexington-Fayette County Health Department | $1000 to $10,000 | Kentucky |
 | 2027-01-31 | [The Health Care Foundation Grant Program in Washington](https://us.fundsforngos.org/type-of-grantgrant/the-health-care-foundation-grant-program-in-washington/) | The Health Care Foundation | Not Available | Washington |
 | 2027-02-01 | [Submit Applications for Community Leaders Grants in New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-leaders-grants-in-new-york/) | Citizens Committee for New York City | $1000 to $10,000 | New York |

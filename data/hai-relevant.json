@@ -16,7 +16,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "curated"
  },
  {
@@ -36,7 +36,7 @@
   "verified": true,
   "url_verified": true,
   "first_seen": "2026-11-22",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "curated"
  },
  {
@@ -56,7 +56,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "curated"
  },
  {
@@ -84,7 +84,7 @@
   "url_verified": false,
   "relevant": true,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "lead"
  },
  {
@@ -110,7 +110,33 @@
   "url_verified": false,
   "relevant": true,
   "first_seen": "2026-11-09",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
+  "section": "lead"
+ },
+ {
+  "id": "6f2296998c8538e6",
+  "name": "Apply Now: £11.9 Million for Humanitarian Data and Responsible AI",
+  "funder": "",
+  "url": "https://www.ictworks.org/apply-now-11-9-million-for-humanitarian-data-and-responsible-ai/",
+  "source": "ictworks",
+  "deadline": null,
+  "amount_text": "",
+  "eligibility": "",
+  "state": "",
+  "summary": "",
+  "tags": [
+   "Funding",
+   "Relief",
+   "Data Driven Development",
+   "Humanitarian Relief",
+   "Responsible AI"
+  ],
+  "status": "unknown",
+  "verified": false,
+  "url_verified": false,
+  "relevant": true,
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01",
   "section": "lead"
  },
  {
@@ -136,7 +162,7 @@
   "url_verified": false,
   "relevant": true,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "lead"
  },
  {
@@ -156,7 +182,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "curated"
  },
  {
@@ -176,7 +202,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "curated"
  },
  {
@@ -196,7 +222,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "curated"
  },
  {
@@ -216,7 +242,7 @@
   "verified": false,
   "url_verified": true,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "curated"
  },
  {
@@ -236,7 +262,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "curated"
  },
  {
@@ -256,7 +282,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-11-29",
+  "last_seen": "2026-12-01",
   "section": "curated"
  },
  {

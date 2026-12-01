@@ -13,6 +13,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Advancing Patient-Centered Comparative Effectiveness Research (US)](https://www.fundsforngos.org/how-to-apply/advancing-patient-centered-comparative-effectiveness-research-us/) |  |  |
 | [Applications open for Age-Friendly Communities Grant (Canada)](https://www.fundsforngos.org/how-to-apply/applications-open-for-age-friendly-communities-grant-canada/) |  |  |
 | [Applications Open for Eat Right India Photography Contest (India)](https://www.fundsforngos.org/how-to-apply/applications-open-for-eat-right-india-photography-contest-india/) |  |  |
+| [Applications Open for Steno National Collaborative Grant (Denmark)](https://www.fundsforngos.org/how-to-apply/applications-open-for-steno-national-collaborative-grant-denmark/) |  |  |
 | [Apply for Celebrate Urban Birds Mini-Grants for Environmental Education](https://www.fundsforngos.org/how-to-apply/apply-for-celebrate-urban-birds-mini-grants-for-environmental-education/) |  |  |
 | [Apply for National Animal Disease Preparedness and Response State Preparedness Funding Program (United States)](https://www.fundsforngos.org/how-to-apply/apply-for-national-animal-disease-preparedness-and-response-state-preparedness-funding-program-united-states/) |  |  |
 | [Apply for Youth AI4SDGs Impact Challenge Grant in Asia-Pacific](https://www.fundsforngos.org/how-to-apply/apply-for-youth-ai4sdgs-impact-challenge-grant-in-asia-pacific/) |  |  |
@@ -22,6 +23,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Apply Now: Canada Fund for Local Initiatives – Solomon Islands](https://www.fundsforngos.org/how-to-apply/apply-now-canada-fund-for-local-initiatives-solomon-islands/) |  |  |
 | [Apply Now: Community Growing Fund for Mid Suffolk Communities (United Kingdom)](https://www.fundsforngos.org/how-to-apply/apply-now-community-growing-fund-for-mid-suffolk-communities-united-kingdom/) |  |  |
 | [Apply Now: Dare to Start Founder-Market Fit Program (Georgia)](https://www.fundsforngos.org/how-to-apply/apply-now-dare-to-start-founder-market-fit-program-georgia/) |  |  |
+| [Apply Now: Disaster Risk Reduction for Resilience Program](https://www.fundsforngos.org/how-to-apply/apply-now-disaster-risk-reduction-for-resilience-program/) |  |  |
 | [Apply Now: Te Mātāwai Investment Round for Māori Language Revitalisation (New Zealand)](https://www.fundsforngos.org/how-to-apply/apply-now-te-matawai-investment-round-for-maori-language-revitalisation-new-zealand/) |  |  |
 | [Broad Agency Announcement for Oceanic and Atmospheric Research (US)](https://www.fundsforngos.org/how-to-apply/broad-agency-announcement-for-oceanic-and-atmospheric-research-us/) |  |  |
 | [Call for Applications: ADG Community Grants Program (Australia)](https://www.fundsforngos.org/how-to-apply/call-for-applications-adg-community-grants-program-australia/) |  |  |
@@ -33,6 +35,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Call for Mediators: QUANTUM Program (India)](https://www.fundsforngos.org/how-to-apply/call-for-mediators-quantum-program-india/) |  |  |
 | [Call for Proposals: CBO Organisational Strengthening Program (South Africa)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-cbo-organisational-strengthening-program-south-africa/) |  |  |
 | [Call for Proposals: Foreign Qualification Recognition Funding (Canada)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-foreign-qualification-recognition-funding-canada/) |  |  |
+| [Call for Proposals: Tied Financial Donations for the Reconstruction (Syria)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-tied-financial-donations-for-the-reconstruction-syria/) |  |  |
 | [Call for Proposals: Women’s Economic Empowerment through Small Business Development (Albania)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-womens-economic-empowerment-through-small-business-development-albania/) |  |  |
 | [Call for Ukrainian Non-Profit Organisations to Join Future Humanitarian and Recovery Initiatives](https://www.fundsforngos.org/how-to-apply/call-for-ukrainian-non-profit-organisations-to-join-future-humanitarian-and-recovery-initiatives/) |  |  |
 | [Canada Fund for Local Initiatives – Vanuatu 2026](https://www.fundsforngos.org/how-to-apply/canada-fund-for-local-initiatives-vanuatu-2026/) |  |  |

@@ -4,8 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-11-30 | [Applications Open for Legacy of Love Scholarship 2026 (Georgia)](https://us.fundsforngos.org/type-of-grantscholarship/applications-open-for-legacy-of-love-scholarship-2026-georgia/) | Life Interrupted Foundation | Less than $1000 | Georgia |
-| 2026-11-30 | [Apply now for Human Services Grant Program (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-human-services-grant-program-massachusetts/) | Town of Provincetown | Not Available | Massachusetts |
 | 2026-12-01 | [Variety KC Ten Parks Project Grant Program in Missouri](https://us.fundsforngos.org/type-of-grantgrant/variety-kc-ten-parks-project-grant-program-in-missouri/) | Greater Kansas City Community Foundation | Not Available | Missouri |
 | 2026-12-02 | [Request for Applications for United Way of Calhoun County Grant Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-united-way-of-calhoun-county-grant-program-alabama/) | United Way of Calhoun County | Not Available | Alabama |
 | 2026-12-04 | [Applications Open for Bothin Foundation Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-bothin-foundation-grant-program-california/) | Bothin Foundation | $10,000 to $100,000 | California |
