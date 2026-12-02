@@ -7,6 +7,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [2027 Neighborhood Grant Program – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/2027-neighborhood-grant-program-south-dakota/) |  |  | - | not yet |
 | [Anthropic Claude Corps](https://www.impactopen.org/opportunities/anthropic-claude-corps) | Anthropic | Placed fellow plus $10K | - | not yet |
 | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  | New York | not yet |
+| [Applications Open for Community Development Large Grants – Illinois](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-community-development-large-grants-illinois/) | City of Chicago | More than $1 million | Illinois | not yet |
 | [Applications Open for CORE Grant Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-core-grant-program-arizona/) |  |  | - | not yet |
 | [Applications open for Grocery Rescue Program (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-grocery-rescue-program-illinois/) |  |  | - | not yet |
 | [Applications Open for Manufacturing 4.0 Grant Program (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-manufacturing-4-0-grant-program-maryland/) | Maryland Department of Commerce |  | Maryland | not yet |
@@ -22,12 +23,14 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Call for Applications for Hawthorn Foundation Scholarship Fund (Wyoming)](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-hawthorn-foundation-scholarship-fund-wyoming/) |  |  | - | not yet |
 | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  | Iowa | not yet |
 | [Clay County Community Foundation Grant Program – Iowa](https://us.fundsforngos.org/type-of-grantgrant/clay-county-community-foundation-grant-program-iowa/) |  |  | - | not yet |
+| [Creative Communities San Diego Grants 2028 (California)](https://us.fundsforngos.org/type-of-grantgrant/creative-communities-san-diego-grants-2028-california/) |  |  | - | not yet |
 | [Funds For Greater Green Bay Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/funds-for-greater-green-bay-grants-in-wisconsin/) | Greater Green Bay Community Foundation |  | Wisconsin | not yet |
 | [Google for Nonprofits (Cloud and AI credits)](https://grantedai.com/grants/google-for-nonprofits-cloud-ai-credits-google-org-google-cloud-b824e26f) | Google.org | Up to $2,000/yr Cloud credits | - | not yet |
 | [Grundy County Community Foundation Grant Program 2027 (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/grundy-county-community-foundation-grant-program-2027-iowa/) |  |  | - | not yet |
 | [Microsoft AI for Humanitarian Action](https://research.ubc.ca/microsoft-ai-humantiarian-action) | Microsoft | Not stated | - | not yet |
 | [Microsoft for Nonprofits (Azure credits)](https://nonprofit.microsoft.com/en-us/getting-started) | Microsoft | Up to $2,000/yr Azure credits, M365 licences | - | not yet |
 | [Mozilla Technology Fund](https://impactcatalyst.substack.com/p/us-grant-opportunities-tech-for-good) | Mozilla | Up to $50,000 | - | not yet |
+| [Ohio State Bar Foundation Grant Program for non profit organization](https://us.fundsforngos.org/type-of-grantgrant/ohio-state-bar-foundation-grant-program-for-non-profit-organization/) |  |  | - | not yet |
 | [Request for Applications for Corazón Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-corazon-grants-arizona/) |  |  | - | not yet |
 | [Request for Applications for Rural Health Grants – North Dakota](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-rural-health-grants-north-dakota/) |  |  | - | not yet |
 | [Request for Proposals Conservation Opportunity Fund 2027 (New Hampshire)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-conservation-opportunity-fund-2027-new-hampshire/) |  |  | - | not yet |

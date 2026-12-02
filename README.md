@@ -1,13 +1,13 @@
 # Nonprofit grants
 
 An open list of small grants, technology credits and fellowships that a nonprofit could apply for. It is
-not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-01.
+not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-02.
 
 Listings are leads, not endorsements or awards. Rows marked "not yet" come from aggregator sites: read the funder's own page before applying. Dates are sponsor deadlines as listed by the source. This list does not
 apply for anything on anyone's behalf.
 
-**124** open with a deadline · **37** rolling or no deadline stated · **59** international ·
-**5** leads from news sources · **27** closed (kept for next year's cycle).
+**119** open with a deadline · **40** rolling or no deadline stated · **65** international ·
+**5** leads from news sources · **34** closed (kept for next year's cycle).
 
 Humanitarians AI keeps its own shortlist in [hai-grants](https://github.com/nikbearbrown/hai-grants); the rows
 that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.json).
@@ -16,13 +16,6 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 | Deadline | Opportunity | Funder | Amount | Where | Checked |
 |---|---|---|---|---|---|
-| 2026-12-01 | [Applications Open for Education Grants (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-education-grants-indiana/) | Steuben County Community Foundation | Not Available | Indiana | not yet |
-| 2026-12-01 | [Applications Open for Emil Buehler Perpetual Trust Grant Program](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-emil-buehler-perpetual-trust-grant-program/) | Emil Buehler Perpetual Trust | Not Available | All States | not yet |
-| 2026-12-01 | [Downtown Arts Grant Program 2026 (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/downtown-arts-grant-program-2026-north-carolina/) | Creative Greensboro | $1000 to $10,000 | North Carolina | not yet |
-| 2026-12-01 | [Maryland: Request for Applications for Promoting Health Equity and Expanding Health Care Access](https://us.fundsforngos.org/type-of-grantgrant/maryland-request-for-applications-for-promoting-health-equity-and-expanding-health-care-access/) | Community Health Resources Commission | $500,000 to $1 million | Maryland | not yet |
-| 2026-12-01 | [Press Forward Matching Challenge Program – Washington](https://us.fundsforngos.org/type-of-grantprogram/press-forward-matching-challenge-program-washington/) | Whatcom Community Foundation | Less than $1000 | Washington | not yet |
-| 2026-12-01 | [Salem Community Foundation’s Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/salem-community-foundations-grant-program-ohio/) | Salem Community Foundation | Not Available | Ohio | not yet |
-| 2026-12-01 | [Variety KC Ten Parks Project Grant Program in Missouri](https://us.fundsforngos.org/type-of-grantgrant/variety-kc-ten-parks-project-grant-program-in-missouri/) | Greater Kansas City Community Foundation | Not Available | Missouri | not yet |
 | 2026-12-02 | [Request for Applications for United Way of Calhoun County Grant Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-united-way-of-calhoun-county-grant-program-alabama/) | United Way of Calhoun County | Not Available | Alabama | not yet |
 | 2026-12-03 | [Apply now for Small Things Big Impacts Fund (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-small-things-big-impacts-fund-new-york/) | Naturally Lewis | $1000 to $10,000 | New York | not yet |
 | 2026-12-03 | [Community Foundation of West Plains Affiliate Grantmaking Program 2027 – Missouri](https://us.fundsforngos.org/type-of-grantgrant/community-foundation-of-west-plains-affiliate-grantmaking-program-2027-missouri/) | Community Foundation of West Plains | $1000 to $10,000 | Missouri | not yet |
@@ -110,6 +103,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-01-22 | [Submit Applications for Historic Preservation Grant Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-historic-preservation-grant-program-washington/) | Snohomish County | $10,000 to $100,000 | Washington | not yet |
 | 2027-01-24 | [Cultural Arts Operating Support Grant Program in Washington](https://us.fundsforngos.org/type-of-grantgrant/cultural-arts-operating-support-grant-program-in-washington/) | City of Redmond | $1000 to $10,000 | Washington | not yet |
 | 2027-01-24 | [Submit Applications for Youth Philanthropy Project Grant (Washington)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-youth-philanthropy-project-grant-washington/) | Whatcom Community Foundation | $1000 to $10,000 | Washington | not yet |
+| 2027-01-25 | [NSF Research Experiences for Undergraduates (REU) Fellowship](https://us.fundsforngos.org/type-of-grantfellowship/nsf-research-experiences-for-undergraduates-reu-fellowship/) | MDI Biological Laboratory | Not Available | All States | not yet |
 | 2027-01-29 | [Applications Open for Jack Hazard Fellowships](https://us.fundsforngos.org/type-of-grantfellowship/applications-open-for-jack-hazard-fellowships/) | New Literary Project | $1000 to $10,000 | All States | not yet |
 | 2027-01-29 | [Apply now for Community Trust Grants Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-trust-grants-program-alabama/) | Central Alabama Community Foundation | $1000 to $10,000 | Alabama | not yet |
 | 2027-01-29 | [Apply now for Greenville Youth Advisory Council Grants – Michigan](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-greenville-youth-advisory-council-grants-michigan/) | Greenville Area Community Foundation | Not Available | Michigan | not yet |
@@ -131,6 +125,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-02-14 | [Apply now for Michigan Baseball Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-michigan-baseball-foundation-grant-program/) | Michigan Baseball Foundation (MBF) | Not Available Grant […] The post Apply now for Michigan Baseball Foundation Grant Program first appeared on fundsforNGOs - United States . | Michigan | not yet |
 | 2027-02-15 | [2027 Community Health Grant Program – North Carolina](https://us.fundsforngos.org/type-of-grantgrant/2027-community-health-grant-program-north-carolina/) | Healthy Charlotte Alliance | $10,000 to $100,000 | North Carolina | not yet |
 | 2027-02-15 | [Call for Applications for Rural Grant Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-rural-grant-program-alabama/) | The Daniel Foundation of Alabama | Not Available | Alabama | not yet |
+| 2027-02-16 | [Call for Applications for CDBG Small Grants (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-cdbg-small-grants-illinois/) | City of Chicago | $100,000 to $500,000 | Illinois | not yet |
 | 2027-02-19 | [Applications Open for Responsive Grants- Ohio](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-responsive-grants-ohio/) | Community Health Foundation | $1000 to $10,000 | Ohio | not yet |
 | 2027-02-26 | [EDA Build to Scale (FY2027)](https://www.eda.gov/funding/programs/build-to-scale) | U.S. Economic Development Administration | Emerging Path up to $1M over 36 months, Growth Path up to $7M over 48 months; about $145M, 30-40 awards; 1:1 match, cash or in-kind | - | funder page read |
 | 2027-02-26 | [Equity Workforce Training Implementation Grants 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/equity-workforce-training-implementation-grants-2027-massachusetts/) | Massachusetts Clean Energy Technology Center (MassCEC) | $500,000 to $1 million | Massachusetts | not yet |
@@ -143,12 +138,12 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 ## Browse another way
 
-- [Rolling or no deadline stated](lists/rolling.md) (37): credits, programs and calls with no posted date
+- [Rolling or no deadline stated](lists/rolling.md) (40): credits, programs and calls with no posted date
 - [By topic](topics/README.md): education, health, arts, technology and more
 - [By state](lists/by-state.md): where the funder or program is based, for state and local programs
-- [International](lists/international.md) (59): calls from outside the US; deadlines not parsed
+- [International](lists/international.md) (65): calls from outside the US; deadlines not parsed
 - [Leads from news sources](lists/leads.md) (5): articles about funding, not applications
-- [Closed](lists/closed.md) (27): past deadlines, useful for planning next cycle
+- [Closed](lists/closed.md) (34): past deadlines, useful for planning next cycle
 - [Funder locations](data/funder-locations.json): addresses and coordinates for named funders, collected by AI agents and all unreviewed
 - Raw data: [data/opportunities.json](data/opportunities.json), [data/opportunities.csv](data/opportunities.csv)
 

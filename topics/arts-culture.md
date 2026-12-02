@@ -4,8 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-01 | [Downtown Arts Grant Program 2026 (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/downtown-arts-grant-program-2026-north-carolina/) | Creative Greensboro | $1000 to $10,000 | North Carolina |
-| 2026-12-01 | [Salem Community Foundation’s Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/salem-community-foundations-grant-program-ohio/) | Salem Community Foundation | Not Available | Ohio |
 | 2026-12-04 | [Applications Open for Bothin Foundation Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-bothin-foundation-grant-program-california/) | Bothin Foundation | $10,000 to $100,000 | California |
 | 2026-12-08 | [Submit Applications for Arts Alive Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-arts-alive-grant-program-new-york/) | ArtsWestchester | $1000 to $10,000 | New York |
 | 2026-12-08 | [Submit Applications for Rauschenberg Dancer Emergency Grants](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-rauschenberg-dancer-emergency-grants/) | New York Foundation for the Arts (NYFA) | $1000 to $10,000 | All States |
@@ -30,6 +28,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Rolling or not stated | [Apply now for Arts Journalism Grants](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-journalism-grants/) | South Arts |  | Selected States |
 | Rolling or not stated | [Apply now for Arts Miles Program Grant Program (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-miles-program-grant-program-kentucky/) | Kentucky Arts Council | $1000 to […] The post Apply now for Arts Miles Program Grant Program (Kentucky) first appeared on fundsforNGOs - United States . | Kentucky |
 | Rolling or not stated | [Call for Applications for Capacity-Building Grants (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-capacity-building-grants-oklahoma/) |  |  | - |
+| Rolling or not stated | [Creative Communities San Diego Grants 2028 (California)](https://us.fundsforngos.org/type-of-grantgrant/creative-communities-san-diego-grants-2028-california/) |  |  | - |
 | Rolling or not stated | [Funds For Greater Green Bay Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/funds-for-greater-green-bay-grants-in-wisconsin/) | Greater Green Bay Community Foundation |  | Wisconsin |
 | Rolling or not stated | [Grundy County Community Foundation Grant Program 2027 (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/grundy-county-community-foundation-grant-program-2027-iowa/) |  |  | - |
 | Rolling or not stated | [Request for Proposals for Eliminating Health Disparities Initiative 2026 – Minnesota](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-eliminating-health-disparities-initiative-2026-minnesota/) |  |  | - |

@@ -16,7 +16,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "curated"
  },
  {
@@ -36,7 +36,7 @@
   "verified": true,
   "url_verified": true,
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "curated"
  },
  {
@@ -56,7 +56,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "curated"
  },
  {
@@ -84,19 +84,22 @@
   "url_verified": false,
   "relevant": true,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "lead"
  },
  {
-  "id": "28750d3f961dca04",
-  "name": "Apply Now: $40,000 to Build Open-Source Generative Solutions",
-  "funder": "",
-  "url": "https://www.ictworks.org/apply-now-40000-to-build-open-source-generative-solutions/",
-  "source": "ictworks",
-  "deadline": null,
   "amount_text": "",
+  "deadline": null,
   "eligibility": "",
+  "first_seen": "2026-11-09",
+  "funder": "",
+  "id": "28750d3f961dca04",
+  "last_seen": "2026-12-01",
+  "name": "Apply Now: $40,000 to Build Open-Source Generative Solutions",
+  "relevant": true,
+  "source": "ictworks",
   "state": "",
+  "status": "unknown",
   "summary": "",
   "tags": [
    "Funding",
@@ -105,12 +108,9 @@
    "Project Funding",
    "Seed Funding"
   ],
-  "status": "unknown",
-  "verified": false,
+  "url": "https://www.ictworks.org/apply-now-40000-to-build-open-source-generative-solutions/",
   "url_verified": false,
-  "relevant": true,
-  "first_seen": "2026-11-09",
-  "last_seen": "2026-12-01",
+  "verified": false,
   "section": "lead"
  },
  {
@@ -136,7 +136,7 @@
   "url_verified": false,
   "relevant": true,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "lead"
  },
  {
@@ -162,7 +162,7 @@
   "url_verified": false,
   "relevant": true,
   "first_seen": "2026-11-16",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "lead"
  },
  {
@@ -182,7 +182,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "curated"
  },
  {
@@ -202,7 +202,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "curated"
  },
  {
@@ -222,7 +222,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "curated"
  },
  {
@@ -242,7 +242,7 @@
   "verified": false,
   "url_verified": true,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "curated"
  },
  {
@@ -262,7 +262,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "curated"
  },
  {
@@ -282,7 +282,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-01",
+  "last_seen": "2026-12-02",
   "section": "curated"
  },
  {

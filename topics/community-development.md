@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-01 | [Downtown Arts Grant Program 2026 (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/downtown-arts-grant-program-2026-north-carolina/) | Creative Greensboro | $1000 to $10,000 | North Carolina |
 | 2026-12-02 | [Request for Applications for United Way of Calhoun County Grant Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-united-way-of-calhoun-county-grant-program-alabama/) | United Way of Calhoun County | Not Available | Alabama |
 | 2026-12-03 | [Apply now for Small Things Big Impacts Fund (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-small-things-big-impacts-fund-new-york/) | Naturally Lewis | $1000 to $10,000 | New York |
 | 2026-12-03 | [Community Foundation of West Plains Affiliate Grantmaking Program 2027 – Missouri](https://us.fundsforngos.org/type-of-grantgrant/community-foundation-of-west-plains-affiliate-grantmaking-program-2027-missouri/) | Community Foundation of West Plains | $1000 to $10,000 | Missouri |
@@ -67,6 +66,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-09-07 | [Apply now for Moonshot Microgrants & Approved Programs (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-moonshot-microgrants-approved-programs-indiana/) | Hendricks County Community Foundation | $1000 to $10,000 | Indiana |
 | Rolling or not stated | [2027 Neighborhood Grant Program – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/2027-neighborhood-grant-program-south-dakota/) |  |  | - |
 | Rolling or not stated | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  | New York |
+| Rolling or not stated | [Applications Open for Community Development Large Grants – Illinois](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-community-development-large-grants-illinois/) | City of Chicago | More than $1 million | Illinois |
 | Rolling or not stated | [Applications Open for CORE Grant Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-core-grant-program-arizona/) |  |  | - |
 | Rolling or not stated | [Applications open for Grocery Rescue Program (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-grocery-rescue-program-illinois/) |  |  | - |
 | Rolling or not stated | [Applications Open for Medi-Cal Capacity Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-medi-cal-capacity-grant-program-california/) |  |  | - |
@@ -75,7 +75,9 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Rolling or not stated | [Call for Applications for Grief Reach Grant Program 2026](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-grief-reach-grant-program-2026/) | National Alliance for Children’s Grief |  | All States |
 | Rolling or not stated | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  | Iowa |
 | Rolling or not stated | [Clay County Community Foundation Grant Program – Iowa](https://us.fundsforngos.org/type-of-grantgrant/clay-county-community-foundation-grant-program-iowa/) |  |  | - |
+| Rolling or not stated | [Creative Communities San Diego Grants 2028 (California)](https://us.fundsforngos.org/type-of-grantgrant/creative-communities-san-diego-grants-2028-california/) |  |  | - |
 | Rolling or not stated | [Grundy County Community Foundation Grant Program 2027 (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/grundy-county-community-foundation-grant-program-2027-iowa/) |  |  | - |
+| Rolling or not stated | [Ohio State Bar Foundation Grant Program for non profit organization](https://us.fundsforngos.org/type-of-grantgrant/ohio-state-bar-foundation-grant-program-for-non-profit-organization/) |  |  | - |
 | Rolling or not stated | [Request for Applications for Corazón Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-corazon-grants-arizona/) |  |  | - |
 | Rolling or not stated | [Request for Applications for Rural Health Grants – North Dakota](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-rural-health-grants-north-dakota/) |  |  | - |
 | Rolling or not stated | [Submit Applications for Community Resilience Fund (Indiana, Illinois)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-resilience-fund-indiana-illinois/) |  |  | - |

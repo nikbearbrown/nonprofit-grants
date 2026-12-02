@@ -4,9 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-01 | [Applications Open for Education Grants (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-education-grants-indiana/) | Steuben County Community Foundation | Not Available | Indiana |
-| 2026-12-01 | [Applications Open for Emil Buehler Perpetual Trust Grant Program](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-emil-buehler-perpetual-trust-grant-program/) | Emil Buehler Perpetual Trust | Not Available | All States |
-| 2026-12-01 | [Salem Community Foundation’s Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/salem-community-foundations-grant-program-ohio/) | Salem Community Foundation | Not Available | Ohio |
 | 2026-12-02 | [Request for Applications for United Way of Calhoun County Grant Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-united-way-of-calhoun-county-grant-program-alabama/) | United Way of Calhoun County | Not Available | Alabama |
 | 2026-12-03 | [Apply now for Small Things Big Impacts Fund (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-small-things-big-impacts-fund-new-york/) | Naturally Lewis | $1000 to $10,000 | New York |
 | 2026-12-04 | [Applications Open for Emerging Producers Program (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-emerging-producers-program-tennessee/) | River City Company | Not Available | Tennessee |
@@ -50,7 +47,9 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Rolling or not stated | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  | New York |
 | Rolling or not stated | [Applications Open for Responsible Gaming Grants Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-responsible-gaming-grants-program-colorado/) |  |  | - |
 | Rolling or not stated | [Call for Applications for Hawthorn Foundation Scholarship Fund (Wyoming)](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-hawthorn-foundation-scholarship-fund-wyoming/) |  |  | - |
+| Rolling or not stated | [Creative Communities San Diego Grants 2028 (California)](https://us.fundsforngos.org/type-of-grantgrant/creative-communities-san-diego-grants-2028-california/) |  |  | - |
 | Rolling or not stated | [Funds For Greater Green Bay Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/funds-for-greater-green-bay-grants-in-wisconsin/) | Greater Green Bay Community Foundation |  | Wisconsin |
+| Rolling or not stated | [Ohio State Bar Foundation Grant Program for non profit organization](https://us.fundsforngos.org/type-of-grantgrant/ohio-state-bar-foundation-grant-program-for-non-profit-organization/) |  |  | - |
 | Rolling or not stated | [Request for Applications for Rural Health Grants – North Dakota](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-rural-health-grants-north-dakota/) |  |  | - |
 | Rolling or not stated | [Request for Proposals Conservation Opportunity Fund 2027 (New Hampshire)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-conservation-opportunity-fund-2027-new-hampshire/) |  |  | - |
 | Rolling or not stated | [Submit Applications for Community Resilience Fund (Indiana, Illinois)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-resilience-fund-indiana-illinois/) |  |  | - |

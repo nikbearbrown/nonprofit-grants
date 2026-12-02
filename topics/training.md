@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-01 | [Applications Open for Education Grants (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-education-grants-indiana/) | Steuben County Community Foundation | Not Available | Indiana |
 | 2026-12-11 | [Teaching Health Center Graduate Medical Education Program 2026](https://us.fundsforngos.org/type-of-grantgrant/teaching-health-center-graduate-medical-education-program-2026/) | Health Resources and Services Administration (HRSA) | More than $1 million | All States |
 | 2026-12-16 | [Community Development Block Grant Program in Florida](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-florida/) | City of Delray Beach | $10,000 to $100,000 | Florida |
 | 2027-01-21 | [Apply now for William Penn Foundation Fund – Pennsylvania](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-william-penn-foundation-fund-pennsylvania/) | William Penn Foundation | Not Available | Pennsylvania |

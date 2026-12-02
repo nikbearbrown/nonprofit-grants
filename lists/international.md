@@ -15,6 +15,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Applications Open for Eat Right India Photography Contest (India)](https://www.fundsforngos.org/how-to-apply/applications-open-for-eat-right-india-photography-contest-india/) |  |  |
 | [Applications Open for Steno National Collaborative Grant (Denmark)](https://www.fundsforngos.org/how-to-apply/applications-open-for-steno-national-collaborative-grant-denmark/) |  |  |
 | [Apply for Celebrate Urban Birds Mini-Grants for Environmental Education](https://www.fundsforngos.org/how-to-apply/apply-for-celebrate-urban-birds-mini-grants-for-environmental-education/) |  |  |
+| [Apply for Jean Monnet Actions for Other Fields of Education and Training – Teacher Training](https://www.fundsforngos.org/how-to-apply/apply-for-jean-monnet-actions-for-other-fields-of-education-and-training-teacher-training/) |  |  |
 | [Apply for National Animal Disease Preparedness and Response State Preparedness Funding Program (United States)](https://www.fundsforngos.org/how-to-apply/apply-for-national-animal-disease-preparedness-and-response-state-preparedness-funding-program-united-states/) |  |  |
 | [Apply for Youth AI4SDGs Impact Challenge Grant in Asia-Pacific](https://www.fundsforngos.org/how-to-apply/apply-for-youth-ai4sdgs-impact-challenge-grant-in-asia-pacific/) |  |  |
 | [Apply now for Congestion Relief Competitive Grant Program (United States)](https://www.fundsforngos.org/how-to-apply/apply-now-for-congestion-relief-competitive-grant-program-united-states/) |  |  |
@@ -24,7 +25,9 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Apply Now: Community Growing Fund for Mid Suffolk Communities (United Kingdom)](https://www.fundsforngos.org/how-to-apply/apply-now-community-growing-fund-for-mid-suffolk-communities-united-kingdom/) |  |  |
 | [Apply Now: Dare to Start Founder-Market Fit Program (Georgia)](https://www.fundsforngos.org/how-to-apply/apply-now-dare-to-start-founder-market-fit-program-georgia/) |  |  |
 | [Apply Now: Disaster Risk Reduction for Resilience Program](https://www.fundsforngos.org/how-to-apply/apply-now-disaster-risk-reduction-for-resilience-program/) |  |  |
+| [Apply Now: Evaluation Fellowship Program (US)](https://www.fundsforngos.org/how-to-apply/apply-now-evaluation-fellowship-program-us/) |  |  |
 | [Apply Now: Te Mātāwai Investment Round for Māori Language Revitalisation (New Zealand)](https://www.fundsforngos.org/how-to-apply/apply-now-te-matawai-investment-round-for-maori-language-revitalisation-new-zealand/) |  |  |
+| [Bhumi Fellowship for Education Change Leaders (India)](https://www.fundsforngos.org/how-to-apply/bhumi-fellowship-for-education-change-leaders-india/) |  |  |
 | [Broad Agency Announcement for Oceanic and Atmospheric Research (US)](https://www.fundsforngos.org/how-to-apply/broad-agency-announcement-for-oceanic-and-atmospheric-research-us/) |  |  |
 | [Call for Applications: ADG Community Grants Program (Australia)](https://www.fundsforngos.org/how-to-apply/call-for-applications-adg-community-grants-program-australia/) |  |  |
 | [Call for Applications: AI and Digital Skills Program for CSOs (India)](https://www.fundsforngos.org/how-to-apply/call-for-applications-ai-and-digital-skills-program-for-csos-india/) |  |  |
@@ -45,18 +48,21 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Funding to Boost Plantation Establishment in Australia’s Forestry Industry](https://www.fundsforngos.org/how-to-apply/funding-to-boost-plantation-establishment-in-australias-forestry-industry/) |  |  |
 | [George Town Festival Call for Program Proposals](https://www.fundsforngos.org/how-to-apply/george-town-festival-call-for-program-proposals/) |  |  |
 | [JDS Scholarships for Public Sector Officers (Sri Lanka)](https://www.fundsforngos.org/how-to-apply/jds-scholarships-for-public-sector-officers-sri-lanka/) |  |  |
+| [NOFO: Jean Monnet Network on external policy EU-Canada](https://www.fundsforngos.org/how-to-apply/nofo-jean-monnet-network-on-external-policy-eu-canada/) |  |  |
 | [Nominations open for IWT Challenge Fund Main Grants (United Kingdom)](https://www.fundsforngos.org/how-to-apply/nominations-open-for-iwt-challenge-fund-main-grants-united-kingdom/) |  |  |
 | [Nominations Open for Land and Soil Management Award](https://www.fundsforngos.org/how-to-apply/nominations-open-for-land-and-soil-management-award/) |  |  |
 | [Open Call for ESA Φ-LAB Grand Marathon](https://www.fundsforngos.org/how-to-apply/open-call-for-esa-%cf%86-lab-grand-marathon/) |  |  |
 | [Open Call: Canada Fund for Local Initiatives – Papua New Guinea](https://www.fundsforngos.org/how-to-apply/open-call-canada-fund-for-local-initiatives-papua-new-guinea/) |  |  |
 | [Open Call: Constitution Day Quiz for Indian Citizens](https://www.fundsforngos.org/how-to-apply/open-call-constitution-day-quiz-for-indian-citizens/) |  |  |
 | [Open Call: Contemporary Use of Crafts (Netherlands)](https://www.fundsforngos.org/how-to-apply/open-call-contemporary-use-of-crafts-netherlands/) |  |  |
+| [Open Call: Gambling Harms Research and Innovation Partnerships: Phase Two (United Kingdom)](https://www.fundsforngos.org/how-to-apply/open-call-gambling-harms-research-and-innovation-partnerships-phase-two-united-kingdom/) |  |  |
 | [Open Call: Knight Science Journalism Academic-Year Fellowship Program](https://www.fundsforngos.org/how-to-apply/open-call-knight-science-journalism-academic-year-fellowship-program/) |  |  |
 | [Request for Applications: Vilcek Foundation Grants (United States)](https://www.fundsforngos.org/how-to-apply/request-for-applications-vilcek-foundation-grants-united-states/) |  |  |
 | [RFAs: Circular Industry Support Program for Egyptian SMEs](https://www.fundsforngos.org/how-to-apply/rfas-circular-industry-support-program-for-egyptian-smes/) |  |  |
 | [RFAs: College and Community Social Innovation Fund Grant (Canada)](https://www.fundsforngos.org/how-to-apply/rfas-college-and-community-social-innovation-fund-grant-canada/) |  |  |
 | [RFAs: GROW Project Business Plan Competition Grant (Uganda)](https://www.fundsforngos.org/how-to-apply/rfas-grow-project-business-plan-competition-grant-uganda/) |  |  |
 | [RFAs: International Community Access to Child Health Grant](https://www.fundsforngos.org/how-to-apply/rfas-international-community-access-to-child-health-grant/) |  |  |
+| [RFAs: Jean Monnet Network on Internal Policy – The Role of Education and Culture for Integration and Cooperation](https://www.fundsforngos.org/how-to-apply/rfas-jean-monnet-network-on-internal-policy-the-role-of-education-and-culture-for-integration-and-cooperation/) |  |  |
 | [Submissions Open for Grant Writing and Resource Mobilisation Consultancy (Kenya)](https://www.fundsforngos.org/how-to-apply/submissions-open-for-grant-writing-and-resource-mobilisation-consultancy-kenya/) |  |  |
 | [Submit Applications for Artist in the Community Scheme (Ireland)](https://www.fundsforngos.org/how-to-apply/submit-applications-for-artist-in-the-community-scheme-ireland/) |  |  |
 | [Submit Applications for Hong Kong PhD Fellowship Scheme](https://www.fundsforngos.org/how-to-apply/submit-applications-for-hong-kong-phd-fellowship-scheme/) |  |  |

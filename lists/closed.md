@@ -4,6 +4,13 @@ Past deadlines. Many programs repeat every year.
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
+| Closed 2026-12-01 | [Maryland: Request for Applications for Promoting Health Equity and Expanding Health Care Access](https://us.fundsforngos.org/type-of-grantgrant/maryland-request-for-applications-for-promoting-health-equity-and-expanding-health-care-access/) | Community Health Resources Commission | $500,000 to $1 million | Maryland |
+| Closed 2026-12-01 | [Variety KC Ten Parks Project Grant Program in Missouri](https://us.fundsforngos.org/type-of-grantgrant/variety-kc-ten-parks-project-grant-program-in-missouri/) | Greater Kansas City Community Foundation | Not Available | Missouri |
+| Closed 2026-12-01 | [Salem Community Foundation’s Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/salem-community-foundations-grant-program-ohio/) | Salem Community Foundation | Not Available | Ohio |
+| Closed 2026-12-01 | [Applications Open for Emil Buehler Perpetual Trust Grant Program](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-emil-buehler-perpetual-trust-grant-program/) | Emil Buehler Perpetual Trust | Not Available | All States |
+| Closed 2026-12-01 | [Applications Open for Education Grants (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-education-grants-indiana/) | Steuben County Community Foundation | Not Available | Indiana |
+| Closed 2026-12-01 | [Press Forward Matching Challenge Program – Washington](https://us.fundsforngos.org/type-of-grantprogram/press-forward-matching-challenge-program-washington/) | Whatcom Community Foundation | Less than $1000 | Washington |
+| Closed 2026-12-01 | [Downtown Arts Grant Program 2026 (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/downtown-arts-grant-program-2026-north-carolina/) | Creative Greensboro | $1000 to $10,000 | North Carolina |
 | Closed 2026-11-30 | [Apply now for Episcopal Health Foundation Grant Program – Texas](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-episcopal-health-foundation-grant-program-texas/) | Episcopal Health Foundation | Not Available | Texas |
 | Closed 2026-11-30 | [Apply now for KWPB&S Green Schools Grant Program (Florida)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-kwpbs-green-schools-grant-program-florida/) | City of Winter Park | $1000 to $10,000 | Florida |
 | Closed 2026-11-30 | [The Mohegan Challenge Grant Program 2026 (Connecticut)](https://us.fundsforngos.org/type-of-grantgrant/the-mohegan-challenge-grant-program-2026-connecticut/) | Mohegan Tribes | Not Available | Connecticut |
