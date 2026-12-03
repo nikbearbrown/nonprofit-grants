@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-02 | [Request for Applications for United Way of Calhoun County Grant Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-united-way-of-calhoun-county-grant-program-alabama/) | United Way of Calhoun County | Not Available | Alabama |
 | 2026-12-04 | [Applications Open for Bothin Foundation Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-bothin-foundation-grant-program-california/) | Bothin Foundation | $10,000 to $100,000 | California |
 | 2026-12-06 | [2026-2027 Community Grants Program (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/2026-2027-community-grants-program-virginia/) | Junior League of Northern Virginia | $1000 to $10,000 | Virginia |
 | 2026-12-10 | [Request for Applications for Community Grants (Rhode Island)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-community-grants-rhode-island/) | City of Newport | Not Available | Rhode Island |

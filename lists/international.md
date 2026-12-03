@@ -14,9 +14,11 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Applications open for Age-Friendly Communities Grant (Canada)](https://www.fundsforngos.org/how-to-apply/applications-open-for-age-friendly-communities-grant-canada/) |  |  |
 | [Applications Open for Eat Right India Photography Contest (India)](https://www.fundsforngos.org/how-to-apply/applications-open-for-eat-right-india-photography-contest-india/) |  |  |
 | [Applications Open for Steno National Collaborative Grant (Denmark)](https://www.fundsforngos.org/how-to-apply/applications-open-for-steno-national-collaborative-grant-denmark/) |  |  |
+| [Apply for Annual Activity and New Initiative Culture Grant Programs (Canada)](https://www.fundsforngos.org/how-to-apply/apply-for-annual-activity-and-new-initiative-culture-grant-programs-canada/) |  |  |
 | [Apply for Celebrate Urban Birds Mini-Grants for Environmental Education](https://www.fundsforngos.org/how-to-apply/apply-for-celebrate-urban-birds-mini-grants-for-environmental-education/) |  |  |
 | [Apply for Jean Monnet Actions for Other Fields of Education and Training – Teacher Training](https://www.fundsforngos.org/how-to-apply/apply-for-jean-monnet-actions-for-other-fields-of-education-and-training-teacher-training/) |  |  |
 | [Apply for National Animal Disease Preparedness and Response State Preparedness Funding Program (United States)](https://www.fundsforngos.org/how-to-apply/apply-for-national-animal-disease-preparedness-and-response-state-preparedness-funding-program-united-states/) |  |  |
+| [Apply for New Initiative Grant for Regina Community Initiatives (Canada)](https://www.fundsforngos.org/how-to-apply/apply-for-new-initiative-grant-for-regina-community-initiatives-canada/) |  |  |
 | [Apply for Youth AI4SDGs Impact Challenge Grant in Asia-Pacific](https://www.fundsforngos.org/how-to-apply/apply-for-youth-ai4sdgs-impact-challenge-grant-in-asia-pacific/) |  |  |
 | [Apply now for Congestion Relief Competitive Grant Program (United States)](https://www.fundsforngos.org/how-to-apply/apply-now-for-congestion-relief-competitive-grant-program-united-states/) |  |  |
 | [Apply now for RESTORE Act Direct Component – Non-Construction Activities (United States)](https://www.fundsforngos.org/how-to-apply/apply-now-for-restore-act-direct-component-non-construction-activities-united-states/) |  |  |
@@ -42,6 +44,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Call for Proposals: Women’s Economic Empowerment through Small Business Development (Albania)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-womens-economic-empowerment-through-small-business-development-albania/) |  |  |
 | [Call for Ukrainian Non-Profit Organisations to Join Future Humanitarian and Recovery Initiatives](https://www.fundsforngos.org/how-to-apply/call-for-ukrainian-non-profit-organisations-to-join-future-humanitarian-and-recovery-initiatives/) |  |  |
 | [Canada Fund for Local Initiatives – Vanuatu 2026](https://www.fundsforngos.org/how-to-apply/canada-fund-for-local-initiatives-vanuatu-2026/) |  |  |
+| [CFAs: Severn Waste Services Community Action Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/cfas-severn-waste-services-community-action-fund-united-kingdom/) |  |  |
 | [CFPs: Skills Training and Employment/Business Support Pathways in the Northern Cape (South Africa)](https://www.fundsforngos.org/how-to-apply/cfps-skills-training-and-employment-business-support-pathways-in-the-northern-cape-south-africa/) |  |  |
 | [City of Edmonton Music Prize for Edmonton Artists (Canada)](https://www.fundsforngos.org/how-to-apply/city-of-edmonton-music-prize-for-edmonton-artists-canada/) |  |  |
 | [Funding for Women-Led Startups Developing Innovative Women’s Health Solutions (India)](https://www.fundsforngos.org/how-to-apply/funding-for-women-led-startups-developing-innovative-womens-health-solutions-india/) |  |  |

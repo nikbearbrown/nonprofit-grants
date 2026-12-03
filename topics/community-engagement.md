@@ -5,6 +5,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
 | 2026-12-08 | [Submit Applications for Arts Alive Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-arts-alive-grant-program-new-york/) | ArtsWestchester | $1000 to $10,000 | New York |
+| 2026-12-18 | [Applications open for Artist Laureate Program 2027 (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-artist-laureate-program-2027-missouri/) | City of Columbia | $1000 to $10,000 | Missouri |
 | 2027-01-06 | [Apply now for Community Fund (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-fund-massachusetts/) | Cambridge Community Foundation | Not Available | Massachusetts |
 | 2027-01-08 | [Request for Applications for Arts Project Support Grants (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-arts-project-support-grants-tennessee/) | Tennessee Arts Commission | $10,000 to $100,000 | Tennessee |
 | 2027-01-13 | [Call for Applications for Creative Forces Grant Program](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-creative-forces-grant-program/) | Mid-America Arts Alliance | $10,000 to $100,000 Grant […] The post Call for Applications for Creative Forces Grant Program first appeared on fundsforNGOs - United States . | All States |

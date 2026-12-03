@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-02 | [Request for Applications for United Way of Calhoun County Grant Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-united-way-of-calhoun-county-grant-program-alabama/) | United Way of Calhoun County | Not Available | Alabama |
 | 2026-12-04 | [Apply now for Community Impact Partnership Grants (Louisiana)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-impact-partnership-grants-louisiana/) | United Way of Southwest Louisiana | Not Available Grant […] The post Apply now for Community Impact Partnership Grants (Louisiana) first appeared on fundsforNGOs - United States . | Louisiana |
 | 2026-12-04 | [Request for Proposals for Strategic Priorities Grants Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-strategic-priorities-grants-program-new-york/) | United Way of Broome County | $10,000 to $100,000 | New York |
 | 2026-12-04 | [Submit Applications for Community Development Block Grants – New Mexico](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-development-block-grants-new-mexico/) | City of Albuquerque | More than $1 million | New Mexico |

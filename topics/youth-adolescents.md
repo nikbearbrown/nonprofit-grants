@@ -4,8 +4,10 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
+| 2026-12-13 | [Apply now for Horizon Education Grant Program – South Carolina](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-horizon-education-grant-program-south-carolina/) | Arras Foundation | $1000 to $10,000 | South Carolina |
 | 2026-12-14 | [Altoona Curve Charities Grant Program (Pennsylvania and Maryland)](https://us.fundsforngos.org/type-of-grantgrant/altoona-curve-charities-grant-program-pennsylvania-and-maryland/) | Altoona Curve Charities | $1000 to $10,000 | Maryland, Pennsylvania |
 | 2026-12-16 | [Community Development Block Grant Program in Florida](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-florida/) | City of Delray Beach | $10,000 to $100,000 | Florida |
+| 2026-12-31 | [Call for Applications for County Grant Program 2026 – Texas](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-county-grant-program-2026-texas/) | Texas 4-H Foundation | Not Available | Texas |
 | 2026-12-31 | [Submit Applications for AEI Youth Sports Fund (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-aei-youth-sports-fund-indiana/) | Heritage Fund – The Community Foundation of Bartholomew County | Not Available | Indiana |
 | 2027-01-08 | [Submit Applications for Youth Fund – Michigan](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-youth-fund-michigan/) | Grand Rapids Community Foundation | $1000 to […] The post Submit Applications for Youth Fund – Michigan first appeared on fundsforNGOs - United States . | Michigan |
 | 2027-01-15 | [Call for Applications for Community Impact Grants – Connecticut](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-community-impact-grants-connecticut/) | Community Foundation of Eastern Connecticut | Not Available | Connecticut |
