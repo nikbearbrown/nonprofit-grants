@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-03 | [Apply now for Small Things Big Impacts Fund (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-small-things-big-impacts-fund-new-york/) | Naturally Lewis | $1000 to $10,000 | New York |
 | 2026-12-15 | [Hiring Our Heroes’ Small Business Grant Program](https://us.fundsforngos.org/type-of-grantgrant/hiring-our-heroes-small-business-grant-program/) | Hiring Our Heroes | $10,000 to $100,000 | All States |
 | 2026-12-31 | [2027-2028 Community Impact Grant Program (South Dakota)](https://us.fundsforngos.org/type-of-grantgrant/2027-2028-community-impact-grant-program-south-dakota/) | United Way of the Black Hills | $10,000 to $100,000 | South Dakota |
 | 2027-01-10 | [Applications Open for Farm Grants (Georgia)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-farm-grants-georgia/) | Food Well Alliance | $10,000 to $100,000 | Georgia |

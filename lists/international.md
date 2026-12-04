@@ -40,6 +40,8 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Call for Mediators: QUANTUM Program (India)](https://www.fundsforngos.org/how-to-apply/call-for-mediators-quantum-program-india/) |  |  |
 | [Call for Proposals: CBO Organisational Strengthening Program (South Africa)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-cbo-organisational-strengthening-program-south-africa/) |  |  |
 | [Call for Proposals: Foreign Qualification Recognition Funding (Canada)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-foreign-qualification-recognition-funding-canada/) |  |  |
+| [Call for Proposals: Science Communication Professional Grants](https://www.fundsforngos.org/how-to-apply/call-for-proposals-science-communication-professional-grants/) |  |  |
+| [Call for Proposals: Strengthening Civil Society Engagement, Advocacy and Women’s Rights Movement Building under SIARP 2.0](https://www.fundsforngos.org/how-to-apply/call-for-proposals-strengthening-civil-society-engagement-advocacy-and-womens-rights-movement-building-under-siarp-2-0/) |  |  |
 | [Call for Proposals: Tied Financial Donations for the Reconstruction (Syria)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-tied-financial-donations-for-the-reconstruction-syria/) |  |  |
 | [Call for Proposals: Women’s Economic Empowerment through Small Business Development (Albania)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-womens-economic-empowerment-through-small-business-development-albania/) |  |  |
 | [Call for Ukrainian Non-Profit Organisations to Join Future Humanitarian and Recovery Initiatives](https://www.fundsforngos.org/how-to-apply/call-for-ukrainian-non-profit-organisations-to-join-future-humanitarian-and-recovery-initiatives/) |  |  |
@@ -50,6 +52,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Funding for Women-Led Startups Developing Innovative Women’s Health Solutions (India)](https://www.fundsforngos.org/how-to-apply/funding-for-women-led-startups-developing-innovative-womens-health-solutions-india/) |  |  |
 | [Funding to Boost Plantation Establishment in Australia’s Forestry Industry](https://www.fundsforngos.org/how-to-apply/funding-to-boost-plantation-establishment-in-australias-forestry-industry/) |  |  |
 | [George Town Festival Call for Program Proposals](https://www.fundsforngos.org/how-to-apply/george-town-festival-call-for-program-proposals/) |  |  |
+| [IJ4EU Grants for Cross-Border Investigative Journalism in Europe](https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe/) |  |  |
 | [JDS Scholarships for Public Sector Officers (Sri Lanka)](https://www.fundsforngos.org/how-to-apply/jds-scholarships-for-public-sector-officers-sri-lanka/) |  |  |
 | [NOFO: Jean Monnet Network on external policy EU-Canada](https://www.fundsforngos.org/how-to-apply/nofo-jean-monnet-network-on-external-policy-eu-canada/) |  |  |
 | [Nominations open for IWT Challenge Fund Main Grants (United Kingdom)](https://www.fundsforngos.org/how-to-apply/nominations-open-for-iwt-challenge-fund-main-grants-united-kingdom/) |  |  |

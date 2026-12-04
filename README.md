@@ -1,13 +1,13 @@
 # Nonprofit grants
 
 An open list of small grants, technology credits and fellowships that a nonprofit could apply for. It is
-not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-03.
+not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-04.
 
 Listings are leads, not endorsements or awards. Rows marked "not yet" come from aggregator sites: read the funder's own page before applying. Dates are sponsor deadlines as listed by the source. This list does not
 apply for anything on anyone's behalf.
 
-**127** open with a deadline · **41** rolling or no deadline stated · **68** international ·
-**5** leads from news sources · **35** closed (kept for next year's cycle).
+**128** open with a deadline · **42** rolling or no deadline stated · **71** international ·
+**5** leads from news sources · **37** closed (kept for next year's cycle).
 
 Humanitarians AI keeps its own shortlist in [hai-grants](https://github.com/nikbearbrown/hai-grants); the rows
 that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.json).
@@ -16,8 +16,6 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 | Deadline | Opportunity | Funder | Amount | Where | Checked |
 |---|---|---|---|---|---|
-| 2026-12-03 | [Apply now for Small Things Big Impacts Fund (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-small-things-big-impacts-fund-new-york/) | Naturally Lewis | $1000 to $10,000 | New York | not yet |
-| 2026-12-03 | [Community Foundation of West Plains Affiliate Grantmaking Program 2027 – Missouri](https://us.fundsforngos.org/type-of-grantgrant/community-foundation-of-west-plains-affiliate-grantmaking-program-2027-missouri/) | Community Foundation of West Plains | $1000 to $10,000 | Missouri | not yet |
 | 2026-12-04 | [Applications Open for Bothin Foundation Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-bothin-foundation-grant-program-california/) | Bothin Foundation | $10,000 to $100,000 | California | not yet |
 | 2026-12-04 | [Applications Open for Emerging Producers Program (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-emerging-producers-program-tennessee/) | River City Company | Not Available | Tennessee | not yet |
 | 2026-12-04 | [Applications Open for Farm to Stay Grant Program](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-farm-to-stay-grant-program/) | American Farmland Trust | $1000 to $10,000 | All States | not yet |
@@ -48,6 +46,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2026-12-15 | [Applications Open for Senior Programs of Santa Barbara Grants – California](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-senior-programs-of-santa-barbara-grants-california/) | Santa Barbara Foundation | Not Available | California | not yet |
 | 2026-12-15 | [Call for Applications for Baltimore Women’s Giving Circle in Maryland](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-baltimore-womens-giving-circle-in-maryland/) | Baltimore Community Foundation | $10,000 to $100,000 | Maryland | not yet |
 | 2026-12-15 | [Hiring Our Heroes’ Small Business Grant Program](https://us.fundsforngos.org/type-of-grantgrant/hiring-our-heroes-small-business-grant-program/) | Hiring Our Heroes | $10,000 to $100,000 | All States | not yet |
+| 2026-12-15 | [Pete & Mary Hughes Impact Fund for Mini-Grants in Kansas](https://us.fundsforngos.org/type-of-grantgrant/pete-mary-hughes-impact-fund-for-mini-grants-in-kansas/) | Parsons Area Community Foundation | $1000 to $10,000 | Kansas City: Parsons | not yet |
 | 2026-12-15 | [Submit Applications for Community Grants – Oregon](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-grants-oregon/) | Oregon Community Foundation | Not Available | Oregon | not yet |
 | 2026-12-15 | [Submit Applications for Vernon L. Odom Fund – Ohio](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vernon-l-odom-fund-ohio/) | Akron Community Foundation | Not Available | Ohio | not yet |
 | 2026-12-15 | [Submit Applications for Youth Engagement in Philanthropy Grants (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-youth-engagement-in-philanthropy-grants-illinois/) | DeKalb County Community Foundation | $1000 to $10,000 | Illinois | not yet |
@@ -69,6 +68,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2026-12-31 | [Omidyar Network Tech Journalism Fund](https://onehundrednights.com/article/ai-grants-nonprofits-2026/) | Omidyar Network | $5,000-$25,000 | - | not yet |
 | 2026-12-31 | [Submit Applications for AEI Youth Sports Fund (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-aei-youth-sports-fund-indiana/) | Heritage Fund – The Community Foundation of Bartholomew County | Not Available | Indiana | not yet |
 | 2026-12-31 | [Submit Applications for Tourism Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-tourism-grant-program-oregon/) | City of Roseburg | $1000 to $10,000 | Oregon | not yet |
+| 2027-01-01 | [Arts Investment Fund Grant Program 2027 – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/arts-investment-fund-grant-program-2027-south-dakota/) | Rapid City Arts Council | Not Available | South Dakota City: Rapid City | not yet |
 | 2027-01-04 | [The Neighborhood Match Grant Program 2027- Indiana](https://us.fundsforngos.org/type-of-grantgrant/the-neighborhood-match-grant-program-2027-indiana/) | City of Noblesville | $1000 to $10,000 […] The post The Neighborhood Match Grant Program 2027- Indiana first appeared on fundsforNGOs - United States . | Indiana | not yet |
 | 2027-01-05 | [Applications Open for Student Art Scholarship (Texas)](https://us.fundsforngos.org/type-of-grantscholarship/applications-open-for-student-art-scholarship-texas/) | The Woodlands Arts Council (TWAC) | $1000 to $10,000 | Texas | not yet |
 | 2027-01-06 | [Apply now for Community Fund (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-fund-massachusetts/) | Cambridge Community Foundation | Not Available | Massachusetts | not yet |
@@ -106,6 +106,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-01-18 | [Felix Martin Jr. Foundation Community Grants Program 2027 (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/felix-martin-jr-foundation-community-grants-program-2027-kentucky/) | Felix Martin Jr. Foundation | Not Available | Kentucky | not yet |
 | 2027-01-20 | [Florida: Women’s Giving Alliance Grant Program](https://us.fundsforngos.org/type-of-grantgrant/florida-womens-giving-alliance-grant-program/) | Women’s Giving Alliance | $100,000 to $500,000 | Florida | not yet |
 | 2027-01-21 | [Apply now for William Penn Foundation Fund – Pennsylvania](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-william-penn-foundation-fund-pennsylvania/) | William Penn Foundation | Not Available | Pennsylvania | not yet |
+| 2027-01-22 | [Innovation Ecosystem Program 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/innovation-ecosystem-program-2027-massachusetts/) | Massachusetts Clean Energy Technology Center | $500,000 to $1 million […] The post Innovation Ecosystem Program 2027 (Massachusetts) first appeared on fundsforNGOs - United States . | Massachusetts | not yet |
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available | California | not yet |
 | 2027-01-22 | [Submit Applications for Historic Preservation Grant Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-historic-preservation-grant-program-washington/) | Snohomish County | $10,000 to $100,000 | Washington | not yet |
 | 2027-01-24 | [Cultural Arts Operating Support Grant Program in Washington](https://us.fundsforngos.org/type-of-grantgrant/cultural-arts-operating-support-grant-program-in-washington/) | City of Redmond | $1000 to $10,000 | Washington | not yet |
@@ -146,12 +147,12 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 ## Browse another way
 
-- [Rolling or no deadline stated](lists/rolling.md) (41): credits, programs and calls with no posted date
+- [Rolling or no deadline stated](lists/rolling.md) (42): credits, programs and calls with no posted date
 - [By topic](topics/README.md): education, health, arts, technology and more
 - [By state](lists/by-state.md): where the funder or program is based, for state and local programs
-- [International](lists/international.md) (68): calls from outside the US; deadlines not parsed
+- [International](lists/international.md) (71): calls from outside the US; deadlines not parsed
 - [Leads from news sources](lists/leads.md) (5): articles about funding, not applications
-- [Closed](lists/closed.md) (35): past deadlines, useful for planning next cycle
+- [Closed](lists/closed.md) (37): past deadlines, useful for planning next cycle
 - [Funder locations](data/funder-locations.json): addresses and coordinates for named funders, collected by AI agents and all unreviewed
 - Raw data: [data/opportunities.json](data/opportunities.json), [data/opportunities.csv](data/opportunities.csv)
 

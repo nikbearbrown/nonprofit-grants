@@ -4,6 +4,8 @@ Past deadlines. Many programs repeat every year.
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
+| Closed 2026-12-03 | [Community Foundation of West Plains Affiliate Grantmaking Program 2027 – Missouri](https://us.fundsforngos.org/type-of-grantgrant/community-foundation-of-west-plains-affiliate-grantmaking-program-2027-missouri/) | Community Foundation of West Plains | $1000 to $10,000 | Missouri |
+| Closed 2026-12-03 | [Apply now for Small Things Big Impacts Fund (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-small-things-big-impacts-fund-new-york/) | Naturally Lewis | $1000 to $10,000 | New York |
 | Closed 2026-12-02 | [Request for Applications for United Way of Calhoun County Grant Program (Alabama)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-united-way-of-calhoun-county-grant-program-alabama/) | United Way of Calhoun County | Not Available | Alabama |
 | Closed 2026-12-01 | [Maryland: Request for Applications for Promoting Health Equity and Expanding Health Care Access](https://us.fundsforngos.org/type-of-grantgrant/maryland-request-for-applications-for-promoting-health-equity-and-expanding-health-care-access/) | Community Health Resources Commission | $500,000 to $1 million | Maryland |
 | Closed 2026-12-01 | [Variety KC Ten Parks Project Grant Program in Missouri](https://us.fundsforngos.org/type-of-grantgrant/variety-kc-ten-parks-project-grant-program-in-missouri/) | Greater Kansas City Community Foundation | Not Available | Missouri |

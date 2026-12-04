@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-03 | [Apply now for Small Things Big Impacts Fund (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-small-things-big-impacts-fund-new-york/) | Naturally Lewis | $1000 to $10,000 | New York |
 | 2026-12-04 | [Request for Proposal for Philadelphia Food Justice Initiative in Pennsylvania](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposal-for-philadelphia-food-justice-initiative-in-pennsylvania/) | Reinvestment Fund | $10,000 to $100,000 Grant […] The post Request for Proposal for Philadelphia Food Justice Initiative in Pennsylvania first appeared on fundsforNGOs - United States . | Pennsylvania |
 | 2026-12-10 | [Neighborhood Block Watch Grant Program 2027 – Arizona](https://us.fundsforngos.org/type-of-grantgrant/neighborhood-block-watch-grant-program-2027-arizona/) | City of Phoenix | $10,000 to $100,000 | Arizona |
 | 2026-12-11 | [Southeast New England Program Innovative Restoration Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/southeast-new-england-program-innovative-restoration-grants-2026/) | Environmental Protection Agency (EPA) | More than $1 million | Maine, Massachusetts, New Hampshire, Rhode Island, Vermont |

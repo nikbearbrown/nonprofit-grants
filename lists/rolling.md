@@ -32,6 +32,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Microsoft for Nonprofits (Azure credits)](https://nonprofit.microsoft.com/en-us/getting-started) | Microsoft | Up to $2,000/yr Azure credits, M365 licences | - | not yet |
 | [Mozilla Technology Fund](https://impactcatalyst.substack.com/p/us-grant-opportunities-tech-for-good) | Mozilla | Up to $50,000 | - | not yet |
 | [Ohio State Bar Foundation Grant Program for non profit organization](https://us.fundsforngos.org/type-of-grantgrant/ohio-state-bar-foundation-grant-program-for-non-profit-organization/) |  |  | - | not yet |
+| [Poetry Society of America announces Four Quartets Prize](https://us.fundsforngos.org/type-of-grantawards-and-prizes/poetry-society-of-america-announces-four-quartets-prize/) | Poetry Society of America |  | All States | not yet |
 | [Request for Applications for Corazón Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-corazon-grants-arizona/) |  |  | - | not yet |
 | [Request for Applications for Rural Health Grants – North Dakota](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-rural-health-grants-north-dakota/) |  |  | - | not yet |
 | [Request for Proposals Conservation Opportunity Fund 2027 (New Hampshire)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-conservation-opportunity-fund-2027-new-hampshire/) |  |  | - | not yet |
