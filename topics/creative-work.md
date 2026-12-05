@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-04 | [Applications Open for Emerging Producers Program (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-emerging-producers-program-tennessee/) | River City Company | Not Available | Tennessee |
 | 2026-12-08 | [Submit Applications for Arts Alive Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-arts-alive-grant-program-new-york/) | ArtsWestchester | $1000 to $10,000 | New York |
 | 2026-12-18 | [Applications open for Artist Laureate Program 2027 (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-artist-laureate-program-2027-missouri/) | City of Columbia | $1000 to $10,000 | Missouri |
 | 2027-01-08 | [Apply now for Creative Placemaking Grant Program (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-creative-placemaking-grant-program-tennessee/) | Tennessee Arts Commission | $10,000 to $100,000 | Tennessee |
@@ -18,4 +17,5 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-03-10 | [Submit Applications for Flash Grants (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-flash-grants-north-carolina/) | North Carolina Biotechnology Center | $10,000 to $100,000 | North Carolina |
 | Rolling or not stated | [Apply now for Arts Journalism Grants](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-journalism-grants/) | South Arts |  | Selected States |
 | Rolling or not stated | [Creative Communities San Diego Grants 2028 (California)](https://us.fundsforngos.org/type-of-grantgrant/creative-communities-san-diego-grants-2028-california/) |  |  | - |
+| Rolling or not stated | [Robert E. Lucas Memorial Fund 2027 – Ohio](https://us.fundsforngos.org/type-of-grantgrant/robert-e-lucas-memorial-fund-2027-ohio/) | Clinton County Foundation | $1000 to $10,000 | Ohio |
 | Rolling or not stated | [Submit Applications for Vision Arts Grant Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vision-arts-grant-program-oklahoma/) | City of Tulsa |  | Oklahoma |

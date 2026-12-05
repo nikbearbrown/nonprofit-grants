@@ -12,4 +12,5 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-01-31 | [The Health Care Foundation Grant Program in Washington](https://us.fundsforngos.org/type-of-grantgrant/the-health-care-foundation-grant-program-in-washington/) | The Health Care Foundation | Not Available | Washington |
 | 2027-02-19 | [Applications Open for Responsive Grants- Ohio](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-responsive-grants-ohio/) | Community Health Foundation | $1000 to $10,000 | Ohio |
 | Rolling or not stated | [Request for Applications for Corazón Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-corazon-grants-arizona/) |  |  | - |
+| Rolling or not stated | [Robert E. Lucas Memorial Fund 2027 – Ohio](https://us.fundsforngos.org/type-of-grantgrant/robert-e-lucas-memorial-fund-2027-ohio/) | Clinton County Foundation | $1000 to $10,000 | Ohio |
 | Rolling or not stated | [Submit Applications for SisterFund (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-sisterfund-virginia/) |  |  | - |

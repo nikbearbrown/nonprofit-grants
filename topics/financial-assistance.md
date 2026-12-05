@@ -4,9 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-04 | [Apply now for Community Impact Partnership Grants (Louisiana)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-impact-partnership-grants-louisiana/) | United Way of Southwest Louisiana | Not Available Grant […] The post Apply now for Community Impact Partnership Grants (Louisiana) first appeared on fundsforNGOs - United States . | Louisiana |
-| 2026-12-04 | [Request for Proposals for Strategic Priorities Grants Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-strategic-priorities-grants-program-new-york/) | United Way of Broome County | $10,000 to $100,000 | New York |
-| 2026-12-04 | [Submit Applications for Community Development Block Grants – New Mexico](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-development-block-grants-new-mexico/) | City of Albuquerque | More than $1 million | New Mexico |
 | 2026-12-08 | [Submit Applications for Rauschenberg Dancer Emergency Grants](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-rauschenberg-dancer-emergency-grants/) | New York Foundation for the Arts (NYFA) | $1000 to $10,000 | All States |
 | 2026-12-09 | [Call for Applications for Undergraduate Transfer Scholarship](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-undergraduate-transfer-scholarship/) | Jack Kent Cooke Foundation | Not Available | All States |
 | 2026-12-15 | [Pete & Mary Hughes Impact Fund for Mini-Grants in Kansas](https://us.fundsforngos.org/type-of-grantgrant/pete-mary-hughes-impact-fund-for-mini-grants-in-kansas/) | Parsons Area Community Foundation | $1000 to $10,000 | Kansas City: Parsons |

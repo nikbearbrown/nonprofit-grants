@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-04 | [Submit Applications for Community Development Block Grants – New Mexico](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-development-block-grants-new-mexico/) | City of Albuquerque | More than $1 million | New Mexico |
 | 2026-12-06 | [2026-2027 Community Grants Program (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/2026-2027-community-grants-program-virginia/) | Junior League of Northern Virginia | $1000 to $10,000 | Virginia |
 | 2026-12-11 | [Apply now for Emergency Relief Fund (Minnesota)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-emergency-relief-fund-minnesota/) | Metropolitan Regional Arts Council | Less than […] The post Apply now for Emergency Relief Fund (Minnesota) first appeared on fundsforNGOs - United States . | Minnesota |
 | 2026-12-11 | [Submit Applications for Community Grants (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-grants-virginia/) | Williamsburg Community Foundation | Not Available | Virginia |

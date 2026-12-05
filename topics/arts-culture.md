@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-04 | [Applications Open for Bothin Foundation Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-bothin-foundation-grant-program-california/) | Bothin Foundation | $10,000 to $100,000 | California |
 | 2026-12-08 | [Submit Applications for Arts Alive Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-arts-alive-grant-program-new-york/) | ArtsWestchester | $1000 to $10,000 | New York |
 | 2026-12-08 | [Submit Applications for Rauschenberg Dancer Emergency Grants](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-rauschenberg-dancer-emergency-grants/) | New York Foundation for the Arts (NYFA) | $1000 to $10,000 | All States |
 | 2026-12-10 | [Request for Applications for Community Grants (Rhode Island)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-community-grants-rhode-island/) | City of Newport | Not Available | Rhode Island |

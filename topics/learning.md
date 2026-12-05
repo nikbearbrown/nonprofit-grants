@@ -4,8 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-04 | [Applications Open for Bothin Foundation Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-bothin-foundation-grant-program-california/) | Bothin Foundation | $10,000 to $100,000 | California |
-| 2026-12-04 | [Applications Open for Emerging Producers Program (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-emerging-producers-program-tennessee/) | River City Company | Not Available | Tennessee |
 | 2026-12-11 | [Submit Applications for Community Grants (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-grants-virginia/) | Williamsburg Community Foundation | Not Available | Virginia |
 | 2026-12-13 | [Apply now for Horizon Education Grant Program – South Carolina](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-horizon-education-grant-program-south-carolina/) | Arras Foundation | $1000 to $10,000 | South Carolina |
 | 2027-01-08 | [Apply now for Arts Education Project Support Grant (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-education-project-support-grant-tennessee/) | Tennessee Arts Commission | $10,000 to $100,000 Grant […] The post Apply now for Arts Education Project Support Grant (Tennessee) first appeared on fundsforNGOs - United States . | Tennessee |

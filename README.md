@@ -1,13 +1,13 @@
 # Nonprofit grants
 
 An open list of small grants, technology credits and fellowships that a nonprofit could apply for. It is
-not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-04.
+not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-05.
 
 Listings are leads, not endorsements or awards. Rows marked "not yet" come from aggregator sites: read the funder's own page before applying. Dates are sponsor deadlines as listed by the source. This list does not
 apply for anything on anyone's behalf.
 
-**128** open with a deadline · **42** rolling or no deadline stated · **71** international ·
-**5** leads from news sources · **37** closed (kept for next year's cycle).
+**120** open with a deadline · **48** rolling or no deadline stated · **71** international ·
+**5** leads from news sources · **45** closed (kept for next year's cycle).
 
 Humanitarians AI keeps its own shortlist in [hai-grants](https://github.com/nikbearbrown/hai-grants); the rows
 that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.json).
@@ -16,14 +16,6 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 | Deadline | Opportunity | Funder | Amount | Where | Checked |
 |---|---|---|---|---|---|
-| 2026-12-04 | [Applications Open for Bothin Foundation Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-bothin-foundation-grant-program-california/) | Bothin Foundation | $10,000 to $100,000 | California | not yet |
-| 2026-12-04 | [Applications Open for Emerging Producers Program (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-emerging-producers-program-tennessee/) | River City Company | Not Available | Tennessee | not yet |
-| 2026-12-04 | [Applications Open for Farm to Stay Grant Program](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-farm-to-stay-grant-program/) | American Farmland Trust | $1000 to $10,000 | All States | not yet |
-| 2026-12-04 | [Apply now for Community Impact Partnership Grants (Louisiana)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-impact-partnership-grants-louisiana/) | United Way of Southwest Louisiana | Not Available Grant […] The post Apply now for Community Impact Partnership Grants (Louisiana) first appeared on fundsforNGOs - United States . | Louisiana | not yet |
-| 2026-12-04 | [Grant-in-Aid Grant for Nonprofit Organizations 2026 (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/grant-in-aid-grant-for-nonprofit-organizations-2026-delaware/) | Office of the Controller General | Not Available | Delaware | not yet |
-| 2026-12-04 | [Request for Proposal for Philadelphia Food Justice Initiative in Pennsylvania](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposal-for-philadelphia-food-justice-initiative-in-pennsylvania/) | Reinvestment Fund | $10,000 to $100,000 Grant […] The post Request for Proposal for Philadelphia Food Justice Initiative in Pennsylvania first appeared on fundsforNGOs - United States . | Pennsylvania | not yet |
-| 2026-12-04 | [Request for Proposals for Strategic Priorities Grants Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-strategic-priorities-grants-program-new-york/) | United Way of Broome County | $10,000 to $100,000 | New York | not yet |
-| 2026-12-04 | [Submit Applications for Community Development Block Grants – New Mexico](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-development-block-grants-new-mexico/) | City of Albuquerque | More than $1 million | New Mexico | not yet |
 | 2026-12-06 | [2026-2027 Community Grants Program (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/2026-2027-community-grants-program-virginia/) | Junior League of Northern Virginia | $1000 to $10,000 | Virginia | not yet |
 | 2026-12-08 | [Postconviction Testing of DNA Evidence Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/postconviction-testing-of-dna-evidence-grants-2026/) | Bureau of Justice Assistance (BJA) | More than $1 million | All States | not yet |
 | 2026-12-08 | [Submit Applications for Arts Alive Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-arts-alive-grant-program-new-york/) | ArtsWestchester | $1000 to $10,000 | New York | not yet |
@@ -147,12 +139,12 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 ## Browse another way
 
-- [Rolling or no deadline stated](lists/rolling.md) (42): credits, programs and calls with no posted date
+- [Rolling or no deadline stated](lists/rolling.md) (48): credits, programs and calls with no posted date
 - [By topic](topics/README.md): education, health, arts, technology and more
 - [By state](lists/by-state.md): where the funder or program is based, for state and local programs
 - [International](lists/international.md) (71): calls from outside the US; deadlines not parsed
 - [Leads from news sources](lists/leads.md) (5): articles about funding, not applications
-- [Closed](lists/closed.md) (37): past deadlines, useful for planning next cycle
+- [Closed](lists/closed.md) (45): past deadlines, useful for planning next cycle
 - [Funder locations](data/funder-locations.json): addresses and coordinates for named funders, collected by AI agents and all unreviewed
 - Raw data: [data/opportunities.json](data/opportunities.json), [data/opportunities.csv](data/opportunities.csv)
 

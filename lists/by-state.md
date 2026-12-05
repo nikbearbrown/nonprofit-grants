@@ -28,7 +28,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-04 | [Applications Open for Bothin Foundation Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-bothin-foundation-grant-program-california/) | Bothin Foundation | $10,000 to $100,000 |
 | 2026-12-10 | [Community Environmental Enhancement Grants (CEEG) – California](https://us.fundsforngos.org/type-of-grantgrant/community-environmental-enhancement-grants-ceeg-california/) | City of Thousand Oaks | $1000 to $10,000 |
 | 2026-12-15 | [Applications Open for Senior Programs of Santa Barbara Grants – California](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-senior-programs-of-santa-barbara-grants-california/) | Santa Barbara Foundation | Not Available |
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available |
@@ -59,11 +58,13 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2026-12-31 | [Apply now for Stardust Fertility Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-stardust-fertility-foundation-grant-program/) | Stardust Fertility Foundation | $10,000 to $100,000 |
 
-## Delaware
+## County: All Counties
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-04 | [Grant-in-Aid Grant for Nonprofit Organizations 2026 (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/grant-in-aid-grant-for-nonprofit-organizations-2026-delaware/) | Office of the Controller General | Not Available |
+| Rolling or not stated | [Call for Applications for Environmental Mini-Grants Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-environmental-mini-grants-program-washington/) | City of Shoreline | $1000 to $10,000 |
+| Rolling or not stated | [Laurel Race Course Impact Fund Grants 2028 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/laurel-race-course-impact-fund-grants-2028-maryland/) | Arundel Community Development Services (ACDS) | $10,000 to $100,000 |
+| Rolling or not stated | [Virginia: External Agency Grant Program](https://us.fundsforngos.org/type-of-grantgrant/virginia-external-agency-grant-program/) | City of Roanoke | $100,000 to $500,000 |
 
 ## Florida
 
@@ -123,6 +124,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2027-01-15 | [Apply now for Underprivileged Children Fund (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-underprivileged-children-fund-kansas/) | Nemaha County STEP Foundation | Not Available |
 | 2027-01-15 | [Nemaha County STEP Foundation Grants (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/nemaha-county-step-foundation-grants-kansas/) | Nemaha County STEP Foundation | Not Available |
+| Rolling or not stated | [Solomon Valley Community Foundation Grant Program in Kansas](https://us.fundsforngos.org/type-of-grantgrant/solomon-valley-community-foundation-grant-program-in-kansas/) | Solomon Valley Community Foundation | Not Available |
 
 ## Kansas City: Parsons
 
@@ -137,12 +139,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-18 | [Felix Martin Jr. Foundation Community Grants Program 2027 (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/felix-martin-jr-foundation-community-grants-program-2027-kentucky/) | Felix Martin Jr. Foundation | Not Available |
 | 2027-01-31 | [PATH Mini Grant Program 2027 (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/path-mini-grant-program-2027-kentucky/) | Lexington-Fayette County Health Department | $1000 to $10,000 |
 | Rolling or not stated | [Apply now for Arts Miles Program Grant Program (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-miles-program-grant-program-kentucky/) | Kentucky Arts Council | $1000 to […] The post Apply now for Arts Miles Program Grant Program (Kentucky) first appeared on fundsforNGOs - United States . |
-
-## Louisiana
-
-| Deadline | Opportunity | Funder | Amount |
-|---|---|---|---|
-| 2026-12-04 | [Apply now for Community Impact Partnership Grants (Louisiana)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-impact-partnership-grants-louisiana/) | United Way of Southwest Louisiana | Not Available Grant […] The post Apply now for Community Impact Partnership Grants (Louisiana) first appeared on fundsforNGOs - United States . |
 
 ## Maine
 
@@ -222,17 +218,10 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2027-01-15 | [Impact100 Garden State Grant Program 2027 – New Jersey](https://us.fundsforngos.org/type-of-grantgrant/impact100-garden-state-grant-program-2027-new-jersey/) | Impact100 Garden State | $10,000 to $100,000 |
 
-## New Mexico
-
-| Deadline | Opportunity | Funder | Amount |
-|---|---|---|---|
-| 2026-12-04 | [Submit Applications for Community Development Block Grants – New Mexico](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-development-block-grants-new-mexico/) | City of Albuquerque | More than $1 million |
-
 ## New York
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-04 | [Request for Proposals for Strategic Priorities Grants Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-strategic-priorities-grants-program-new-york/) | United Way of Broome County | $10,000 to $100,000 |
 | 2026-12-08 | [Submit Applications for Arts Alive Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-arts-alive-grant-program-new-york/) | ArtsWestchester | $1000 to $10,000 |
 | 2026-12-17 | [Applications Open for William F. Thiel Grants -New York](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-william-f-thiel-grants-new-york/) | Community Foundation for Greater Buffalo | Not Available |
 | 2027-01-15 | [Apply now for Capacity Building Project Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-capacity-building-project-program-new-york/) | University of Rochester Environmental Health Sciences Center (EHSC) | $1000 to $10,000 |
@@ -258,6 +247,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2026-12-15 | [Submit Applications for Vernon L. Odom Fund – Ohio](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vernon-l-odom-fund-ohio/) | Akron Community Foundation | Not Available |
 | 2027-02-19 | [Applications Open for Responsive Grants- Ohio](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-responsive-grants-ohio/) | Community Health Foundation | $1000 to $10,000 |
+| Rolling or not stated | [Robert E. Lucas Memorial Fund 2027 – Ohio](https://us.fundsforngos.org/type-of-grantgrant/robert-e-lucas-memorial-fund-2027-ohio/) | Clinton County Foundation | $1000 to $10,000 |
 
 ## Oklahoma
 
@@ -278,9 +268,9 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-04 | [Request for Proposal for Philadelphia Food Justice Initiative in Pennsylvania](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposal-for-philadelphia-food-justice-initiative-in-pennsylvania/) | Reinvestment Fund | $10,000 to $100,000 Grant […] The post Request for Proposal for Philadelphia Food Justice Initiative in Pennsylvania first appeared on fundsforNGOs - United States . |
 | 2027-01-15 | [Submit Applications for Community Development Block Grant Program (Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-development-block-grant-program-pennsylvania/) | York County Planning Commission | Not Available |
 | 2027-01-21 | [Apply now for William Penn Foundation Fund – Pennsylvania](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-william-penn-foundation-fund-pennsylvania/) | William Penn Foundation | Not Available |
+| Rolling or not stated | [Applications open for Fresh Food Financing Initiative (Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-fresh-food-financing-initiative-pennsylvania/) | Commonwealth of Pennsylvania | $100,000 to […] The post Applications open for Fresh Food Financing Initiative (Pennsylvania) first appeared on fundsforNGOs - United States . |
 | Rolling or not stated | [YCPC Emergency Solutions Grant Program (Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/ycpc-emergency-solutions-grant-program-pennsylvania/) | York County Planning Commission |  |
 
 ## Rhode Island
@@ -319,7 +309,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-04 | [Applications Open for Emerging Producers Program (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-emerging-producers-program-tennessee/) | River City Company | Not Available |
 | 2027-01-08 | [Apply now for Arts Education Project Support Grant (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-education-project-support-grant-tennessee/) | Tennessee Arts Commission | $10,000 to $100,000 Grant […] The post Apply now for Arts Education Project Support Grant (Tennessee) first appeared on fundsforNGOs - United States . |
 | 2027-01-08 | [Apply now for Creative Placemaking Grant Program (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-creative-placemaking-grant-program-tennessee/) | Tennessee Arts Commission | $10,000 to $100,000 |
 | 2027-01-08 | [Arts for All Grants to Expand Arts Participation – Tennessee](https://us.fundsforngos.org/type-of-grantgrant/arts-for-all-grants-to-expand-arts-participation-tennessee/) | Tennessee Arts Commission | Not Available |
