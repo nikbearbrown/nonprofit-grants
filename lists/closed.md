@@ -4,6 +4,7 @@ Past deadlines. Many programs repeat every year.
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
+| Closed 2026-12-06 | [2026-2027 Community Grants Program (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/2026-2027-community-grants-program-virginia/) | Junior League of Northern Virginia | $1000 to $10,000 | Virginia |
 | Closed 2026-12-04 | [Request for Proposals for Strategic Priorities Grants Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-strategic-priorities-grants-program-new-york/) | United Way of Broome County | $10,000 to $100,000 | New York |
 | Closed 2026-12-04 | [Submit Applications for Community Development Block Grants – New Mexico](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-development-block-grants-new-mexico/) | City of Albuquerque | More than $1 million | New Mexico |
 | Closed 2026-12-04 | [Applications Open for Farm to Stay Grant Program](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-farm-to-stay-grant-program/) | American Farmland Trust | $1000 to $10,000 | All States |

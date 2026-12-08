@@ -35,6 +35,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Call for Applications: AI and Digital Skills Program for CSOs (India)](https://www.fundsforngos.org/how-to-apply/call-for-applications-ai-and-digital-skills-program-for-csos-india/) |  |  |
 | [Call for Applications: Crown Estate Coastal Communities Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/call-for-applications-crown-estate-coastal-communities-fund-united-kingdom/) |  |  |
 | [Call for Applications: Darin Schaefer Warrior Fund (Canada)](https://www.fundsforngos.org/how-to-apply/call-for-applications-darin-schaefer-warrior-fund-canada/) |  |  |
+| [Call for Applications: New Initiative Grant (Canada)](https://www.fundsforngos.org/how-to-apply/call-for-applications-new-initiative-grant-canada/) |  |  |
 | [Call for Applications: Screen and Digital Games Travel Fund (Australia)](https://www.fundsforngos.org/how-to-apply/call-for-applications-screen-and-digital-games-travel-fund-australia/) |  |  |
 | [Call for Bilateral Collaboration – Lot 1: Partnership Development and Preparation](https://www.fundsforngos.org/how-to-apply/call-for-bilateral-collaboration-lot-1-partnership-development-and-preparation/) |  |  |
 | [Call for Mediators: QUANTUM Program (India)](https://www.fundsforngos.org/how-to-apply/call-for-mediators-quantum-program-india/) |  |  |
@@ -58,6 +59,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Nominations open for IWT Challenge Fund Main Grants (United Kingdom)](https://www.fundsforngos.org/how-to-apply/nominations-open-for-iwt-challenge-fund-main-grants-united-kingdom/) |  |  |
 | [Nominations Open for Land and Soil Management Award](https://www.fundsforngos.org/how-to-apply/nominations-open-for-land-and-soil-management-award/) |  |  |
 | [Open Call for ESA Φ-LAB Grand Marathon](https://www.fundsforngos.org/how-to-apply/open-call-for-esa-%cf%86-lab-grand-marathon/) |  |  |
+| [Open Call for Hosting Grant Program (Canada)](https://www.fundsforngos.org/how-to-apply/open-call-for-hosting-grant-program-canada/) |  |  |
 | [Open Call: Canada Fund for Local Initiatives – Papua New Guinea](https://www.fundsforngos.org/how-to-apply/open-call-canada-fund-for-local-initiatives-papua-new-guinea/) |  |  |
 | [Open Call: Constitution Day Quiz for Indian Citizens](https://www.fundsforngos.org/how-to-apply/open-call-constitution-day-quiz-for-indian-citizens/) |  |  |
 | [Open Call: Contemporary Use of Crafts (Netherlands)](https://www.fundsforngos.org/how-to-apply/open-call-contemporary-use-of-crafts-netherlands/) |  |  |
@@ -70,6 +72,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [RFAs: International Community Access to Child Health Grant](https://www.fundsforngos.org/how-to-apply/rfas-international-community-access-to-child-health-grant/) |  |  |
 | [RFAs: Jean Monnet Network on Internal Policy – The Role of Education and Culture for Integration and Cooperation](https://www.fundsforngos.org/how-to-apply/rfas-jean-monnet-network-on-internal-policy-the-role-of-education-and-culture-for-integration-and-cooperation/) |  |  |
 | [Submissions Open for Grant Writing and Resource Mobilisation Consultancy (Kenya)](https://www.fundsforngos.org/how-to-apply/submissions-open-for-grant-writing-and-resource-mobilisation-consultancy-kenya/) |  |  |
+| [Submit Applications for Annual Activity Grant (Canada)](https://www.fundsforngos.org/how-to-apply/submit-applications-for-annual-activity-grant-canada/) |  |  |
 | [Submit Applications for Artist in the Community Scheme (Ireland)](https://www.fundsforngos.org/how-to-apply/submit-applications-for-artist-in-the-community-scheme-ireland/) |  |  |
 | [Submit Applications for Hong Kong PhD Fellowship Scheme](https://www.fundsforngos.org/how-to-apply/submit-applications-for-hong-kong-phd-fellowship-scheme/) |  |  |
 | [Submit Applications for Ukraine Agricultural Support Program](https://www.fundsforngos.org/how-to-apply/submit-applications-for-ukraine-agricultural-support-program/) |  |  |

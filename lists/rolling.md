@@ -4,6 +4,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Opportunity | Funder | Amount | Where | Checked |
 |---|---|---|---|---|
+| [2027 Health Effects of Low-Level Air Pollution Exposure Research Grant](https://us.fundsforngos.org/type-of-grantgrant/2027-health-effects-of-low-level-air-pollution-exposure-research-grant/) |  |  | - | not yet |
 | [2027 Neighborhood Grant Program – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/2027-neighborhood-grant-program-south-dakota/) |  |  | - | not yet |
 | [Anthropic Claude Corps](https://www.impactopen.org/opportunities/anthropic-claude-corps) | Anthropic | Placed fellow plus $10K | - | not yet |
 | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  | New York | not yet |
@@ -46,6 +47,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Submit Applications for Community Resilience Fund (Indiana, Illinois)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-resilience-fund-indiana-illinois/) |  |  | - | not yet |
 | [Submit Applications for SisterFund (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-sisterfund-virginia/) |  |  | - | not yet |
 | [Submit Applications for Vision Arts Grant Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vision-arts-grant-program-oklahoma/) | City of Tulsa |  | Oklahoma | not yet |
+| [The Meadows Foundation Grants in Texas](https://us.fundsforngos.org/type-of-grantgrant/the-meadows-foundation-grants-in-texas/) | The Meadows Foundation | Not Available | Texas | not yet |
 | [UNICEF Venture Fund](https://www.impactopen.org/opportunities/unicef-venture-fund) | UNICEF | Up to $100K equity-free | - | not yet |
 | [Virginia: External Agency Grant Program](https://us.fundsforngos.org/type-of-grantgrant/virginia-external-agency-grant-program/) | City of Roanoke | $100,000 to $500,000 | County: All Counties | not yet |
 | [William G. Baker, Jr. Memorial Fund 2026 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/william-g-baker-jr-memorial-fund-2026-maryland/) |  |  | - | not yet |
