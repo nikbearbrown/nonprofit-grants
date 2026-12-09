@@ -4,8 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-08 | [Submit Applications for Arts Alive Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-arts-alive-grant-program-new-york/) | ArtsWestchester | $1000 to $10,000 | New York |
-| 2026-12-08 | [Submit Applications for Rauschenberg Dancer Emergency Grants](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-rauschenberg-dancer-emergency-grants/) | New York Foundation for the Arts (NYFA) | $1000 to $10,000 | All States |
 | 2026-12-10 | [Request for Applications for Community Grants (Rhode Island)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-community-grants-rhode-island/) | City of Newport | Not Available | Rhode Island |
 | 2026-12-11 | [Applications Open for Educational Outreach Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-educational-outreach-program-oklahoma/) | Allied Arts | $1000 to $10,000 | Oklahoma |
 | 2026-12-18 | [Applications open for Artist Laureate Program 2027 (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-artist-laureate-program-2027-missouri/) | City of Columbia | $1000 to $10,000 | Missouri |
@@ -26,7 +24,9 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available | California |
 | 2027-01-24 | [Cultural Arts Operating Support Grant Program in Washington](https://us.fundsforngos.org/type-of-grantgrant/cultural-arts-operating-support-grant-program-in-washington/) | City of Redmond | $1000 to $10,000 | Washington |
 | 2027-01-31 | [Call for Applications for DCLA Premier Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-dcla-premier-grants-new-york/) | Staten Island Arts | $1000 to $10,000 | New York |
+| 2027-02-01 | [Dallas County Foundation Grant Program in Iowa](https://us.fundsforngos.org/type-of-grantgrant/dallas-county-foundation-grant-program-in-iowa/) | Dallas County Foundation | $10,000 to $100,000 | Iowa |
 | 2027-02-01 | [Submit Applications for Community Leaders Grants in New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-leaders-grants-in-new-york/) | Citizens Committee for New York City | $1000 to $10,000 | New York |
+| 2027-05-30 | [Harold J. Miossi Charitable Trust Grant in California](https://us.fundsforngos.org/type-of-grantgrant/harold-j-miossi-charitable-trust-grant-in-california/) | Harold J. Miossi Charitable Trust | […] The post Harold J. Miossi Charitable Trust Grant in California first appeared on fundsforNGOs - United States . | California |
 | Rolling or not stated | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  | New York |
 | Rolling or not stated | [Apply now for Arts Journalism Grants](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-journalism-grants/) | South Arts |  | Selected States |
 | Rolling or not stated | [Apply now for Arts Miles Program Grant Program (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-miles-program-grant-program-kentucky/) | Kentucky Arts Council | $1000 to […] The post Apply now for Arts Miles Program Grant Program (Kentucky) first appeared on fundsforNGOs - United States . | Kentucky |

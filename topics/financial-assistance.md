@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-08 | [Submit Applications for Rauschenberg Dancer Emergency Grants](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-rauschenberg-dancer-emergency-grants/) | New York Foundation for the Arts (NYFA) | $1000 to $10,000 | All States |
 | 2026-12-09 | [Call for Applications for Undergraduate Transfer Scholarship](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-undergraduate-transfer-scholarship/) | Jack Kent Cooke Foundation | Not Available | All States |
 | 2026-12-15 | [Pete & Mary Hughes Impact Fund for Mini-Grants in Kansas](https://us.fundsforngos.org/type-of-grantgrant/pete-mary-hughes-impact-fund-for-mini-grants-in-kansas/) | Parsons Area Community Foundation | $1000 to $10,000 | Kansas City: Parsons |
 | 2026-12-29 | [Communities Caring for Canopy Grants – Vermont](https://us.fundsforngos.org/type-of-grantgrant/communities-caring-for-canopy-grants-vermont/) | Vermont Urban & Community Forestry Program (VT UCF) | $10,000 to $100,000 Grant […] The post Communities Caring for Canopy Grants – Vermont first appeared on fundsforNGOs - United States . | Vermont |

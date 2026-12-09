@@ -5,6 +5,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
 | 2026-12-29 | [Residential Services for Unaccompanied Alien Children Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/residential-services-for-unaccompanied-alien-children-grants-2026/) | Administration for Children and Families (ACF) | More than $1 million | All States |
+| 2027-01-14 | [Call for Applications for Edna E. Harrell Community Children’s Fund – Oregon](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-edna-e-harrell-community-childrens-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 | Oregon |
 | 2027-01-15 | [Apply now for Community Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-grant-program-wisconsin/) | Eau Claire Community Foundation (ECCF) | $10,000 to $100,000 | Wisconsin |
 | 2027-01-15 | [Impact100 Garden State Grant Program 2027 – New Jersey](https://us.fundsforngos.org/type-of-grantgrant/impact100-garden-state-grant-program-2027-new-jersey/) | Impact100 Garden State | $10,000 to $100,000 | New Jersey |
 | 2027-01-20 | [Florida: Women’s Giving Alliance Grant Program](https://us.fundsforngos.org/type-of-grantgrant/florida-womens-giving-alliance-grant-program/) | Women’s Giving Alliance | $100,000 to $500,000 | Florida |

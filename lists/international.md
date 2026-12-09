@@ -11,8 +11,10 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [5 Foundations Funding NGOs That Work With Women’s Cooperatives in Morocco](https://www.fundsforngos.org/how-to-apply/5-foundations-funding-ngos-that-work-with-womens-cooperatives-in-morocco/) |  |  |
 | [7 Clauses African NGOs Should Review Before Signing a Subgrant Agreement](https://www.fundsforngos.org/how-to-apply/7-clauses-african-ngos-should-review-before-signing-a-subgrant-agreement/) |  |  |
 | [Advancing Patient-Centered Comparative Effectiveness Research (US)](https://www.fundsforngos.org/how-to-apply/advancing-patient-centered-comparative-effectiveness-research-us/) |  |  |
+| [Applications Invited for CYD Doctoral Fellowship Program](https://www.fundsforngos.org/how-to-apply/applications-invited-for-cyd-doctoral-fellowship-program/) |  |  |
 | [Applications open for Age-Friendly Communities Grant (Canada)](https://www.fundsforngos.org/how-to-apply/applications-open-for-age-friendly-communities-grant-canada/) |  |  |
 | [Applications Open for Eat Right India Photography Contest (India)](https://www.fundsforngos.org/how-to-apply/applications-open-for-eat-right-india-photography-contest-india/) |  |  |
+| [Applications Open for Guts UK/Falk Foundation Awards (United Kingdom)](https://www.fundsforngos.org/how-to-apply/applications-open-for-guts-uk-falk-foundation-awards-united-kingdom/) |  |  |
 | [Applications Open for Steno National Collaborative Grant (Denmark)](https://www.fundsforngos.org/how-to-apply/applications-open-for-steno-national-collaborative-grant-denmark/) |  |  |
 | [Apply for Annual Activity and New Initiative Culture Grant Programs (Canada)](https://www.fundsforngos.org/how-to-apply/apply-for-annual-activity-and-new-initiative-culture-grant-programs-canada/) |  |  |
 | [Apply for Celebrate Urban Birds Mini-Grants for Environmental Education](https://www.fundsforngos.org/how-to-apply/apply-for-celebrate-urban-birds-mini-grants-for-environmental-education/) |  |  |
@@ -76,6 +78,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Submit Applications for Artist in the Community Scheme (Ireland)](https://www.fundsforngos.org/how-to-apply/submit-applications-for-artist-in-the-community-scheme-ireland/) |  |  |
 | [Submit Applications for Hong Kong PhD Fellowship Scheme](https://www.fundsforngos.org/how-to-apply/submit-applications-for-hong-kong-phd-fellowship-scheme/) |  |  |
 | [Submit Applications for Ukraine Agricultural Support Program](https://www.fundsforngos.org/how-to-apply/submit-applications-for-ukraine-agricultural-support-program/) |  |  |
+| [The Orwell Prize for Exposing Britain’s Social Evils](https://www.fundsforngos.org/how-to-apply/the-orwell-prize-for-exposing-britains-social-evils/) |  |  |
 | [UK-Hong Kong Arts and Technology Partnership Development Fund](https://www.fundsforngos.org/how-to-apply/uk-hong-kong-arts-and-technology-partnership-development-fund/) |  |  |
 | [UK-Netherlands Co-Innovation for Quantum Technology 2026](https://www.fundsforngos.org/how-to-apply/uk-netherlands-co-innovation-for-quantum-technology-2026/) |  |  |
 | [VV AVaV 2026: Public Grants for Scientific Research and Technological Innovation (Slovakia)](https://www.fundsforngos.org/how-to-apply/vv-avav-2026-public-grants-for-scientific-research-and-technological-innovation-slovakia/) |  |  |

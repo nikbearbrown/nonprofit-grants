@@ -16,7 +16,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "curated"
  },
  {
@@ -36,7 +36,7 @@
   "verified": true,
   "url_verified": true,
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "curated"
  },
  {
@@ -56,7 +56,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "curated"
  },
  {
@@ -84,7 +84,7 @@
   "url_verified": false,
   "relevant": true,
   "first_seen": "2026-11-23",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "lead"
  },
  {
@@ -136,19 +136,22 @@
   "url_verified": false,
   "relevant": true,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "lead"
  },
  {
-  "id": "9a62ba9475878c5b",
-  "name": "Apply Now: £250,000 for AI-Enabled Financial Health Enterprises",
-  "funder": "",
-  "url": "https://www.ictworks.org/ai-enabled-financial-health-enterprises/",
-  "source": "ictworks",
-  "deadline": null,
   "amount_text": "",
+  "deadline": null,
   "eligibility": "",
+  "first_seen": "2026-11-16",
+  "funder": "",
+  "id": "9a62ba9475878c5b",
+  "last_seen": "2026-12-08",
+  "name": "Apply Now: £250,000 for AI-Enabled Financial Health Enterprises",
+  "relevant": true,
+  "source": "ictworks",
   "state": "",
+  "status": "unknown",
   "summary": "",
   "tags": [
    "Thought Leadership",
@@ -157,12 +160,9 @@
    "Finance",
    "GSMA"
   ],
-  "status": "unknown",
-  "verified": false,
+  "url": "https://www.ictworks.org/ai-enabled-financial-health-enterprises/",
   "url_verified": false,
-  "relevant": true,
-  "first_seen": "2026-11-16",
-  "last_seen": "2026-12-08",
+  "verified": false,
   "section": "lead"
  },
  {
@@ -182,7 +182,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "curated"
  },
  {
@@ -202,7 +202,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "curated"
  },
  {
@@ -222,7 +222,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "curated"
  },
  {
@@ -242,7 +242,7 @@
   "verified": false,
   "url_verified": true,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "curated"
  },
  {
@@ -262,7 +262,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "curated"
  },
  {
@@ -282,7 +282,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-08",
+  "last_seen": "2026-12-09",
   "section": "curated"
  },
  {

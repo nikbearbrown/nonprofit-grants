@@ -33,6 +33,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available |
 | 2027-01-15 | [Apply now for Sacramento Film + Media Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-sacramento-film-media-grant-program-california/) | Sacramento Film + Media | $1000 to $10,000 |
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available |
+| 2027-05-30 | [Harold J. Miossi Charitable Trust Grant in California](https://us.fundsforngos.org/type-of-grantgrant/harold-j-miossi-charitable-trust-grant-in-california/) | Harold J. Miossi Charitable Trust | […] The post Harold J. Miossi Charitable Trust Grant in California first appeared on fundsforNGOs - United States . |
 
 ## Colorado
 
@@ -65,6 +66,12 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Rolling or not stated | [Call for Applications for Environmental Mini-Grants Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-environmental-mini-grants-program-washington/) | City of Shoreline | $1000 to $10,000 |
 | Rolling or not stated | [Laurel Race Course Impact Fund Grants 2028 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/laurel-race-course-impact-fund-grants-2028-maryland/) | Arundel Community Development Services (ACDS) | $10,000 to $100,000 |
 | Rolling or not stated | [Virginia: External Agency Grant Program](https://us.fundsforngos.org/type-of-grantgrant/virginia-external-agency-grant-program/) | City of Roanoke | $100,000 to $500,000 |
+
+## Delaware
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2026-12-18 | [Apply now for Meet the Moment Grant Program (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-meet-the-moment-grant-program-delaware/) | Delaware Community Foundation | $10,000 to $100,000 |
 
 ## Florida
 
@@ -110,6 +117,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
+| 2027-02-01 | [Dallas County Foundation Grant Program in Iowa](https://us.fundsforngos.org/type-of-grantgrant/dallas-county-foundation-grant-program-in-iowa/) | Dallas County Foundation | $10,000 to $100,000 |
 | Rolling or not stated | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  |
 
 ## Iowa, Nebraska, South Dakota, Wyoming
@@ -190,6 +198,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2027-01-08 | [Submit Applications for Youth Fund – Michigan](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-youth-fund-michigan/) | Grand Rapids Community Foundation | $1000 to […] The post Submit Applications for Youth Fund – Michigan first appeared on fundsforNGOs - United States . |
 | 2027-01-29 | [Apply now for Greenville Youth Advisory Council Grants – Michigan](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-greenville-youth-advisory-council-grants-michigan/) | Greenville Area Community Foundation | Not Available |
+| 2027-02-01 | [2027 Battle Creek Area Association of REALTORS Grant Program (Michigan)](https://us.fundsforngos.org/type-of-grantgrant/2027-battle-creek-area-association-of-realtors-grant-program-michigan/) | Battle Creek Area Association of REALTORS | $10,000 to $100,000 |
 | 2027-02-14 | [Apply now for Michigan Baseball Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-michigan-baseball-foundation-grant-program/) | Michigan Baseball Foundation (MBF) | Not Available Grant […] The post Apply now for Michigan Baseball Foundation Grant Program first appeared on fundsforNGOs - United States . |
 
 ## Minnesota
@@ -224,13 +233,14 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-08 | [Submit Applications for Arts Alive Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-arts-alive-grant-program-new-york/) | ArtsWestchester | $1000 to $10,000 |
 | 2026-12-17 | [Applications Open for William F. Thiel Grants -New York](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-william-f-thiel-grants-new-york/) | Community Foundation for Greater Buffalo | Not Available |
 | 2027-01-15 | [Apply now for Capacity Building Project Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-capacity-building-project-program-new-york/) | University of Rochester Environmental Health Sciences Center (EHSC) | $1000 to $10,000 |
 | 2027-01-31 | [Call for Applications for DCLA Premier Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-dcla-premier-grants-new-york/) | Staten Island Arts | $1000 to $10,000 |
 | 2027-02-01 | [Apply now for Neighborhood Business Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-neighborhood-business-grant-program-new-york/) | Citizens Committee for New York City | $1000 to $10,000 |
+| 2027-02-01 | [Literature Writing Grant in New York](https://us.fundsforngos.org/type-of-grantgrant/literature-writing-grant-in-new-york/) | Café Royal Cultural Foundation NYC | $1000 to $10,000 |
 | 2027-02-01 | [Submit Applications for Community Leaders Grants in New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-leaders-grants-in-new-york/) | Citizens Committee for New York City | $1000 to $10,000 |
 | Rolling or not stated | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  |
+| Rolling or not stated | [Creative Opportunity Fund for Theatres in New York](https://us.fundsforngos.org/type-of-grantgrant/creative-opportunity-fund-for-theatres-in-new-york/) | Alliance of Resident Theatres/New York |  |
 
 ## North Carolina
 
@@ -266,6 +276,8 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2026-12-15 | [Submit Applications for Community Grants – Oregon](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-grants-oregon/) | Oregon Community Foundation | Not Available |
 | 2026-12-17 | [Apply now for Partners in Conservation Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-partners-in-conservation-grant-program-oregon/) | East Multnomah Soil and Water Conservation District | $10,000 to $100,000 |
 | 2026-12-31 | [Submit Applications for Tourism Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-tourism-grant-program-oregon/) | City of Roseburg | $1000 to $10,000 |
+| 2027-01-14 | [Call for Applications for Edna E. Harrell Community Children’s Fund – Oregon](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-edna-e-harrell-community-childrens-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 |
+| 2027-01-15 | [Apply now for Douglas Community Fund (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-douglas-community-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 |
 
 ## Oregon, Washington
 

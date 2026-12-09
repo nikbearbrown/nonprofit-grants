@@ -16,3 +16,4 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Rolling or not stated | [2027 Neighborhood Grant Program – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/2027-neighborhood-grant-program-south-dakota/) |  |  | - |
 | Rolling or not stated | [Applications open for Grocery Rescue Program (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-grocery-rescue-program-illinois/) |  |  | - |
 | Rolling or not stated | [Applications Open for Manufacturing 4.0 Grant Program (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-manufacturing-4-0-grant-program-maryland/) | Maryland Department of Commerce |  | Maryland |
+| Rolling or not stated | [Request for Proposals for Rural Health Transformation Program (Delaware)](https://us.fundsforngos.org/type-of-grantprogram/request-for-proposals-for-rural-health-transformation-program-delaware/) |  |  | - |
