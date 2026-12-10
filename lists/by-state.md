@@ -30,6 +30,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2026-12-10 | [Community Environmental Enhancement Grants (CEEG) – California](https://us.fundsforngos.org/type-of-grantgrant/community-environmental-enhancement-grants-ceeg-california/) | City of Thousand Oaks | $1000 to $10,000 |
 | 2026-12-15 | [Applications Open for Senior Programs of Santa Barbara Grants – California](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-senior-programs-of-santa-barbara-grants-california/) | Santa Barbara Foundation | Not Available |
+| 2026-12-18 | [Submit Applications for Large Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-large-grant-program-california/) | LA84 Foundation | Not Available Grant […] The post Submit Applications for Large Grant Program (California) first appeared on fundsforNGOs - United States . |
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available |
 | 2027-01-15 | [Apply now for Sacramento Film + Media Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-sacramento-film-media-grant-program-california/) | Sacramento Film + Media | $1000 to $10,000 |
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available |
@@ -72,6 +73,11 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-18 | [Apply now for Meet the Moment Grant Program (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-meet-the-moment-grant-program-delaware/) | Delaware Community Foundation | $10,000 to $100,000 |
+| 2027-01-15 | [Applications Open for StartUp Program Grants – Delaware](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-startup-program-grants-delaware/) | Delaware Division of the Arts | $1000 to $10,000 |
+| 2027-03-01 | [Arts Stabilization Fund Grants in Delaware](https://us.fundsforngos.org/type-of-grantgrant/arts-stabilization-fund-grants-in-delaware/) | Delaware Division of the Arts | […] The post Arts Stabilization Fund Grants in Delaware first appeared on fundsforNGOs - United States . |
+| 2027-03-01 | [Call for Applications for Education Resource Grants (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-education-resource-grants-delaware/) | Delaware Division of the Arts | $10,000 to $100,000 |
+| Rolling or not stated | [Arts Access Grant Program – Delaware](https://us.fundsforngos.org/type-of-grantgrant/arts-access-grant-program-delaware/) | Delaware Division of the Arts | $1000 to $10,000 |
+| Rolling or not stated | [Delaware: General Operating Support Grants](https://us.fundsforngos.org/type-of-grantgrant/delaware-general-operating-support-grants/) | Delaware Division of the Arts |  |
 
 ## Florida
 
@@ -196,6 +202,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
+| 2027-01-04 | [Michigan: Irving S. Gilmore Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/michigan-irving-s-gilmore-foundation-grant-program/) | Irving S. Gilmore Foundation | Not Available |
 | 2027-01-08 | [Submit Applications for Youth Fund – Michigan](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-youth-fund-michigan/) | Grand Rapids Community Foundation | $1000 to […] The post Submit Applications for Youth Fund – Michigan first appeared on fundsforNGOs - United States . |
 | 2027-01-29 | [Apply now for Greenville Youth Advisory Council Grants – Michigan](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-greenville-youth-advisory-council-grants-michigan/) | Greenville Area Community Foundation | Not Available |
 | 2027-02-01 | [2027 Battle Creek Area Association of REALTORS Grant Program (Michigan)](https://us.fundsforngos.org/type-of-grantgrant/2027-battle-creek-area-association-of-realtors-grant-program-michigan/) | Battle Creek Area Association of REALTORS | $10,000 to $100,000 |
@@ -278,6 +285,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2026-12-31 | [Submit Applications for Tourism Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-tourism-grant-program-oregon/) | City of Roseburg | $1000 to $10,000 |
 | 2027-01-14 | [Call for Applications for Edna E. Harrell Community Children’s Fund – Oregon](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-edna-e-harrell-community-childrens-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 |
 | 2027-01-15 | [Apply now for Douglas Community Fund (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-douglas-community-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 |
+| Rolling or not stated | [Linn County Cultural Coalition Grants (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/linn-county-cultural-coalition-grants-oregon/) | Linn County Cultural Coalition |  |
 
 ## Oregon, Washington
 
@@ -308,6 +316,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-18 | [Supporting Complex Care Patients Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/supporting-complex-care-patients-grants-2026/) | The Cigna Group Foundation | $100,000 to $500,000 |
+| 2027-01-07 | [Submit Applications for New Music Creator Fund](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-new-music-creator-fund/) | New Music USA | $1000 to $10,000 |
 | Rolling or not stated | [Apply now for Arts Journalism Grants](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-journalism-grants/) | South Arts |  |
 
 ## South Carolina

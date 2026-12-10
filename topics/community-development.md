@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-09 | [Call for Applications for Undergraduate Transfer Scholarship](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-undergraduate-transfer-scholarship/) | Jack Kent Cooke Foundation | Not Available | All States |
 | 2026-12-10 | [Community Environmental Enhancement Grants (CEEG) – California](https://us.fundsforngos.org/type-of-grantgrant/community-environmental-enhancement-grants-ceeg-california/) | City of Thousand Oaks | $1000 to $10,000 | California |
 | 2026-12-10 | [Neighborhood Block Watch Grant Program 2027 – Arizona](https://us.fundsforngos.org/type-of-grantgrant/neighborhood-block-watch-grant-program-2027-arizona/) | City of Phoenix | $10,000 to $100,000 | Arizona |
 | 2026-12-10 | [Request for Applications for Community Grants (Rhode Island)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-community-grants-rhode-island/) | City of Newport | Not Available | Rhode Island |
@@ -24,6 +23,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2026-12-18 | [Apply now for Meet the Moment Grant Program (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-meet-the-moment-grant-program-delaware/) | Delaware Community Foundation | $10,000 to $100,000 | Delaware |
 | 2026-12-29 | [Communities Caring for Canopy Grants – Vermont](https://us.fundsforngos.org/type-of-grantgrant/communities-caring-for-canopy-grants-vermont/) | Vermont Urban & Community Forestry Program (VT UCF) | $10,000 to $100,000 Grant […] The post Communities Caring for Canopy Grants – Vermont first appeared on fundsforNGOs - United States . | Vermont |
 | 2026-12-31 | [Submit Applications for Tourism Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-tourism-grant-program-oregon/) | City of Roseburg | $1000 to $10,000 | Oregon |
+| 2027-01-04 | [Michigan: Irving S. Gilmore Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/michigan-irving-s-gilmore-foundation-grant-program/) | Irving S. Gilmore Foundation | Not Available | Michigan |
 | 2027-01-04 | [The Neighborhood Match Grant Program 2027- Indiana](https://us.fundsforngos.org/type-of-grantgrant/the-neighborhood-match-grant-program-2027-indiana/) | City of Noblesville | $1000 to $10,000 […] The post The Neighborhood Match Grant Program 2027- Indiana first appeared on fundsforNGOs - United States . | Indiana |
 | 2027-01-05 | [Applications Open for Student Art Scholarship (Texas)](https://us.fundsforngos.org/type-of-grantscholarship/applications-open-for-student-art-scholarship-texas/) | The Woodlands Arts Council (TWAC) | $1000 to $10,000 | Texas |
 | 2027-01-06 | [Apply now for Community Fund (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-fund-massachusetts/) | Cambridge Community Foundation | Not Available | Massachusetts |
@@ -72,6 +72,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Rolling or not stated | [Applications open for Grocery Rescue Program (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-grocery-rescue-program-illinois/) |  |  | - |
 | Rolling or not stated | [Applications Open for Medi-Cal Capacity Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-medi-cal-capacity-grant-program-california/) |  |  | - |
 | Rolling or not stated | [Apply now for CORE Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-core-grants-arizona/) | Community Foundation for Southern Arizona |  | Arizona |
+| Rolling or not stated | [Arts Access Grant Program – Delaware](https://us.fundsforngos.org/type-of-grantgrant/arts-access-grant-program-delaware/) | Delaware Division of the Arts | $1000 to $10,000 | Delaware |
 | Rolling or not stated | [Call for Applications for Capacity-Building Grants (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-capacity-building-grants-oklahoma/) |  |  | - |
 | Rolling or not stated | [Call for Applications for Environmental Mini-Grants Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-environmental-mini-grants-program-washington/) | City of Shoreline | $1000 to $10,000 | County: All Counties |
 | Rolling or not stated | [Call for Applications for Grief Reach Grant Program 2026](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-grief-reach-grant-program-2026/) | National Alliance for Children’s Grief |  | All States |

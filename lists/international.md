@@ -15,6 +15,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Applications open for Age-Friendly Communities Grant (Canada)](https://www.fundsforngos.org/how-to-apply/applications-open-for-age-friendly-communities-grant-canada/) |  |  |
 | [Applications Open for Eat Right India Photography Contest (India)](https://www.fundsforngos.org/how-to-apply/applications-open-for-eat-right-india-photography-contest-india/) |  |  |
 | [Applications Open for Guts UK/Falk Foundation Awards (United Kingdom)](https://www.fundsforngos.org/how-to-apply/applications-open-for-guts-uk-falk-foundation-awards-united-kingdom/) |  |  |
+| [Applications Open for NEI Center Core Grant for Vision Research (United States)](https://www.fundsforngos.org/how-to-apply/applications-open-for-nei-center-core-grant-for-vision-research-united-states/) |  |  |
 | [Applications Open for Steno National Collaborative Grant (Denmark)](https://www.fundsforngos.org/how-to-apply/applications-open-for-steno-national-collaborative-grant-denmark/) |  |  |
 | [Apply for Annual Activity and New Initiative Culture Grant Programs (Canada)](https://www.fundsforngos.org/how-to-apply/apply-for-annual-activity-and-new-initiative-culture-grant-programs-canada/) |  |  |
 | [Apply for Celebrate Urban Birds Mini-Grants for Environmental Education](https://www.fundsforngos.org/how-to-apply/apply-for-celebrate-urban-birds-mini-grants-for-environmental-education/) |  |  |
@@ -35,6 +36,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Broad Agency Announcement for Oceanic and Atmospheric Research (US)](https://www.fundsforngos.org/how-to-apply/broad-agency-announcement-for-oceanic-and-atmospheric-research-us/) |  |  |
 | [Call for Applications: ADG Community Grants Program (Australia)](https://www.fundsforngos.org/how-to-apply/call-for-applications-adg-community-grants-program-australia/) |  |  |
 | [Call for Applications: AI and Digital Skills Program for CSOs (India)](https://www.fundsforngos.org/how-to-apply/call-for-applications-ai-and-digital-skills-program-for-csos-india/) |  |  |
+| [Call for Applications: Care Futurity Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/call-for-applications-care-futurity-fund-united-kingdom/) |  |  |
 | [Call for Applications: Crown Estate Coastal Communities Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/call-for-applications-crown-estate-coastal-communities-fund-united-kingdom/) |  |  |
 | [Call for Applications: Darin Schaefer Warrior Fund (Canada)](https://www.fundsforngos.org/how-to-apply/call-for-applications-darin-schaefer-warrior-fund-canada/) |  |  |
 | [Call for Applications: New Initiative Grant (Canada)](https://www.fundsforngos.org/how-to-apply/call-for-applications-new-initiative-grant-canada/) |  |  |
@@ -49,6 +51,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Call for Proposals: Women’s Economic Empowerment through Small Business Development (Albania)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-womens-economic-empowerment-through-small-business-development-albania/) |  |  |
 | [Call for Ukrainian Non-Profit Organisations to Join Future Humanitarian and Recovery Initiatives](https://www.fundsforngos.org/how-to-apply/call-for-ukrainian-non-profit-organisations-to-join-future-humanitarian-and-recovery-initiatives/) |  |  |
 | [Canada Fund for Local Initiatives – Vanuatu 2026](https://www.fundsforngos.org/how-to-apply/canada-fund-for-local-initiatives-vanuatu-2026/) |  |  |
+| [CFAs: Feasibility Studies to Inform the Design of Future Clinical Trials (United States)](https://www.fundsforngos.org/how-to-apply/cfas-feasibility-studies-to-inform-the-design-of-future-clinical-trials-united-states/) |  |  |
 | [CFAs: Severn Waste Services Community Action Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/cfas-severn-waste-services-community-action-fund-united-kingdom/) |  |  |
 | [CFPs: Skills Training and Employment/Business Support Pathways in the Northern Cape (South Africa)](https://www.fundsforngos.org/how-to-apply/cfps-skills-training-and-employment-business-support-pathways-in-the-northern-cape-south-africa/) |  |  |
 | [City of Edmonton Music Prize for Edmonton Artists (Canada)](https://www.fundsforngos.org/how-to-apply/city-of-edmonton-music-prize-for-edmonton-artists-canada/) |  |  |

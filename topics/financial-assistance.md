@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-09 | [Call for Applications for Undergraduate Transfer Scholarship](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-undergraduate-transfer-scholarship/) | Jack Kent Cooke Foundation | Not Available | All States |
 | 2026-12-15 | [Pete & Mary Hughes Impact Fund for Mini-Grants in Kansas](https://us.fundsforngos.org/type-of-grantgrant/pete-mary-hughes-impact-fund-for-mini-grants-in-kansas/) | Parsons Area Community Foundation | $1000 to $10,000 | Kansas City: Parsons |
 | 2026-12-29 | [Communities Caring for Canopy Grants – Vermont](https://us.fundsforngos.org/type-of-grantgrant/communities-caring-for-canopy-grants-vermont/) | Vermont Urban & Community Forestry Program (VT UCF) | $10,000 to $100,000 Grant […] The post Communities Caring for Canopy Grants – Vermont first appeared on fundsforNGOs - United States . | Vermont |
 | 2026-12-31 | [Apply now for Stardust Fertility Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-stardust-fertility-foundation-grant-program/) | Stardust Fertility Foundation | $10,000 to $100,000 | Connecticut, New Jersey, New York |

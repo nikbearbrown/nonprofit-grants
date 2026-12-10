@@ -4,6 +4,7 @@ Past deadlines. Many programs repeat every year.
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
+| Closed 2026-12-09 | [Call for Applications for Undergraduate Transfer Scholarship](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-undergraduate-transfer-scholarship/) | Jack Kent Cooke Foundation | Not Available | All States |
 | Closed 2026-12-08 | [Submit Applications for Arts Alive Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-arts-alive-grant-program-new-york/) | ArtsWestchester | $1000 to $10,000 | New York |
 | Closed 2026-12-08 | [Postconviction Testing of DNA Evidence Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/postconviction-testing-of-dna-evidence-grants-2026/) | Bureau of Justice Assistance (BJA) | More than $1 million | All States |
 | Closed 2026-12-08 | [Submit Applications for Rauschenberg Dancer Emergency Grants](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-rauschenberg-dancer-emergency-grants/) | New York Foundation for the Arts (NYFA) | $1000 to $10,000 | All States |

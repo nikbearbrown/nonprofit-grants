@@ -12,3 +12,4 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-01-31 | [Call for Applications for DCLA Premier Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-dcla-premier-grants-new-york/) | Staten Island Arts | $1000 to $10,000 | New York |
 | 2027-01-31 | [The Victor K. McElheny Award 2027](https://us.fundsforngos.org/type-of-grantawards-and-prizes/the-victor-k-mcelheny-award-2027/) | Knight Science Journalism | $1000 to $10,000 | All States |
 | Rolling or not stated | [Apply now for Arts Journalism Grants](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-journalism-grants/) | South Arts |  | Selected States |
+| Rolling or not stated | [Arts Access Grant Program – Delaware](https://us.fundsforngos.org/type-of-grantgrant/arts-access-grant-program-delaware/) | Delaware Division of the Arts | $1000 to $10,000 | Delaware |
