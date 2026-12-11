@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-10 | [Request for Applications for Community Grants (Rhode Island)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-community-grants-rhode-island/) | City of Newport | Not Available | Rhode Island |
 | 2026-12-11 | [Apply now for Emergency Relief Fund (Minnesota)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-emergency-relief-fund-minnesota/) | Metropolitan Regional Arts Council | Less than […] The post Apply now for Emergency Relief Fund (Minnesota) first appeared on fundsforNGOs - United States . | Minnesota |
 | 2026-12-11 | [Submit Applications for Community Grants (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-grants-virginia/) | Williamsburg Community Foundation | Not Available | Virginia |
 | 2026-12-18 | [Apply now for Meet the Moment Grant Program (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-meet-the-moment-grant-program-delaware/) | Delaware Community Foundation | $10,000 to $100,000 | Delaware |

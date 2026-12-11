@@ -10,6 +10,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [5 Education Funds to Research for Children Returning to School After Displacement](https://www.fundsforngos.org/how-to-apply/5-education-funds-to-research-for-children-returning-to-school-after-displacement/) |  |  |
 | [5 Foundations Funding NGOs That Work With Women’s Cooperatives in Morocco](https://www.fundsforngos.org/how-to-apply/5-foundations-funding-ngos-that-work-with-womens-cooperatives-in-morocco/) |  |  |
 | [7 Clauses African NGOs Should Review Before Signing a Subgrant Agreement](https://www.fundsforngos.org/how-to-apply/7-clauses-african-ngos-should-review-before-signing-a-subgrant-agreement/) |  |  |
+| [8 Funding Sources for Grassroots Human Rights NGOs in Nigeria](https://www.fundsforngos.org/how-to-apply/8-funding-sources-for-grassroots-human-rights-ngos-in-nigeria/) |  |  |
 | [Advancing Patient-Centered Comparative Effectiveness Research (US)](https://www.fundsforngos.org/how-to-apply/advancing-patient-centered-comparative-effectiveness-research-us/) |  |  |
 | [Applications Invited for CYD Doctoral Fellowship Program](https://www.fundsforngos.org/how-to-apply/applications-invited-for-cyd-doctoral-fellowship-program/) |  |  |
 | [Applications open for Age-Friendly Communities Grant (Canada)](https://www.fundsforngos.org/how-to-apply/applications-open-for-age-friendly-communities-grant-canada/) |  |  |
@@ -58,6 +59,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Funding for Women-Led Startups Developing Innovative Women’s Health Solutions (India)](https://www.fundsforngos.org/how-to-apply/funding-for-women-led-startups-developing-innovative-womens-health-solutions-india/) |  |  |
 | [Funding to Boost Plantation Establishment in Australia’s Forestry Industry](https://www.fundsforngos.org/how-to-apply/funding-to-boost-plantation-establishment-in-australias-forestry-industry/) |  |  |
 | [George Town Festival Call for Program Proposals](https://www.fundsforngos.org/how-to-apply/george-town-festival-call-for-program-proposals/) |  |  |
+| [How to Ask a Human Rights Donor to Cover Rent, Salaries and Other Core Costs](https://www.fundsforngos.org/how-to-apply/how-to-ask-a-human-rights-donor-to-cover-rent-salaries-and-other-core-costs/) |  |  |
 | [IJ4EU Grants for Cross-Border Investigative Journalism in Europe](https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe/) |  |  |
 | [JDS Scholarships for Public Sector Officers (Sri Lanka)](https://www.fundsforngos.org/how-to-apply/jds-scholarships-for-public-sector-officers-sri-lanka/) |  |  |
 | [NOFO: Jean Monnet Network on external policy EU-Canada](https://www.fundsforngos.org/how-to-apply/nofo-jean-monnet-network-on-external-policy-eu-canada/) |  |  |
@@ -86,3 +88,4 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [UK-Netherlands Co-Innovation for Quantum Technology 2026](https://www.fundsforngos.org/how-to-apply/uk-netherlands-co-innovation-for-quantum-technology-2026/) |  |  |
 | [VV AVaV 2026: Public Grants for Scientific Research and Technological Innovation (Slovakia)](https://www.fundsforngos.org/how-to-apply/vv-avav-2026-public-grants-for-scientific-research-and-technological-innovation-slovakia/) |  |  |
 | [What Should You Do When Two Donors Offer to Fund the Same Pilot?](https://www.fundsforngos.org/how-to-apply/what-should-you-do-when-two-donors-offer-to-fund-the-same-pilot/) |  |  |
+| [Where Ugandan NGOs Can Seek Funding for Children’s Rights and Protection](https://www.fundsforngos.org/how-to-apply/where-ugandan-ngos-can-seek-funding-for-childrens-rights-and-protection/) |  |  |

@@ -13,7 +13,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-10 | [Neighborhood Block Watch Grant Program 2027 – Arizona](https://us.fundsforngos.org/type-of-grantgrant/neighborhood-block-watch-grant-program-2027-arizona/) | City of Phoenix | $10,000 to $100,000 |
 | 2026-12-14 | [Call for Applications for Non-Profit Grant & Banner Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-non-profit-grant-banner-program-arizona/) | Town of Queen Creek | Not Available |
 | 2027-01-08 | [Summer Youth Program Fund in Arizona](https://us.fundsforngos.org/type-of-grantgrant/summer-youth-program-fund-in-arizona/) | Arizona Community Foundation | $10,000 to $100,000 |
 | Rolling or not stated | [Apply now for CORE Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-core-grants-arizona/) | Community Foundation for Southern Arizona |  |
@@ -28,13 +27,13 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-10 | [Community Environmental Enhancement Grants (CEEG) – California](https://us.fundsforngos.org/type-of-grantgrant/community-environmental-enhancement-grants-ceeg-california/) | City of Thousand Oaks | $1000 to $10,000 |
 | 2026-12-15 | [Applications Open for Senior Programs of Santa Barbara Grants – California](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-senior-programs-of-santa-barbara-grants-california/) | Santa Barbara Foundation | Not Available |
 | 2026-12-18 | [Submit Applications for Large Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-large-grant-program-california/) | LA84 Foundation | Not Available Grant […] The post Submit Applications for Large Grant Program (California) first appeared on fundsforNGOs - United States . |
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available |
 | 2027-01-15 | [Apply now for Sacramento Film + Media Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-sacramento-film-media-grant-program-california/) | Sacramento Film + Media | $1000 to $10,000 |
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available |
 | 2027-05-30 | [Harold J. Miossi Charitable Trust Grant in California](https://us.fundsforngos.org/type-of-grantgrant/harold-j-miossi-charitable-trust-grant-in-california/) | Harold J. Miossi Charitable Trust | […] The post Harold J. Miossi Charitable Trust Grant in California first appeared on fundsforNGOs - United States . |
+| Rolling or not stated | [Apply now for Operating Grant Program 2027-2028 – California](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-operating-grant-program-2027-2028-california/) | City of San José |  |
 
 ## Colorado
 
@@ -85,6 +84,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2026-12-11 | [Submit Applications for Scientific Research Grants 2026 – Florida](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-scientific-research-grants-2026-florida/) | Florida Breast Cancer Foundation (FBCF) | $10,000 to $100,000 |
 | 2026-12-16 | [Community Development Block Grant Program in Florida](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-florida/) | City of Delray Beach | $10,000 to $100,000 |
+| 2027-01-07 | [Florida: Community Investment Grants 2027-2028](https://us.fundsforngos.org/type-of-grantgrant/florida-community-investment-grants-2027-2028/) | United Way of Collier and the Keys | Not Available […] The post Florida: Community Investment Grants 2027-2028 first appeared on fundsforNGOs - United States . |
 | 2027-01-08 | [Community Foundation Tampa Bay Grant Program – Florida](https://us.fundsforngos.org/type-of-grantgrant/community-foundation-tampa-bay-grant-program-florida/) | Community Foundation Tampa Bay | […] The post Community Foundation Tampa Bay Grant Program – Florida first appeared on fundsforNGOs - United States . |
 | 2027-01-20 | [Florida: Women’s Giving Alliance Grant Program](https://us.fundsforngos.org/type-of-grantgrant/florida-womens-giving-alliance-grant-program/) | Women’s Giving Alliance | $100,000 to $500,000 |
 
@@ -174,6 +174,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2026-12-15 | [Call for Applications for Baltimore Women’s Giving Circle in Maryland](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-baltimore-womens-giving-circle-in-maryland/) | Baltimore Community Foundation | $10,000 to $100,000 |
 | 2027-01-08 | [Healthy Soils Competitive Fund 2027 – Maryland](https://us.fundsforngos.org/type-of-grantgrant/healthy-soils-competitive-fund-2027-maryland/) | Maryland Department of Agriculture (MDA) | $10,000 to $100,000 |
 | 2027-01-29 | [Community Partnership Grant Program 2027 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/community-partnership-grant-program-2027-maryland/) | Frederick County Government | $10,000 to $100,000 |
+| 2027-02-15 | [Wheaton Cultural Project Grant Program (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/wheaton-cultural-project-grant-program-maryland/) | Arts and Humanities Council of Montgomery County | $1000 to $10,000 |
 | Rolling or not stated | [Applications Open for Manufacturing 4.0 Grant Program (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-manufacturing-4-0-grant-program-maryland/) | Maryland Department of Commerce |  |
 
 ## Maryland, New York, Pennsylvania
@@ -207,6 +208,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-29 | [Apply now for Greenville Youth Advisory Council Grants – Michigan](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-greenville-youth-advisory-council-grants-michigan/) | Greenville Area Community Foundation | Not Available |
 | 2027-02-01 | [2027 Battle Creek Area Association of REALTORS Grant Program (Michigan)](https://us.fundsforngos.org/type-of-grantgrant/2027-battle-creek-area-association-of-realtors-grant-program-michigan/) | Battle Creek Area Association of REALTORS | $10,000 to $100,000 |
 | 2027-02-14 | [Apply now for Michigan Baseball Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-michigan-baseball-foundation-grant-program/) | Michigan Baseball Foundation (MBF) | Not Available Grant […] The post Apply now for Michigan Baseball Foundation Grant Program first appeared on fundsforNGOs - United States . |
+| 2027-02-28 | [Newaygo County Career–Tech Scholarships in Michigan](https://us.fundsforngos.org/type-of-grantgrant/newaygo-county-career-tech-scholarships-in-michigan/) | The Gerber Foundation | Less than $1000 |
 
 ## Minnesota
 
@@ -255,6 +257,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2026-12-31 | [North Carolina: Paper Cup Recycling Education Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/north-carolina-paper-cup-recycling-education-grants-2026/) | North Carolina Department of Environmental Quality (DEQ) | $10,000 to $100,000 |
 | 2027-01-31 | [Women’s Professional Forum Foundation Grants 2027 (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/womens-professional-forum-foundation-grants-2027-north-carolina/) | Women’s Professional Forum Foundation | $1000 to $10,000 |
+| 2027-02-01 | [Cary Non-Profit General Services Grant Program in North Corolina](https://us.fundsforngos.org/type-of-grantgrant/cary-non-profit-general-services-grant-program-in-north-corolina/) | Town of Cary | Not Available |
 | 2027-02-01 | [The Fund for Mitchell County Grants in North Carolina](https://us.fundsforngos.org/type-of-grantgrant/the-fund-for-mitchell-county-grants-in-north-carolina/) | The Community Foundation of Western North Carolina | $1000 to […] The post The Fund for Mitchell County Grants in North Carolina first appeared on fundsforNGOs - United States . |
 | 2027-02-11 | [Community Waste Reduction and Recycling Grants 2026 – North Carolina](https://us.fundsforngos.org/type-of-grantgrant/community-waste-reduction-and-recycling-grants-2026-north-carolina/) | North Carolina Department of Environmental Quality (DEQ) | $10,000 to $100,000 |
 | 2027-02-11 | [SWIFR Subawards for Local Governments Grants – North Carolina](https://us.fundsforngos.org/type-of-grantgrant/swifr-subawards-for-local-governments-grants-north-carolina/) | North Carolina Department of Environmental Quality (DEQ) | $10,000 to $100,000 |
@@ -274,6 +277,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-11 | [Applications Open for Educational Outreach Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-educational-outreach-program-oklahoma/) | Allied Arts | $1000 to $10,000 |
+| 2027-01-27 | [Oklahoma Foundation for Excellence announces Fund for Teachers Fellowships](https://us.fundsforngos.org/type-of-grantfellowship/oklahoma-foundation-for-excellence-announces-fund-for-teachers-fellowships/) | Oklahoma Foundation for Excellence | $1000 to […] The post Oklahoma Foundation for Excellence announces Fund for Teachers Fellowships first appeared on fundsforNGOs - United States . |
 | Rolling or not stated | [Submit Applications for Vision Arts Grant Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vision-arts-grant-program-oklahoma/) | City of Tulsa |  |
 
 ## Oregon
@@ -308,7 +312,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-10 | [Request for Applications for Community Grants (Rhode Island)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-community-grants-rhode-island/) | City of Newport | Not Available |
 | Rolling or not stated | [Rhode Island: Small Business Innovation Research and Small Business Technology Transfer Programs](https://us.fundsforngos.org/type-of-grantprogram/rhode-island-small-business-innovation-research-and-small-business-technology-transfer-programs/) | Rhode Island Science & Technology Advisory Council | $1000 to […] The post Rhode Island: Small Business Innovation Research and Small Business Technology Transfer Programs first appeared on fundsforNGOs - United States . |
 
 ## Selected States

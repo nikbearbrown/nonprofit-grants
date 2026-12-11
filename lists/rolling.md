@@ -19,6 +19,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Apply now for Arts Journalism Grants](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-journalism-grants/) | South Arts |  | Selected States | not yet |
 | [Apply now for Arts Miles Program Grant Program (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-miles-program-grant-program-kentucky/) | Kentucky Arts Council | $1000 to […] The post Apply now for Arts Miles Program Grant Program (Kentucky) first appeared on fundsforNGOs - United States . | Kentucky | not yet |
 | [Apply now for CORE Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-core-grants-arizona/) | Community Foundation for Southern Arizona |  | Arizona | not yet |
+| [Apply now for Operating Grant Program 2027-2028 – California](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-operating-grant-program-2027-2028-california/) | City of San José |  | California | not yet |
 | [Arts Access Grant Program – Delaware](https://us.fundsforngos.org/type-of-grantgrant/arts-access-grant-program-delaware/) | Delaware Division of the Arts | $1000 to $10,000 | Delaware | not yet |
 | [AWS Imagine Grant (Generative AI Pathfinder)](https://onehundrednights.com/article/ai-grants-nonprofits-2026/) | Amazon Web Services | Up to $150-200K cash plus credits | - | not yet |
 | [Call for Applications for Capacity-Building Grants (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-capacity-building-grants-oklahoma/) |  |  | - | not yet |
@@ -37,6 +38,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Grundy County Community Foundation Grant Program 2027 (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/grundy-county-community-foundation-grant-program-2027-iowa/) |  |  | - | not yet |
 | [Laurel Race Course Impact Fund Grants 2028 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/laurel-race-course-impact-fund-grants-2028-maryland/) | Arundel Community Development Services (ACDS) | $10,000 to $100,000 | County: All Counties | not yet |
 | [Linn County Cultural Coalition Grants (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/linn-county-cultural-coalition-grants-oregon/) | Linn County Cultural Coalition |  | Oregon | not yet |
+| [Maryland: Artists & Scholars Project Grants](https://us.fundsforngos.org/type-of-grantgrant/maryland-artists-scholars-project-grants/) |  |  | - | not yet |
 | [Microsoft AI for Humanitarian Action](https://research.ubc.ca/microsoft-ai-humantiarian-action) | Microsoft | Not stated | - | not yet |
 | [Microsoft for Nonprofits (Azure credits)](https://nonprofit.microsoft.com/en-us/getting-started) | Microsoft | Up to $2,000/yr Azure credits, M365 licences | - | not yet |
 | [Mozilla Technology Fund](https://impactcatalyst.substack.com/p/us-grant-opportunities-tech-for-good) | Mozilla | Up to $50,000 | - | not yet |
