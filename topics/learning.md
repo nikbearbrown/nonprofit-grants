@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-11 | [Submit Applications for Community Grants (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-grants-virginia/) | Williamsburg Community Foundation | Not Available | Virginia |
 | 2026-12-13 | [Apply now for Horizon Education Grant Program – South Carolina](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-horizon-education-grant-program-south-carolina/) | Arras Foundation | $1000 to $10,000 | South Carolina |
 | 2027-01-08 | [Apply now for Arts Education Project Support Grant (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-education-project-support-grant-tennessee/) | Tennessee Arts Commission | $10,000 to $100,000 Grant […] The post Apply now for Arts Education Project Support Grant (Tennessee) first appeared on fundsforNGOs - United States . | Tennessee |
 | 2027-01-08 | [Minnesota: Community-Based Suicide Prevention Coalition Grant Program 2027](https://us.fundsforngos.org/type-of-grantgrant/minnesota-community-based-suicide-prevention-coalition-grant-program-2027/) | Minnesota Department of Health (MDH) | $100,000 to $500,000 | Minnesota |

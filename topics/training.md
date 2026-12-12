@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-11 | [Teaching Health Center Graduate Medical Education Program 2026](https://us.fundsforngos.org/type-of-grantgrant/teaching-health-center-graduate-medical-education-program-2026/) | Health Resources and Services Administration (HRSA) | More than $1 million | All States |
 | 2026-12-16 | [Community Development Block Grant Program in Florida](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-florida/) | City of Delray Beach | $10,000 to $100,000 | Florida |
 | 2026-12-31 | [Call for Applications for County Grant Program 2026 – Texas](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-county-grant-program-2026-texas/) | Texas 4-H Foundation | Not Available | Texas |
 | 2027-01-15 | [Applications Open for StartUp Program Grants – Delaware](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-startup-program-grants-delaware/) | Delaware Division of the Arts | $1000 to $10,000 | Delaware |
@@ -14,4 +13,5 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Rolling or not stated | [Call for Applications for Capacity-Building Grants (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-capacity-building-grants-oklahoma/) |  |  | - |
 | Rolling or not stated | [Call for Applications for Hawthorn Foundation Scholarship Fund (Wyoming)](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-hawthorn-foundation-scholarship-fund-wyoming/) |  |  | - |
 | Rolling or not stated | [Submit Applications for Community Resilience Fund (Indiana, Illinois)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-resilience-fund-indiana-illinois/) |  |  | - |
+| Rolling or not stated | [Submit Applications for Small Grant Program – New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-small-grant-program-new-york/) |  |  | - |
 | Rolling or not stated | [William G. Baker, Jr. Memorial Fund 2026 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/william-g-baker-jr-memorial-fund-2026-maryland/) |  |  | - |

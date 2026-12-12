@@ -24,6 +24,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [AWS Imagine Grant (Generative AI Pathfinder)](https://onehundrednights.com/article/ai-grants-nonprofits-2026/) | Amazon Web Services | Up to $150-200K cash plus credits | - | not yet |
 | [Call for Applications for Capacity-Building Grants (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-capacity-building-grants-oklahoma/) |  |  | - | not yet |
 | [Call for Applications for Environmental Mini-Grants Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-environmental-mini-grants-program-washington/) | City of Shoreline | $1000 to $10,000 | County: All Counties | not yet |
+| [Call for Applications for Farm Transition Grants (Connecticut)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-farm-transition-grants-connecticut/) |  |  | - | not yet |
 | [Call for Applications for Grief Reach Grant Program 2026](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-grief-reach-grant-program-2026/) | National Alliance for Children’s Grief |  | All States | not yet |
 | [Call for Applications for Hawthorn Foundation Scholarship Fund (Wyoming)](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-hawthorn-foundation-scholarship-fund-wyoming/) |  |  | - | not yet |
 | [Call for Applications for Jackie Robinson Foundation Scholarship](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-jackie-robinson-foundation-scholarship/) | Jackie Robinson Foundation |  | All States | not yet |
@@ -54,6 +55,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Solomon Valley Community Foundation Grant Program in Kansas](https://us.fundsforngos.org/type-of-grantgrant/solomon-valley-community-foundation-grant-program-in-kansas/) | Solomon Valley Community Foundation | Not Available | Kansas | not yet |
 | [Submit Applications for Community Resilience Fund (Indiana, Illinois)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-resilience-fund-indiana-illinois/) |  |  | - | not yet |
 | [Submit Applications for SisterFund (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-sisterfund-virginia/) |  |  | - | not yet |
+| [Submit Applications for Small Grant Program – New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-small-grant-program-new-york/) |  |  | - | not yet |
 | [Submit Applications for Vision Arts Grant Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vision-arts-grant-program-oklahoma/) | City of Tulsa |  | Oklahoma | not yet |
 | [The Meadows Foundation Grants in Texas](https://us.fundsforngos.org/type-of-grantgrant/the-meadows-foundation-grants-in-texas/) | The Meadows Foundation | Not Available | Texas | not yet |
 | [UNICEF Venture Fund](https://www.impactopen.org/opportunities/unicef-venture-fund) | UNICEF | Up to $100K equity-free | - | not yet |

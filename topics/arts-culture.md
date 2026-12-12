@@ -4,9 +4,9 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-11 | [Applications Open for Educational Outreach Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-educational-outreach-program-oklahoma/) | Allied Arts | $1000 to $10,000 | Oklahoma |
 | 2026-12-18 | [Applications open for Artist Laureate Program 2027 (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-artist-laureate-program-2027-missouri/) | City of Columbia | $1000 to $10,000 | Missouri |
 | 2026-12-18 | [Applications Open for Autzen Foundation Grants (Oregon, Washington)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-autzen-foundation-grants-oregon-washington/) | Autzen Foundation | Not Available | Oregon, Washington |
+| 2026-12-31 | [Provident Benevolent Foundation Grant Program (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/provident-benevolent-foundation-grant-program-north-carolina/) | Provident Benevolent Foundation | $10,000 to $100,000 | North Carolina |
 | 2027-01-01 | [Arts Investment Fund Grant Program 2027 – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/arts-investment-fund-grant-program-2027-south-dakota/) | Rapid City Arts Council | Not Available | South Dakota City: Rapid City |
 | 2027-01-04 | [Michigan: Irving S. Gilmore Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/michigan-irving-s-gilmore-foundation-grant-program/) | Irving S. Gilmore Foundation | Not Available | Michigan |
 | 2027-01-05 | [Applications Open for Student Art Scholarship (Texas)](https://us.fundsforngos.org/type-of-grantscholarship/applications-open-for-student-art-scholarship-texas/) | The Woodlands Arts Council (TWAC) | $1000 to $10,000 | Texas |
@@ -17,6 +17,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-01-15 | [Applications Open for Quarterly Micro Grant Program (Texas)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-quarterly-micro-grant-program-texas/) | Texas Historical Foundation | $10,000 to $100,000 | Texas |
 | 2027-01-15 | [Apply now for Community Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-grant-program-wisconsin/) | Eau Claire Community Foundation (ECCF) | $10,000 to $100,000 | Wisconsin |
 | 2027-01-15 | [Impact100 Garden State Grant Program 2027 – New Jersey](https://us.fundsforngos.org/type-of-grantgrant/impact100-garden-state-grant-program-2027-new-jersey/) | Impact100 Garden State | $10,000 to $100,000 | New Jersey |
+| 2027-01-15 | [Leo Niessen, Jr. Charitable Trust Grant Program (Pennsylvania, New Jersey)](https://us.fundsforngos.org/type-of-grantgrant/leo-niessen-jr-charitable-trust-grant-program-pennsylvania-new-jersey/) | Leo Niessen, Jr. Charitable Trust | Not Available | New Jersey, Pennsylvania |
 | 2027-01-15 | [Methow Valley Fund Legacy Grants in Washington](https://us.fundsforngos.org/type-of-grantgrant/methow-valley-fund-legacy-grants-in-washington/) | Community Foundation of NCW | $10,000 to $100,000 | Washington |
 | 2027-01-15 | [SLCF Community Grants 2027 – Montana](https://us.fundsforngos.org/type-of-grantgrant/slcf-community-grants-2027-montana/) | Seeley Lake Community Foundation | $1000 to $10,000 | Montana |
 | 2027-01-16 | [Arts & Humanities Cultural Grants in Texas](https://us.fundsforngos.org/type-of-grantgrant/arts-humanities-cultural-grants-in-texas/) | Rowlett Arts and Humanities Commission | $1000 to $10,000 | Texas |

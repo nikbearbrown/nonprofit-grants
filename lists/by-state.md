@@ -35,6 +35,12 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-05-30 | [Harold J. Miossi Charitable Trust Grant in California](https://us.fundsforngos.org/type-of-grantgrant/harold-j-miossi-charitable-trust-grant-in-california/) | Harold J. Miossi Charitable Trust | […] The post Harold J. Miossi Charitable Trust Grant in California first appeared on fundsforNGOs - United States . |
 | Rolling or not stated | [Apply now for Operating Grant Program 2027-2028 – California](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-operating-grant-program-2027-2028-california/) | City of San José |  |
 
+## California City: Chino Hills
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2027-01-21 | [Community Development Block Grant Program in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-california/) | City of Chino Hills | $100,000 to $500,000 |
+
 ## Colorado
 
 | Deadline | Opportunity | Funder | Amount |
@@ -82,7 +88,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-11 | [Submit Applications for Scientific Research Grants 2026 – Florida](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-scientific-research-grants-2026-florida/) | Florida Breast Cancer Foundation (FBCF) | $10,000 to $100,000 |
 | 2026-12-16 | [Community Development Block Grant Program in Florida](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-florida/) | City of Delray Beach | $10,000 to $100,000 |
 | 2027-01-07 | [Florida: Community Investment Grants 2027-2028](https://us.fundsforngos.org/type-of-grantgrant/florida-community-investment-grants-2027-2028/) | United Way of Collier and the Keys | Not Available […] The post Florida: Community Investment Grants 2027-2028 first appeared on fundsforNGOs - United States . |
 | 2027-01-08 | [Community Foundation Tampa Bay Grant Program – Florida](https://us.fundsforngos.org/type-of-grantgrant/community-foundation-tampa-bay-grant-program-florida/) | Community Foundation Tampa Bay | […] The post Community Foundation Tampa Bay Grant Program – Florida first appeared on fundsforNGOs - United States . |
@@ -154,19 +159,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-31 | [PATH Mini Grant Program 2027 (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/path-mini-grant-program-2027-kentucky/) | Lexington-Fayette County Health Department | $1000 to $10,000 |
 | Rolling or not stated | [Apply now for Arts Miles Program Grant Program (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-miles-program-grant-program-kentucky/) | Kentucky Arts Council | $1000 to […] The post Apply now for Arts Miles Program Grant Program (Kentucky) first appeared on fundsforNGOs - United States . |
 
-## Maine
-
-| Deadline | Opportunity | Funder | Amount |
-|---|---|---|---|
-| 2026-12-11 | [2026 Agriculture Leadership Grant Program (Maine)](https://us.fundsforngos.org/type-of-grantgrant/2026-agriculture-leadership-grant-program-maine/) | Maine Agriculture in the Classroom | Less than $1000 |
-| 2026-12-11 | [Maine: Statewide Agriculture Education Organization Grant Program](https://us.fundsforngos.org/type-of-grantgrant/maine-statewide-agriculture-education-organization-grant-program/) | Maine Agriculture in the Classroom | $1000 to $10,000 |
-
-## Maine, Massachusetts, New Hampshire, Rhode Island, Vermont
-
-| Deadline | Opportunity | Funder | Amount |
-|---|---|---|---|
-| 2026-12-11 | [Southeast New England Program Innovative Restoration Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/southeast-new-england-program-innovative-restoration-grants-2026/) | Environmental Protection Agency (EPA) | More than $1 million |
-
 ## Maryland
 
 | Deadline | Opportunity | Funder | Amount |
@@ -214,7 +206,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-11 | [Apply now for Emergency Relief Fund (Minnesota)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-emergency-relief-fund-minnesota/) | Metropolitan Regional Arts Council | Less than […] The post Apply now for Emergency Relief Fund (Minnesota) first appeared on fundsforNGOs - United States . |
 | 2027-01-08 | [Minnesota: Community-Based Suicide Prevention Coalition Grant Program 2027](https://us.fundsforngos.org/type-of-grantgrant/minnesota-community-based-suicide-prevention-coalition-grant-program-2027/) | Minnesota Department of Health (MDH) | $100,000 to $500,000 |
 
 ## Missouri
@@ -232,11 +223,24 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-15 | [Apply now for Trail Stewardship Program – Montana](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-trail-stewardship-program-montana/) | Fish, Wildlife & Parks | $10,000 to $100,000 Grant […] The post Apply now for Trail Stewardship Program – Montana first appeared on fundsforNGOs - United States . |
 | 2027-01-15 | [SLCF Community Grants 2027 – Montana](https://us.fundsforngos.org/type-of-grantgrant/slcf-community-grants-2027-montana/) | Seeley Lake Community Foundation | $1000 to $10,000 |
 
+## Nebraska
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2026-12-31 | [Submit Applications for Anytime Give Matching Grants (Nebraska)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-anytime-give-matching-grants-nebraska/) | Sherman County Community Foundation | Not Available |
+
 ## New Jersey
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-01-15 | [Impact100 Garden State Grant Program 2027 – New Jersey](https://us.fundsforngos.org/type-of-grantgrant/impact100-garden-state-grant-program-2027-new-jersey/) | Impact100 Garden State | $10,000 to $100,000 |
+| 2027-12-08 | [Sidney J. Harris Trust Grant Program in New Jersey](https://us.fundsforngos.org/type-of-grantgrant/sidney-j-harris-trust-grant-program-in-new-jersey/) | Sidney J. Harris Trust | $10,000 to $100,000 |
+
+## New Jersey, Pennsylvania
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2027-01-15 | [Leo Niessen, Jr. Charitable Trust Grant Program (Pennsylvania, New Jersey)](https://us.fundsforngos.org/type-of-grantgrant/leo-niessen-jr-charitable-trust-grant-program-pennsylvania-new-jersey/) | Leo Niessen, Jr. Charitable Trust | Not Available |
 
 ## New York
 
@@ -251,11 +255,18 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Rolling or not stated | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  |
 | Rolling or not stated | [Creative Opportunity Fund for Theatres in New York](https://us.fundsforngos.org/type-of-grantgrant/creative-opportunity-fund-for-theatres-in-new-york/) | Alliance of Resident Theatres/New York |  |
 
+## New York City: White Plains
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2027-01-15 | [2027-2028 Community Development Block Grant – New York](https://us.fundsforngos.org/type-of-grantgrant/2027-2028-community-development-block-grant-new-york/) | City of White Plains | $10,000 to $100,000 |
+
 ## North Carolina
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-31 | [North Carolina: Paper Cup Recycling Education Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/north-carolina-paper-cup-recycling-education-grants-2026/) | North Carolina Department of Environmental Quality (DEQ) | $10,000 to $100,000 |
+| 2026-12-31 | [Provident Benevolent Foundation Grant Program (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/provident-benevolent-foundation-grant-program-north-carolina/) | Provident Benevolent Foundation | $10,000 to $100,000 |
 | 2027-01-31 | [Women’s Professional Forum Foundation Grants 2027 (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/womens-professional-forum-foundation-grants-2027-north-carolina/) | Women’s Professional Forum Foundation | $1000 to $10,000 |
 | 2027-02-01 | [Cary Non-Profit General Services Grant Program in North Corolina](https://us.fundsforngos.org/type-of-grantgrant/cary-non-profit-general-services-grant-program-in-north-corolina/) | Town of Cary | Not Available |
 | 2027-02-01 | [The Fund for Mitchell County Grants in North Carolina](https://us.fundsforngos.org/type-of-grantgrant/the-fund-for-mitchell-county-grants-in-north-carolina/) | The Community Foundation of Western North Carolina | $1000 to […] The post The Fund for Mitchell County Grants in North Carolina first appeared on fundsforNGOs - United States . |
@@ -276,7 +287,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-11 | [Applications Open for Educational Outreach Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-educational-outreach-program-oklahoma/) | Allied Arts | $1000 to $10,000 |
 | 2027-01-27 | [Oklahoma Foundation for Excellence announces Fund for Teachers Fellowships](https://us.fundsforngos.org/type-of-grantfellowship/oklahoma-foundation-for-excellence-announces-fund-for-teachers-fellowships/) | Oklahoma Foundation for Excellence | $1000 to […] The post Oklahoma Foundation for Excellence announces Fund for Teachers Fellowships first appeared on fundsforNGOs - United States . |
 | Rolling or not stated | [Submit Applications for Vision Arts Grant Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vision-arts-grant-program-oklahoma/) | City of Tulsa |  |
 
@@ -362,6 +372,12 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-16 | [Gary Alexander Arts in Education Grants 2027 – Texas](https://us.fundsforngos.org/type-of-grantgrant/gary-alexander-arts-in-education-grants-2027-texas/) | Rowlett Arts and Humanities Commission | $1000 to $10,000 |
 | Rolling or not stated | [The Meadows Foundation Grants in Texas](https://us.fundsforngos.org/type-of-grantgrant/the-meadows-foundation-grants-in-texas/) | The Meadows Foundation | Not Available |
 
+## Texas City: El Paso
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2027-12-15 | [Texas: Hildur H. Michel Charitable Trust Grant Program](https://us.fundsforngos.org/type-of-grantgrant/texas-hildur-h-michel-charitable-trust-grant-program/) | Hildur H. Michel Charitable Trust | $1000 to $10,000 |
+
 ## Vermont
 
 | Deadline | Opportunity | Funder | Amount |
@@ -372,7 +388,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-11 | [Submit Applications for Community Grants (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-grants-virginia/) | Williamsburg Community Foundation | Not Available |
 | 2027-11-15 | [Forward Turn Youth Grantmakers Program (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/forward-turn-youth-grantmakers-program-virginia/) | Community Foundation for Loudoun and Northern Fauquier Counties | $1000 to $10,000 |
 
 ## Washington

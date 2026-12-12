@@ -4,7 +4,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-11 | [Submit Applications for Scientific Research Grants 2026 – Florida](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-scientific-research-grants-2026-florida/) | Florida Breast Cancer Foundation (FBCF) | $10,000 to $100,000 | Florida |
+| 2027-01-04 | [Request for Proposals for Making a Difference Grants 2027](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-making-a-difference-grants-2027/) | The Greenwall Foundation | Not Available | All States |
 | 2027-01-08 | [Submit Applications for Small Grants Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-small-grants-program-colorado/) | Boulder County Parks & Open Space | $10,000 to $100,000 | Colorado |
 | 2027-01-15 | [Applications Open for Community Grant Program (Arkansas)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-community-grant-program-arkansas/) | Arkansas Farm Bureau Foundation | $1000 to $10,000 | Arkansas |
 | 2027-01-15 | [Applications Open for Quarterly Micro Grant Program (Texas)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-quarterly-micro-grant-program-texas/) | Texas Historical Foundation | $10,000 to $100,000 | Texas |

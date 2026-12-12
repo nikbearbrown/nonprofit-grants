@@ -14,3 +14,4 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-01-31 | [Women’s Professional Forum Foundation Grants 2027 (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/womens-professional-forum-foundation-grants-2027-north-carolina/) | Women’s Professional Forum Foundation | $1000 to $10,000 | North Carolina |
 | Rolling or not stated | [Call for Applications for Capacity-Building Grants (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-capacity-building-grants-oklahoma/) |  |  | - |
 | Rolling or not stated | [Delaware: General Operating Support Grants](https://us.fundsforngos.org/type-of-grantgrant/delaware-general-operating-support-grants/) | Delaware Division of the Arts |  | Delaware |
+| Rolling or not stated | [Submit Applications for Small Grant Program – New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-small-grant-program-new-york/) |  |  | - |
