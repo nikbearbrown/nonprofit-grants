@@ -1,12 +1,12 @@
 # Nonprofit grants
 
 An open list of small grants, technology credits and fellowships that a nonprofit could apply for. It is
-not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-12.
+not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-13.
 
 Listings are leads, not endorsements or awards. Rows marked "not yet" come from aggregator sites: read the funder's own page before applying. Dates are sponsor deadlines as listed by the source. This list does not
 apply for anything on anyone's behalf.
 
-**142** open with a deadline · **60** rolling or no deadline stated · **83** international ·
+**142** open with a deadline · **60** rolling or no deadline stated · **86** international ·
 **5** leads from news sources · **61** closed (kept for next year's cycle).
 
 Humanitarians AI keeps its own shortlist in [hai-grants](https://github.com/nikbearbrown/hai-grants); the rows
@@ -164,7 +164,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 - [Rolling or no deadline stated](lists/rolling.md) (60): credits, programs and calls with no posted date
 - [By topic](topics/README.md): education, health, arts, technology and more
 - [By state](lists/by-state.md): where the funder or program is based, for state and local programs
-- [International](lists/international.md) (83): calls from outside the US; deadlines not parsed
+- [International](lists/international.md) (86): calls from outside the US; deadlines not parsed
 - [Leads from news sources](lists/leads.md) (5): articles about funding, not applications
 - [Closed](lists/closed.md) (61): past deadlines, useful for planning next cycle
 - [Funder locations](data/funder-locations.json): addresses and coordinates for named funders, collected by AI agents and all unreviewed

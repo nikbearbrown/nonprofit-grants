@@ -9,6 +9,8 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [10 Foundations That Fund Nigerian NGOs and What Each Looks for in a Partner](https://www.fundsforngos.org/how-to-apply/10-foundations-that-fund-nigerian-ngos-and-what-each-looks-for-in-a-partner/) |  |  |
 | [5 Education Funds to Research for Children Returning to School After Displacement](https://www.fundsforngos.org/how-to-apply/5-education-funds-to-research-for-children-returning-to-school-after-displacement/) |  |  |
 | [5 Foundations Funding NGOs That Work With Women’s Cooperatives in Morocco](https://www.fundsforngos.org/how-to-apply/5-foundations-funding-ngos-that-work-with-womens-cooperatives-in-morocco/) |  |  |
+| [5 Ways to Show Donors Progress on a Human Rights Campaign Before the Law Changes](https://www.fundsforngos.org/how-to-apply/5-ways-to-show-donors-progress-on-a-human-rights-campaign-before-the-law-changes/) |  |  |
+| [6 Costs Human Rights NGOs Often Overlook When Budgeting for Fieldwork](https://www.fundsforngos.org/how-to-apply/6-costs-human-rights-ngos-often-overlook-when-budgeting-for-fieldwork/) |  |  |
 | [7 Clauses African NGOs Should Review Before Signing a Subgrant Agreement](https://www.fundsforngos.org/how-to-apply/7-clauses-african-ngos-should-review-before-signing-a-subgrant-agreement/) |  |  |
 | [8 Funding Sources for Grassroots Human Rights NGOs in Nigeria](https://www.fundsforngos.org/how-to-apply/8-funding-sources-for-grassroots-human-rights-ngos-in-nigeria/) |  |  |
 | [Advancing Patient-Centered Comparative Effectiveness Research (US)](https://www.fundsforngos.org/how-to-apply/advancing-patient-centered-comparative-effectiveness-research-us/) |  |  |
@@ -56,6 +58,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [CFAs: Severn Waste Services Community Action Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/cfas-severn-waste-services-community-action-fund-united-kingdom/) |  |  |
 | [CFPs: Skills Training and Employment/Business Support Pathways in the Northern Cape (South Africa)](https://www.fundsforngos.org/how-to-apply/cfps-skills-training-and-employment-business-support-pathways-in-the-northern-cape-south-africa/) |  |  |
 | [City of Edmonton Music Prize for Edmonton Artists (Canada)](https://www.fundsforngos.org/how-to-apply/city-of-edmonton-music-prize-for-edmonton-artists-canada/) |  |  |
+| [Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development](https://www.fundsforngos.org/how-to-apply/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development/) |  |  |
 | [Funding for Women-Led Startups Developing Innovative Women’s Health Solutions (India)](https://www.fundsforngos.org/how-to-apply/funding-for-women-led-startups-developing-innovative-womens-health-solutions-india/) |  |  |
 | [Funding to Boost Plantation Establishment in Australia’s Forestry Industry](https://www.fundsforngos.org/how-to-apply/funding-to-boost-plantation-establishment-in-australias-forestry-industry/) |  |  |
 | [George Town Festival Call for Program Proposals](https://www.fundsforngos.org/how-to-apply/george-town-festival-call-for-program-proposals/) |  |  |
