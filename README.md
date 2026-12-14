@@ -1,13 +1,13 @@
 # Nonprofit grants
 
 An open list of small grants, technology credits and fellowships that a nonprofit could apply for. It is
-not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-13.
+not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-14.
 
 Listings are leads, not endorsements or awards. Rows marked "not yet" come from aggregator sites: read the funder's own page before applying. Dates are sponsor deadlines as listed by the source. This list does not
 apply for anything on anyone's behalf.
 
-**142** open with a deadline · **60** rolling or no deadline stated · **86** international ·
-**5** leads from news sources · **61** closed (kept for next year's cycle).
+**141** open with a deadline · **60** rolling or no deadline stated · **86** international ·
+**5** leads from news sources · **62** closed (kept for next year's cycle).
 
 Humanitarians AI keeps its own shortlist in [hai-grants](https://github.com/nikbearbrown/hai-grants); the rows
 that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.json).
@@ -16,7 +16,6 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 | Deadline | Opportunity | Funder | Amount | Where | Checked |
 |---|---|---|---|---|---|
-| 2026-12-13 | [Apply now for Horizon Education Grant Program – South Carolina](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-horizon-education-grant-program-south-carolina/) | Arras Foundation | $1000 to $10,000 | South Carolina | not yet |
 | 2026-12-14 | [Altoona Curve Charities Grant Program (Pennsylvania and Maryland)](https://us.fundsforngos.org/type-of-grantgrant/altoona-curve-charities-grant-program-pennsylvania-and-maryland/) | Altoona Curve Charities | $1000 to $10,000 | Maryland, Pennsylvania | not yet |
 | 2026-12-14 | [Call for Applications for Non-Profit Grant & Banner Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-non-profit-grant-banner-program-arizona/) | Town of Queen Creek | Not Available | Arizona | not yet |
 | 2026-12-15 | [Applications Open for Senior Programs of Santa Barbara Grants – California](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-senior-programs-of-santa-barbara-grants-california/) | Santa Barbara Foundation | Not Available | California | not yet |
@@ -166,7 +165,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 - [By state](lists/by-state.md): where the funder or program is based, for state and local programs
 - [International](lists/international.md) (86): calls from outside the US; deadlines not parsed
 - [Leads from news sources](lists/leads.md) (5): articles about funding, not applications
-- [Closed](lists/closed.md) (61): past deadlines, useful for planning next cycle
+- [Closed](lists/closed.md) (62): past deadlines, useful for planning next cycle
 - [Funder locations](data/funder-locations.json): addresses and coordinates for named funders, collected by AI agents and all unreviewed
 - Raw data: [data/opportunities.json](data/opportunities.json), [data/opportunities.csv](data/opportunities.csv)
 

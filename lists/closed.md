@@ -4,6 +4,7 @@ Past deadlines. Many programs repeat every year.
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
+| Closed 2026-12-13 | [Apply now for Horizon Education Grant Program – South Carolina](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-horizon-education-grant-program-south-carolina/) | Arras Foundation | $1000 to $10,000 | South Carolina |
 | Closed 2026-12-11 | [Maine: Statewide Agriculture Education Organization Grant Program](https://us.fundsforngos.org/type-of-grantgrant/maine-statewide-agriculture-education-organization-grant-program/) | Maine Agriculture in the Classroom | $1000 to $10,000 | Maine |
 | Closed 2026-12-11 | [Apply now for Emergency Relief Fund (Minnesota)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-emergency-relief-fund-minnesota/) | Metropolitan Regional Arts Council | Less than […] The post Apply now for Emergency Relief Fund (Minnesota) first appeared on fundsforNGOs - United States . | Minnesota |
 | Closed 2026-12-11 | [2026 Agriculture Leadership Grant Program (Maine)](https://us.fundsforngos.org/type-of-grantgrant/2026-agriculture-leadership-grant-program-maine/) | Maine Agriculture in the Classroom | Less than $1000 | Maine |

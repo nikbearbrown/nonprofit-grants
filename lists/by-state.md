@@ -332,12 +332,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-07 | [Submit Applications for New Music Creator Fund](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-new-music-creator-fund/) | New Music USA | $1000 to $10,000 |
 | Rolling or not stated | [Apply now for Arts Journalism Grants](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-journalism-grants/) | South Arts |  |
 
-## South Carolina
-
-| Deadline | Opportunity | Funder | Amount |
-|---|---|---|---|
-| 2026-12-13 | [Apply now for Horizon Education Grant Program – South Carolina](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-horizon-education-grant-program-south-carolina/) | Arras Foundation | $1000 to $10,000 |
-
 ## South Dakota
 
 | Deadline | Opportunity | Funder | Amount |
