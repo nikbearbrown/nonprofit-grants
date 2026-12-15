@@ -1,13 +1,13 @@
 # Nonprofit grants
 
 An open list of small grants, technology credits and fellowships that a nonprofit could apply for. It is
-not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-14.
+not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-15.
 
 Listings are leads, not endorsements or awards. Rows marked "not yet" come from aggregator sites: read the funder's own page before applying. Dates are sponsor deadlines as listed by the source. This list does not
 apply for anything on anyone's behalf.
 
-**141** open with a deadline · **60** rolling or no deadline stated · **86** international ·
-**5** leads from news sources · **62** closed (kept for next year's cycle).
+**148** open with a deadline · **61** rolling or no deadline stated · **89** international ·
+**5** leads from news sources · **64** closed (kept for next year's cycle).
 
 Humanitarians AI keeps its own shortlist in [hai-grants](https://github.com/nikbearbrown/hai-grants); the rows
 that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.json).
@@ -16,8 +16,6 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 | Deadline | Opportunity | Funder | Amount | Where | Checked |
 |---|---|---|---|---|---|
-| 2026-12-14 | [Altoona Curve Charities Grant Program (Pennsylvania and Maryland)](https://us.fundsforngos.org/type-of-grantgrant/altoona-curve-charities-grant-program-pennsylvania-and-maryland/) | Altoona Curve Charities | $1000 to $10,000 | Maryland, Pennsylvania | not yet |
-| 2026-12-14 | [Call for Applications for Non-Profit Grant & Banner Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-non-profit-grant-banner-program-arizona/) | Town of Queen Creek | Not Available | Arizona | not yet |
 | 2026-12-15 | [Applications Open for Senior Programs of Santa Barbara Grants – California](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-senior-programs-of-santa-barbara-grants-california/) | Santa Barbara Foundation | Not Available | California | not yet |
 | 2026-12-15 | [Apply now for David Risberg Memorial Affiliate Grants (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-david-risberg-memorial-affiliate-grants-missouri/) | Conservation Federation of Missouri | $1000 to $10,000 | Missouri | not yet |
 | 2026-12-15 | [Call for Applications for Baltimore Women’s Giving Circle in Maryland](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-baltimore-womens-giving-circle-in-maryland/) | Baltimore Community Foundation | $10,000 to $100,000 | Maryland | not yet |
@@ -76,24 +74,32 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-01-13 | [Call for Applications for Creative Forces Grant Program](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-creative-forces-grant-program/) | Mid-America Arts Alliance | $10,000 to $100,000 Grant […] The post Call for Applications for Creative Forces Grant Program first appeared on fundsforNGOs - United States . | All States | not yet |
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available | California | not yet |
 | 2027-01-14 | [Call for Applications for Edna E. Harrell Community Children’s Fund – Oregon](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-edna-e-harrell-community-childrens-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 | Oregon | not yet |
+| 2027-01-14 | [CBK Small Grants Program for Nonprofit Organizations](https://us.fundsforngos.org/type-of-grantgrant/cbk-small-grants-program-for-nonprofit-organizations/) | Kenosha Community Foundation | Not Mentioned | Wisconsin | not yet |
 | 2027-01-15 | [2027-2028 Community Development Block Grant – New York](https://us.fundsforngos.org/type-of-grantgrant/2027-2028-community-development-block-grant-new-york/) | City of White Plains | $10,000 to $100,000 | New York City: White Plains | not yet |
 | 2027-01-15 | [Applications Open for Community Grant Program (Arkansas)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-community-grant-program-arkansas/) | Arkansas Farm Bureau Foundation | $1000 to $10,000 | Arkansas | not yet |
+| 2027-01-15 | [Applications Open for Core Support Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-core-support-grant-program-ohio/) | Community Foundation of the Mahoning Valley | $1000 to $10,000 | Ohio | not yet |
 | 2027-01-15 | [Applications Open for Penguin Random House Creative Writing Awards](https://us.fundsforngos.org/type-of-grantawards-and-prizes/applications-open-for-penguin-random-house-creative-writing-awards/) | Penguin Random House | $1000 to $10,000 | All States | not yet |
 | 2027-01-15 | [Applications Open for Quarterly Micro Grant Program (Texas)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-quarterly-micro-grant-program-texas/) | Texas Historical Foundation | $10,000 to $100,000 | Texas | not yet |
 | 2027-01-15 | [Applications Open for StartUp Program Grants – Delaware](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-startup-program-grants-delaware/) | Delaware Division of the Arts | $1000 to $10,000 | Delaware | not yet |
+| 2027-01-15 | [Applications Open for Trumbull Memorial Health Foundation – Ohio](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-trumbull-memorial-health-foundation-ohio/) | Trumbull Memorial Health Foundation | $10,000 to $100,000 | Ohio | not yet |
 | 2027-01-15 | [Apply now for Capacity Building Project Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-capacity-building-project-program-new-york/) | University of Rochester Environmental Health Sciences Center (EHSC) | $1000 to $10,000 | New York | not yet |
 | 2027-01-15 | [Apply now for Community Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-grant-program-wisconsin/) | Eau Claire Community Foundation (ECCF) | $10,000 to $100,000 | Wisconsin | not yet |
 | 2027-01-15 | [Apply now for Douglas Community Fund (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-douglas-community-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 | Oregon | not yet |
 | 2027-01-15 | [Apply now for Sacramento Film + Media Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-sacramento-film-media-grant-program-california/) | Sacramento Film + Media | $1000 to $10,000 | California | not yet |
 | 2027-01-15 | [Apply now for Trail Stewardship Program – Montana](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-trail-stewardship-program-montana/) | Fish, Wildlife & Parks | $10,000 to $100,000 Grant […] The post Apply now for Trail Stewardship Program – Montana first appeared on fundsforNGOs - United States . | Montana | not yet |
 | 2027-01-15 | [Apply now for Underprivileged Children Fund (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-underprivileged-children-fund-kansas/) | Nemaha County STEP Foundation | Not Available | Kansas | not yet |
+| 2027-01-15 | [Apply now for Youth Violence Prevention Initiative Grant Program](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-youth-violence-prevention-initiative-grant-program/) | Roy A. Hunt Foundation | $10,000 to $100,000 | Florida, Pennsylvania | not yet |
+| 2027-01-15 | [Call for Applications for Community Development Initiative (Massachusetts and Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-community-development-initiative-massachusetts-and-pennsylvania/) | Roy A. Hunt Foundation | $100,000 to $500,000 | Massachusetts and Pennsylvania | not yet |
 | 2027-01-15 | [Call for Applications for Community Impact Grants – Connecticut](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-community-impact-grants-connecticut/) | Community Foundation of Eastern Connecticut | Not Available | Connecticut | not yet |
 | 2027-01-15 | [Call for Applications for Individual Artist Fellowship (Tennessee)](https://us.fundsforngos.org/type-of-grantfellowship/call-for-applications-for-individual-artist-fellowship-tennessee/) | Tennessee Arts Commission | $1000 to $10,000 | Tennessee | not yet |
+| 2027-01-15 | [Community Arts Initiative: The Artist Project 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/community-arts-initiative-the-artist-project-2027-massachusetts/) | Museum of Fine Arts Boston | $10,000 to $100,000 | Massachusetts City: Boston | not yet |
+| 2027-01-15 | [Community Forward Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/community-forward-grant-program-ohio/) | Community Forward Grant Program ( | Not Available | Ohio | not yet |
 | 2027-01-15 | [Impact100 Garden State Grant Program 2027 – New Jersey](https://us.fundsforngos.org/type-of-grantgrant/impact100-garden-state-grant-program-2027-new-jersey/) | Impact100 Garden State | $10,000 to $100,000 | New Jersey | not yet |
 | 2027-01-15 | [Leo Niessen, Jr. Charitable Trust Grant Program (Pennsylvania, New Jersey)](https://us.fundsforngos.org/type-of-grantgrant/leo-niessen-jr-charitable-trust-grant-program-pennsylvania-new-jersey/) | Leo Niessen, Jr. Charitable Trust | Not Available | New Jersey, Pennsylvania | not yet |
 | 2027-01-15 | [Methow Valley Fund Legacy Grants in Washington](https://us.fundsforngos.org/type-of-grantgrant/methow-valley-fund-legacy-grants-in-washington/) | Community Foundation of NCW | $10,000 to $100,000 | Washington | not yet |
 | 2027-01-15 | [Nemaha County STEP Foundation Grants (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/nemaha-county-step-foundation-grants-kansas/) | Nemaha County STEP Foundation | Not Available | Kansas | not yet |
 | 2027-01-15 | [SLCF Community Grants 2027 – Montana](https://us.fundsforngos.org/type-of-grantgrant/slcf-community-grants-2027-montana/) | Seeley Lake Community Foundation | $1000 to $10,000 | Montana | not yet |
+| 2027-01-15 | [Submit Applications Community Forward Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-community-forward-grant-program-ohio/) | Community Foundation of the Mahoning Valley | $1000 to $10,000 | Ohio | not yet |
 | 2027-01-15 | [Submit Applications for CDBG Grant Program 2027-2028(Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-cdbg-grant-program-2027-2028massachusetts/) | Town of Arlington | Not Available | Massachusetts | not yet |
 | 2027-01-15 | [Submit Applications for Community Development Block Grant Program (Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-development-block-grant-program-pennsylvania/) | York County Planning Commission | Not Available | Pennsylvania | not yet |
 | 2027-01-16 | [Arts & Humanities Cultural Grants in Texas](https://us.fundsforngos.org/type-of-grantgrant/arts-humanities-cultural-grants-in-texas/) | Rowlett Arts and Humanities Commission | $1000 to $10,000 | Texas | not yet |
@@ -149,6 +155,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-03-01 | [Arts Stabilization Fund Grants in Delaware](https://us.fundsforngos.org/type-of-grantgrant/arts-stabilization-fund-grants-in-delaware/) | Delaware Division of the Arts | […] The post Arts Stabilization Fund Grants in Delaware first appeared on fundsforNGOs - United States . | Delaware | not yet |
 | 2027-03-01 | [Call for Applications for Education Resource Grants (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-education-resource-grants-delaware/) | Delaware Division of the Arts | $10,000 to $100,000 | Delaware | not yet |
 | 2027-03-10 | [Submit Applications for Flash Grants (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-flash-grants-north-carolina/) | North Carolina Biotechnology Center | $10,000 to $100,000 | North Carolina | not yet |
+| 2027-04-01 | [Community Grants Program in Minnesota](https://us.fundsforngos.org/type-of-grantgrant/community-grants-program-in-minnesota/) | Patrick and Aimee Butler Family Foundation | $10,000 to $100,000 | Minnesota | not yet |
 | 2027-04-01 | [Pennsylvania Restaurant & Lodging Association Educational Foundation Scholarship 2027](https://us.fundsforngos.org/type-of-grantscholarship/pennsylvania-restaurant-lodging-association-educational-foundation-scholarship-2027/) | Pennsylvania Restaurant & Lodging Association | $1000 to $10,000 | Pennsylvania | not yet |
 | 2027-05-30 | [Harold J. Miossi Charitable Trust Grant in California](https://us.fundsforngos.org/type-of-grantgrant/harold-j-miossi-charitable-trust-grant-in-california/) | Harold J. Miossi Charitable Trust | […] The post Harold J. Miossi Charitable Trust Grant in California first appeared on fundsforNGOs - United States . | California | not yet |
 | 2027-06-30 | [SBIR/STTR Match Program 2027 (Illinois)](https://us.fundsforngos.org/type-of-grantprogram/sbir-sttr-match-program-2027-illinois/) | Illinois Department of Commerce & Economic Opportunity | $10,000 to $100,000 | Illinois | not yet |
@@ -160,12 +167,12 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 ## Browse another way
 
-- [Rolling or no deadline stated](lists/rolling.md) (60): credits, programs and calls with no posted date
+- [Rolling or no deadline stated](lists/rolling.md) (61): credits, programs and calls with no posted date
 - [By topic](topics/README.md): education, health, arts, technology and more
 - [By state](lists/by-state.md): where the funder or program is based, for state and local programs
-- [International](lists/international.md) (86): calls from outside the US; deadlines not parsed
+- [International](lists/international.md) (89): calls from outside the US; deadlines not parsed
 - [Leads from news sources](lists/leads.md) (5): articles about funding, not applications
-- [Closed](lists/closed.md) (62): past deadlines, useful for planning next cycle
+- [Closed](lists/closed.md) (64): past deadlines, useful for planning next cycle
 - [Funder locations](data/funder-locations.json): addresses and coordinates for named funders, collected by AI agents and all unreviewed
 - Raw data: [data/opportunities.json](data/opportunities.json), [data/opportunities.csv](data/opportunities.csv)
 

@@ -13,7 +13,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-14 | [Call for Applications for Non-Profit Grant & Banner Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-non-profit-grant-banner-program-arizona/) | Town of Queen Creek | Not Available |
 | 2027-01-08 | [Summer Youth Program Fund in Arizona](https://us.fundsforngos.org/type-of-grantgrant/summer-youth-program-fund-in-arizona/) | Arizona Community Foundation | $10,000 to $100,000 |
 | Rolling or not stated | [Apply now for CORE Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-core-grants-arizona/) | Community Foundation for Southern Arizona |  |
 
@@ -92,6 +91,12 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-07 | [Florida: Community Investment Grants 2027-2028](https://us.fundsforngos.org/type-of-grantgrant/florida-community-investment-grants-2027-2028/) | United Way of Collier and the Keys | Not Available […] The post Florida: Community Investment Grants 2027-2028 first appeared on fundsforNGOs - United States . |
 | 2027-01-08 | [Community Foundation Tampa Bay Grant Program – Florida](https://us.fundsforngos.org/type-of-grantgrant/community-foundation-tampa-bay-grant-program-florida/) | Community Foundation Tampa Bay | […] The post Community Foundation Tampa Bay Grant Program – Florida first appeared on fundsforNGOs - United States . |
 | 2027-01-20 | [Florida: Women’s Giving Alliance Grant Program](https://us.fundsforngos.org/type-of-grantgrant/florida-womens-giving-alliance-grant-program/) | Women’s Giving Alliance | $100,000 to $500,000 |
+
+## Florida, Pennsylvania
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2027-01-15 | [Apply now for Youth Violence Prevention Initiative Grant Program](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-youth-violence-prevention-initiative-grant-program/) | Roy A. Hunt Foundation | $10,000 to $100,000 |
 
 ## Georgia
 
@@ -175,12 +180,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2027-01-29 | [Consumptive Use Mitigation Grant Program 2027](https://us.fundsforngos.org/type-of-grantgrant/consumptive-use-mitigation-grant-program-2027/) | Susquehanna River Basin Commission | $10,000 to $100,000 |
 
-## Maryland, Pennsylvania
-
-| Deadline | Opportunity | Funder | Amount |
-|---|---|---|---|
-| 2026-12-14 | [Altoona Curve Charities Grant Program (Pennsylvania and Maryland)](https://us.fundsforngos.org/type-of-grantgrant/altoona-curve-charities-grant-program-pennsylvania-and-maryland/) | Altoona Curve Charities | $1000 to $10,000 |
-
 ## Massachusetts
 
 | Deadline | Opportunity | Funder | Amount |
@@ -190,6 +189,18 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-22 | [Innovation Ecosystem Program 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/innovation-ecosystem-program-2027-massachusetts/) | Massachusetts Clean Energy Technology Center | $500,000 to $1 million […] The post Innovation Ecosystem Program 2027 (Massachusetts) first appeared on fundsforNGOs - United States . |
 | 2027-02-26 | [Equity Workforce Training Implementation Grants 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/equity-workforce-training-implementation-grants-2027-massachusetts/) | Massachusetts Clean Energy Technology Center (MassCEC) | $500,000 to $1 million |
 | Rolling or not stated | [Applications Open for Tourism Fund Grants (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-tourism-fund-grants-massachusetts/) | Town of Provincetown | Not Available |
+
+## Massachusetts City: Boston
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2027-01-15 | [Community Arts Initiative: The Artist Project 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/community-arts-initiative-the-artist-project-2027-massachusetts/) | Museum of Fine Arts Boston | $10,000 to $100,000 |
+
+## Massachusetts and Pennsylvania
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2027-01-15 | [Call for Applications for Community Development Initiative (Massachusetts and Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-community-development-initiative-massachusetts-and-pennsylvania/) | Roy A. Hunt Foundation | $100,000 to $500,000 |
 
 ## Michigan
 
@@ -207,6 +218,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-01-08 | [Minnesota: Community-Based Suicide Prevention Coalition Grant Program 2027](https://us.fundsforngos.org/type-of-grantgrant/minnesota-community-based-suicide-prevention-coalition-grant-program-2027/) | Minnesota Department of Health (MDH) | $100,000 to $500,000 |
+| 2027-04-01 | [Community Grants Program in Minnesota](https://us.fundsforngos.org/type-of-grantgrant/community-grants-program-in-minnesota/) | Patrick and Aimee Butler Family Foundation | $10,000 to $100,000 |
 
 ## Missouri
 
@@ -280,6 +292,10 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-15 | [Submit Applications for Vernon L. Odom Fund – Ohio](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vernon-l-odom-fund-ohio/) | Akron Community Foundation | Not Available |
+| 2027-01-15 | [Applications Open for Core Support Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-core-support-grant-program-ohio/) | Community Foundation of the Mahoning Valley | $1000 to $10,000 |
+| 2027-01-15 | [Applications Open for Trumbull Memorial Health Foundation – Ohio](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-trumbull-memorial-health-foundation-ohio/) | Trumbull Memorial Health Foundation | $10,000 to $100,000 |
+| 2027-01-15 | [Community Forward Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/community-forward-grant-program-ohio/) | Community Forward Grant Program ( | Not Available |
+| 2027-01-15 | [Submit Applications Community Forward Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-community-forward-grant-program-ohio/) | Community Foundation of the Mahoning Valley | $1000 to $10,000 |
 | 2027-02-19 | [Applications Open for Responsive Grants- Ohio](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-responsive-grants-ohio/) | Community Health Foundation | $1000 to $10,000 |
 | Rolling or not stated | [Robert E. Lucas Memorial Fund 2027 – Ohio](https://us.fundsforngos.org/type-of-grantgrant/robert-e-lucas-memorial-fund-2027-ohio/) | Clinton County Foundation | $1000 to $10,000 |
 
@@ -399,6 +415,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
+| 2027-01-14 | [CBK Small Grants Program for Nonprofit Organizations](https://us.fundsforngos.org/type-of-grantgrant/cbk-small-grants-program-for-nonprofit-organizations/) | Kenosha Community Foundation | Not Mentioned |
 | 2027-01-15 | [Apply now for Community Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-grant-program-wisconsin/) | Eau Claire Community Foundation (ECCF) | $10,000 to $100,000 |
 | 2027-02-01 | [AnnMarie Foundation Grant Program – Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/annmarie-foundation-grant-program-wisconsin/) | AnnMarie Foundation | Not Available |
 | Rolling or not stated | [Funds For Greater Green Bay Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/funds-for-greater-green-bay-grants-in-wisconsin/) | Greater Green Bay Community Foundation |  |

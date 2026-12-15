@@ -22,6 +22,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Applications Open for Steno National Collaborative Grant (Denmark)](https://www.fundsforngos.org/how-to-apply/applications-open-for-steno-national-collaborative-grant-denmark/) |  |  |
 | [Apply for Annual Activity and New Initiative Culture Grant Programs (Canada)](https://www.fundsforngos.org/how-to-apply/apply-for-annual-activity-and-new-initiative-culture-grant-programs-canada/) |  |  |
 | [Apply for Celebrate Urban Birds Mini-Grants for Environmental Education](https://www.fundsforngos.org/how-to-apply/apply-for-celebrate-urban-birds-mini-grants-for-environmental-education/) |  |  |
+| [Apply for India Delegation for New Zealand Agri-tech and Agri-innovation Entrepreneurs and Business Leaders](https://www.fundsforngos.org/how-to-apply/apply-for-india-delegation-for-new-zealand-agri-tech-and-agri-innovation-entrepreneurs-and-business-leaders/) |  |  |
 | [Apply for Jean Monnet Actions for Other Fields of Education and Training – Teacher Training](https://www.fundsforngos.org/how-to-apply/apply-for-jean-monnet-actions-for-other-fields-of-education-and-training-teacher-training/) |  |  |
 | [Apply for National Animal Disease Preparedness and Response State Preparedness Funding Program (United States)](https://www.fundsforngos.org/how-to-apply/apply-for-national-animal-disease-preparedness-and-response-state-preparedness-funding-program-united-states/) |  |  |
 | [Apply for New Initiative Grant for Regina Community Initiatives (Canada)](https://www.fundsforngos.org/how-to-apply/apply-for-new-initiative-grant-for-regina-community-initiatives-canada/) |  |  |
@@ -55,6 +56,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Call for Ukrainian Non-Profit Organisations to Join Future Humanitarian and Recovery Initiatives](https://www.fundsforngos.org/how-to-apply/call-for-ukrainian-non-profit-organisations-to-join-future-humanitarian-and-recovery-initiatives/) |  |  |
 | [Canada Fund for Local Initiatives – Vanuatu 2026](https://www.fundsforngos.org/how-to-apply/canada-fund-for-local-initiatives-vanuatu-2026/) |  |  |
 | [CFAs: Feasibility Studies to Inform the Design of Future Clinical Trials (United States)](https://www.fundsforngos.org/how-to-apply/cfas-feasibility-studies-to-inform-the-design-of-future-clinical-trials-united-states/) |  |  |
+| [CFAs: Securing Gains and Securing Rights by Advancing Women’s Participation in Governance, Peace and Security (Zimbabwe)](https://www.fundsforngos.org/how-to-apply/cfas-securing-gains-and-securing-rights-by-advancing-womens-participation-in-governance-peace-and-security-zimbabwe/) |  |  |
 | [CFAs: Severn Waste Services Community Action Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/cfas-severn-waste-services-community-action-fund-united-kingdom/) |  |  |
 | [CFPs: Skills Training and Employment/Business Support Pathways in the Northern Cape (South Africa)](https://www.fundsforngos.org/how-to-apply/cfps-skills-training-and-employment-business-support-pathways-in-the-northern-cape-south-africa/) |  |  |
 | [City of Edmonton Music Prize for Edmonton Artists (Canada)](https://www.fundsforngos.org/how-to-apply/city-of-edmonton-music-prize-for-edmonton-artists-canada/) |  |  |
@@ -68,6 +70,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [NOFO: Jean Monnet Network on external policy EU-Canada](https://www.fundsforngos.org/how-to-apply/nofo-jean-monnet-network-on-external-policy-eu-canada/) |  |  |
 | [Nominations open for IWT Challenge Fund Main Grants (United Kingdom)](https://www.fundsforngos.org/how-to-apply/nominations-open-for-iwt-challenge-fund-main-grants-united-kingdom/) |  |  |
 | [Nominations Open for Land and Soil Management Award](https://www.fundsforngos.org/how-to-apply/nominations-open-for-land-and-soil-management-award/) |  |  |
+| [Nominations Open for MacRobert Award (United Kingdom)](https://www.fundsforngos.org/how-to-apply/nominations-open-for-macrobert-award-united-kingdom/) |  |  |
 | [Open Call for ESA Φ-LAB Grand Marathon](https://www.fundsforngos.org/how-to-apply/open-call-for-esa-%cf%86-lab-grand-marathon/) |  |  |
 | [Open Call for Hosting Grant Program (Canada)](https://www.fundsforngos.org/how-to-apply/open-call-for-hosting-grant-program-canada/) |  |  |
 | [Open Call: Canada Fund for Local Initiatives – Papua New Guinea](https://www.fundsforngos.org/how-to-apply/open-call-canada-fund-for-local-initiatives-papua-new-guinea/) |  |  |

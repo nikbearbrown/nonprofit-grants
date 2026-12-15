@@ -4,6 +4,8 @@ Past deadlines. Many programs repeat every year.
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
+| Closed 2026-12-14 | [Altoona Curve Charities Grant Program (Pennsylvania and Maryland)](https://us.fundsforngos.org/type-of-grantgrant/altoona-curve-charities-grant-program-pennsylvania-and-maryland/) | Altoona Curve Charities | $1000 to $10,000 | Maryland, Pennsylvania |
+| Closed 2026-12-14 | [Call for Applications for Non-Profit Grant & Banner Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-non-profit-grant-banner-program-arizona/) | Town of Queen Creek | Not Available | Arizona |
 | Closed 2026-12-13 | [Apply now for Horizon Education Grant Program – South Carolina](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-horizon-education-grant-program-south-carolina/) | Arras Foundation | $1000 to $10,000 | South Carolina |
 | Closed 2026-12-11 | [Maine: Statewide Agriculture Education Organization Grant Program](https://us.fundsforngos.org/type-of-grantgrant/maine-statewide-agriculture-education-organization-grant-program/) | Maine Agriculture in the Classroom | $1000 to $10,000 | Maine |
 | Closed 2026-12-11 | [Apply now for Emergency Relief Fund (Minnesota)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-emergency-relief-fund-minnesota/) | Metropolitan Regional Arts Council | Less than […] The post Apply now for Emergency Relief Fund (Minnesota) first appeared on fundsforNGOs - United States . | Minnesota |
