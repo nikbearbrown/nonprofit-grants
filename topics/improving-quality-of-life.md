@@ -14,4 +14,5 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Rolling or not stated | [Applications Open for CORE Grant Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-core-grant-program-arizona/) |  |  | - |
 | Rolling or not stated | [Apply now for CORE Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-core-grants-arizona/) | Community Foundation for Southern Arizona |  | Arizona |
 | Rolling or not stated | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  | Iowa |
+| Rolling or not stated | [Valley Arts Initiative 2027 (Minnesota and Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/valley-arts-initiative-2027-minnesota-and-wisconsin/) |  |  | - |
 | Rolling or not stated | [Virginia: External Agency Grant Program](https://us.fundsforngos.org/type-of-grantgrant/virginia-external-agency-grant-program/) | City of Roanoke | $100,000 to $500,000 | County: All Counties |

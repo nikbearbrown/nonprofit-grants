@@ -4,6 +4,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
+| 2027-01-08 | [Arts, Humanities & Historic Preservation Grants 2027 (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/arts-humanities-historic-preservation-grants-2027-wisconsin/) | Sauk County Extension Education Arts and Culture Committee | $1000 […] The post Arts, Humanities & Historic Preservation Grants 2027 (Wisconsin) first appeared on fundsforNGOs - United States . | Wisconsin |
 | 2027-01-15 | [Applications Open for Quarterly Micro Grant Program (Texas)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-quarterly-micro-grant-program-texas/) | Texas Historical Foundation | $10,000 to $100,000 | Texas |
 | 2027-01-15 | [Impact100 Garden State Grant Program 2027 – New Jersey](https://us.fundsforngos.org/type-of-grantgrant/impact100-garden-state-grant-program-2027-new-jersey/) | Impact100 Garden State | $10,000 to $100,000 | New Jersey |
 | 2027-01-22 | [Submit Applications for Historic Preservation Grant Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-historic-preservation-grant-program-washington/) | Snohomish County | $10,000 to $100,000 | Washington |

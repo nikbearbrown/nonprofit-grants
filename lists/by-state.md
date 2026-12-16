@@ -27,6 +27,8 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-18 | [Submit Applications for Large Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-large-grant-program-california/) | LA84 Foundation | Not Available Grant […] The post Submit Applications for Large Grant Program (California) first appeared on fundsforNGOs - United States . |
+| 2027-01-04 | [The San Marcos Community Foundation Grant Program – California](https://us.fundsforngos.org/type-of-grantgrant/the-san-marcos-community-foundation-grant-program-california/) | The San Marcos Community Foundation | Not Available |
+| 2027-01-08 | [2027–2028 Emergency Solutions Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/2027-2028-emergency-solutions-grant-program-california/) | County of Riverside | $1000 to $10,000 |
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available |
 | 2027-01-13 | [Request for Applications for Aquatic & Recreation Center Level 5 Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-aquatic-recreation-center-level-5-grants-california/) | City of West Hollywood | Not Available […] The post Request for Applications for Aquatic & Recreation Center Level 5 Grants (California) first appeared on fundsforNGOs - United States . |
 | 2027-01-15 | [Apply now for Sacramento Film + Media Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-sacramento-film-media-grant-program-california/) | Sacramento Film + Media | $1000 to $10,000 |
@@ -115,6 +117,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-16 | [Applications Open for Chicago Cause Prize (Illinois)](https://us.fundsforngos.org/type-of-grantawards-and-prizes/applications-open-for-chicago-cause-prize-illinois/) | Orbit Media Studios | $10,000 to $100,000 |
+| 2026-12-31 | [Applications Open for Enter Friends Photo Contest Prize (Illinois)](https://us.fundsforngos.org/type-of-grantawards-and-prizes/applications-open-for-enter-friends-photo-contest-prize-illinois/) | Friends of the Forest Preserves | Less than $1000 |
 | 2027-01-11 | [Illinois: DKG Mini Grant Program](https://us.fundsforngos.org/type-of-grantgrant/illinois-dkg-mini-grant-program/) | Community Foundation of Northern Illinois | Not Available |
 | 2027-02-16 | [Call for Applications for CDBG Small Grants (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-cdbg-small-grants-illinois/) | City of Chicago | $100,000 to $500,000 |
 | 2027-06-30 | [SBIR/STTR Match Program 2027 (Illinois)](https://us.fundsforngos.org/type-of-grantprogram/sbir-sttr-match-program-2027-illinois/) | Illinois Department of Commerce & Economic Opportunity | $10,000 to $100,000 |
@@ -147,6 +150,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2027-01-15 | [Apply now for Underprivileged Children Fund (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-underprivileged-children-fund-kansas/) | Nemaha County STEP Foundation | Not Available |
 | 2027-01-15 | [Nemaha County STEP Foundation Grants (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/nemaha-county-step-foundation-grants-kansas/) | Nemaha County STEP Foundation | Not Available |
+| 2027-01-31 | [Submit Applications for Parsons Area Community Foundation Grant Program (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-parsons-area-community-foundation-grant-program-kansas/) | Parsons Area Community Foundation | Not Mentioned |
 | Rolling or not stated | [Solomon Valley Community Foundation Grant Program in Kansas](https://us.fundsforngos.org/type-of-grantgrant/solomon-valley-community-foundation-grant-program-in-kansas/) | Solomon Valley Community Foundation | Not Available |
 
 ## Kentucky
@@ -155,6 +159,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2027-01-18 | [Felix Martin Jr. Foundation Community Grants Program 2027 (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/felix-martin-jr-foundation-community-grants-program-2027-kentucky/) | Felix Martin Jr. Foundation | Not Available |
 | 2027-01-31 | [PATH Mini Grant Program 2027 (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/path-mini-grant-program-2027-kentucky/) | Lexington-Fayette County Health Department | $1000 to $10,000 |
+| 2027-02-15 | [Kentucky Arts Rising Grant Program for Arts and Cultural Organizations](https://us.fundsforngos.org/type-of-grantgrant/kentucky-arts-rising-grant-program-for-arts-and-cultural-organizations/) | Kentucky Arts Council | […] The post Kentucky Arts Rising Grant Program for Arts and Cultural Organizations first appeared on fundsforNGOs - United States . |
 | Rolling or not stated | [Apply now for Arts Miles Program Grant Program (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-miles-program-grant-program-kentucky/) | Kentucky Arts Council | $1000 to […] The post Apply now for Arts Miles Program Grant Program (Kentucky) first appeared on fundsforNGOs - United States . |
 
 ## Maryland
@@ -211,8 +216,8 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2027-01-05 | [Apply now for Arts Access Grant Program (Minnesota)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-access-grant-program-minnesota/) | Region 2 Arts Council | $1000 to $10,000 |
 | 2027-01-08 | [Minnesota: Community-Based Suicide Prevention Coalition Grant Program 2027](https://us.fundsforngos.org/type-of-grantgrant/minnesota-community-based-suicide-prevention-coalition-grant-program-2027/) | Minnesota Department of Health (MDH) | $100,000 to $500,000 |
-| 2027-04-01 | [Community Grants Program in Minnesota](https://us.fundsforngos.org/type-of-grantgrant/community-grants-program-in-minnesota/) | Patrick and Aimee Butler Family Foundation | $10,000 to $100,000 |
 | 2027-04-01 | [Community Grants Program in Minnesota](https://us.fundsforngos.org/type-of-grantgrant/community-grants-program-in-minnesota-2/) | Patrick and Aimee Butler Family Foundation | $10,000 to $100,000 |
+| 2027-04-01 | [Community Grants Program in Minnesota](https://us.fundsforngos.org/type-of-grantgrant/community-grants-program-in-minnesota/) | Patrick and Aimee Butler Family Foundation | $10,000 to $100,000 |
 
 ## Missouri
 
@@ -278,6 +283,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2026-12-31 | [North Carolina: Paper Cup Recycling Education Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/north-carolina-paper-cup-recycling-education-grants-2026/) | North Carolina Department of Environmental Quality (DEQ) | $10,000 to $100,000 |
 | 2026-12-31 | [Provident Benevolent Foundation Grant Program (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/provident-benevolent-foundation-grant-program-north-carolina/) | Provident Benevolent Foundation | $10,000 to $100,000 |
+| 2027-01-06 | [Apply now for Raleigh Arts Commission Grants (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-raleigh-arts-commission-grants-north-carolina/) | City of Raleigh | Not Mentioned |
 | 2027-01-31 | [Women’s Professional Forum Foundation Grants 2027 (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/womens-professional-forum-foundation-grants-2027-north-carolina/) | Women’s Professional Forum Foundation | $1000 to $10,000 |
 | 2027-02-01 | [Cary Non-Profit General Services Grant Program in North Corolina](https://us.fundsforngos.org/type-of-grantgrant/cary-non-profit-general-services-grant-program-in-north-corolina/) | Town of Cary | Not Available |
 | 2027-02-01 | [The Fund for Mitchell County Grants in North Carolina](https://us.fundsforngos.org/type-of-grantgrant/the-fund-for-mitchell-county-grants-in-north-carolina/) | The Community Foundation of Western North Carolina | $1000 to […] The post The Fund for Mitchell County Grants in North Carolina first appeared on fundsforNGOs - United States . |
@@ -412,6 +418,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
+| 2027-01-08 | [Arts, Humanities & Historic Preservation Grants 2027 (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/arts-humanities-historic-preservation-grants-2027-wisconsin/) | Sauk County Extension Education Arts and Culture Committee | $1000 […] The post Arts, Humanities & Historic Preservation Grants 2027 (Wisconsin) first appeared on fundsforNGOs - United States . |
 | 2027-01-14 | [CBK Small Grants Program for Nonprofit Organizations](https://us.fundsforngos.org/type-of-grantgrant/cbk-small-grants-program-for-nonprofit-organizations/) | Kenosha Community Foundation | Not Mentioned |
 | 2027-01-15 | [Apply now for Community Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-grant-program-wisconsin/) | Eau Claire Community Foundation (ECCF) | $10,000 to $100,000 |
 | 2027-02-01 | [AnnMarie Foundation Grant Program – Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/annmarie-foundation-grant-program-wisconsin/) | AnnMarie Foundation | Not Available |

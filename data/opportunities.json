@@ -2591,6 +2591,27 @@
   "url_verified": false,
   "verified": false
  },
+ "250742596cf38994": {
+  "amount_text": "",
+  "deadline": null,
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "",
+  "id": "250742596cf38994",
+  "last_seen": "2026-12-16",
+  "name": "CFAs: Rebecca Scott Rome Residency for Artists in North West England (UK)",
+  "relevant": false,
+  "source": "fundsforngos",
+  "state": "",
+  "status": "unknown",
+  "summary": "",
+  "tags": [
+   "How to Apply"
+  ],
+  "url": "https://www.fundsforngos.org/how-to-apply/cfas-rebecca-scott-rome-residency-for-artists-in-north-west-england-uk/",
+  "url_verified": false,
+  "verified": false
+ },
  "2533073e8f6606e8": {
   "amount_text": "",
   "deadline": null,
@@ -5883,6 +5904,30 @@
   "url_verified": false,
   "verified": false
  },
+ "5197c7802dd61039": {
+  "amount_text": "Less than $1000",
+  "deadline": "2026-12-31",
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "Friends of the Forest Preserves",
+  "id": "5197c7802dd61039",
+  "last_seen": "2026-12-16",
+  "name": "Applications Open for Enter Friends Photo Contest Prize (Illinois)",
+  "relevant": false,
+  "source": "fundsforngos-us",
+  "state": "Illinois",
+  "status": "open",
+  "summary": "",
+  "tags": [
+   "Grant Duration>Grant Duration Not Mentioned",
+   "Grant Size>Less than $1000",
+   "Type of Eligible Entity>Individuals>Photographers",
+   "Type of Grant>Awards and Prizes"
+  ],
+  "url": "https://us.fundsforngos.org/type-of-grantawards-and-prizes/applications-open-for-enter-friends-photo-contest-prize-illinois/",
+  "url_verified": false,
+  "verified": false
+ },
  "5207d95b0cc69ee6": {
   "amount_text": "Not Available",
   "deadline": "2026-12-01",
@@ -5952,6 +5997,36 @@
    "Disaster Preparedness"
   ],
   "url": "https://www.fundsforngos.org/all-proposals/a-sample-grant-proposal-on-inclusive-disaster-preparedness-improving-early-warning-and-evacuation-support-peoples/",
+  "url_verified": false,
+  "verified": false
+ },
+ "54484236c4e4b8aa": {
+  "amount_text": "",
+  "deadline": null,
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "",
+  "id": "54484236c4e4b8aa",
+  "last_seen": "2026-12-16",
+  "name": "Valley Arts Initiative 2027 (Minnesota and Wisconsin)",
+  "relevant": false,
+  "source": "fundsforngos-us",
+  "state": "",
+  "status": "unknown",
+  "summary": "",
+  "tags": [
+   "Grant Duration>Grant Duration Not Mentioned",
+   "Grant Size>Not Available",
+   "Type of Eligible Entity>Organizations>Faith-based Organizations",
+   "Type of Eligible Entity>Organizations>Latest and Upcoming Grants for Nonprofit Organizations",
+   "Type of Eligible Entity>Organizations>Nonprofits with 501(c)(3)",
+   "Type of Grant>Grant",
+   "Arts & Culture",
+   "Community Development",
+   "Improving Quality of Life",
+   "Innovative"
+  ],
+  "url": "https://us.fundsforngos.org/type-of-grantgrant/valley-arts-initiative-2027-minnesota-and-wisconsin/",
   "url_verified": false,
   "verified": false
  },
@@ -8177,6 +8252,27 @@
   "url_verified": false,
   "verified": false
  },
+ "7937d50f20a893e6": {
+  "amount_text": "",
+  "deadline": null,
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "",
+  "id": "7937d50f20a893e6",
+  "last_seen": "2026-12-16",
+  "name": "Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK)",
+  "relevant": false,
+  "source": "fundsforngos",
+  "state": "",
+  "status": "unknown",
+  "summary": "",
+  "tags": [
+   "How to Apply"
+  ],
+  "url": "https://www.fundsforngos.org/how-to-apply/open-call-rome-residency-in-drawing-painting-and-sculpture-uk/",
+  "url_verified": false,
+  "verified": false
+ },
  "79602cae56d7c5ec": {
   "amount_text": "$100,000 to $500,000",
   "deadline": "2027-02-05",
@@ -10227,6 +10323,31 @@
   "url_verified": false,
   "verified": false
  },
+ "98167ff0a06e7d08": {
+  "amount_text": "Not Available",
+  "deadline": "2027-01-04",
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "The San Marcos Community Foundation",
+  "id": "98167ff0a06e7d08",
+  "last_seen": "2026-12-16",
+  "name": "The San Marcos Community Foundation Grant Program – California",
+  "relevant": false,
+  "source": "fundsforngos-us",
+  "state": "California",
+  "status": "open",
+  "summary": "",
+  "tags": [
+   "Grant Duration>Grant Duration Not Mentioned",
+   "Grant Size>Not Available",
+   "Type of Eligible Entity>Organizations>Latest and Upcoming Grants for Nonprofit Organizations",
+   "Type of Eligible Entity>Organizations>Nonprofits with 501(c)(3)",
+   "Type of Grant>Grant"
+  ],
+  "url": "https://us.fundsforngos.org/type-of-grantgrant/the-san-marcos-community-foundation-grant-program-california/",
+  "url_verified": false,
+  "verified": false
+ },
  "997bdf1b6e1a7953": {
   "amount_text": "",
   "deadline": null,
@@ -11158,6 +11279,30 @@
   "url_verified": false,
   "verified": false
  },
+ "a8a70f06f0eee705": {
+  "amount_text": "$1000 to $10,000",
+  "deadline": "2027-02-17",
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "The Allstate Foundation",
+  "id": "a8a70f06f0eee705",
+  "last_seen": "2026-12-16",
+  "name": "The Allstate Foundation College Service Grants 2027-2028",
+  "relevant": false,
+  "source": "fundsforngos-us",
+  "state": "All States",
+  "status": "open",
+  "summary": "",
+  "tags": [
+   "Grant Duration>Grant Duration Not Mentioned",
+   "Grant Size>$1000 to $10,000",
+   "Type of Eligible Entity>Individuals>Institutions",
+   "Type of Grant>Grant"
+  ],
+  "url": "https://us.fundsforngos.org/type-of-grantgrant/the-allstate-foundation-college-service-grants-2027-2028-2/",
+  "url_verified": false,
+  "verified": false
+ },
  "a905e1040c12205b": {
   "amount_text": "$1000 to $10,000",
   "deadline": "2027-01-31",
@@ -11710,6 +11855,33 @@
    "All about Proposals"
   ],
   "url": "https://www.fundsforngos.org/how-to-write-a-proposal/how-to-describe-a-fiscal-sponsors-role-in-your-ngos-grant-application/",
+  "url_verified": false,
+  "verified": false
+ },
+ "b30f83dda1870993": {
+  "amount_text": "[…] The post Kentucky Arts Rising Grant Program for Arts and Cultural Organizations first appeared on fundsforNGOs - United States .",
+  "deadline": "2027-02-15",
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "Kentucky Arts Council",
+  "id": "b30f83dda1870993",
+  "last_seen": "2026-12-16",
+  "name": "Kentucky Arts Rising Grant Program for Arts and Cultural Organizations",
+  "relevant": false,
+  "source": "fundsforngos-us",
+  "state": "Kentucky",
+  "status": "open",
+  "summary": "",
+  "tags": [
+   "Grant Duration>1 Year",
+   "Grant Size>$1000 to $10,000",
+   "Type of Eligible Entity>Organizations>Arts and Culture Organization",
+   "Type of Grant>Grant",
+   "Arts & Culture",
+   "Community Development",
+   "Creative work"
+  ],
+  "url": "https://us.fundsforngos.org/type-of-grantgrant/kentucky-arts-rising-grant-program-for-arts-and-cultural-organizations/",
   "url_verified": false,
   "verified": false
  },
@@ -13644,6 +13816,33 @@
   "url_verified": false,
   "verified": false
  },
+ "d1e6c13f073b4281": {
+  "amount_text": "Not Mentioned",
+  "deadline": "2027-01-31",
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "Parsons Area Community Foundation",
+  "id": "d1e6c13f073b4281",
+  "last_seen": "2026-12-16",
+  "name": "Submit Applications for Parsons Area Community Foundation Grant Program (Kansas)",
+  "relevant": false,
+  "source": "fundsforngos-us",
+  "state": "Kansas",
+  "status": "open",
+  "summary": "",
+  "tags": [
+   "Grant Duration>Grant Duration Not Mentioned",
+   "Grant Size>Not Mentioned",
+   "Type of Eligible Entity>Organizations>Faith-based Organizations",
+   "Type of Eligible Entity>Organizations>Local Government Agencies",
+   "Type of Eligible Entity>Organizations>Nonprofits with 501(c)(3)",
+   "Type of Eligible Entity>Organizations>Schools",
+   "Type of Grant>Grant"
+  ],
+  "url": "https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-parsons-area-community-foundation-grant-program-kansas/",
+  "url_verified": false,
+  "verified": false
+ },
  "d1eddb78b9fa1453": {
   "amount_text": "",
   "deadline": null,
@@ -14269,6 +14468,38 @@
    "How to Apply"
   ],
   "url": "https://www.fundsforngos.org/how-to-apply/broad-agency-announcement-for-oceanic-and-atmospheric-research-us/",
+  "url_verified": false,
+  "verified": false
+ },
+ "deabd18c7bef9f85": {
+  "amount_text": "$1000 […] The post Arts, Humanities & Historic Preservation Grants 2027 (Wisconsin) first appeared on fundsforNGOs - United States .",
+  "deadline": "2027-01-08",
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "Sauk County Extension Education Arts and Culture Committee",
+  "id": "deabd18c7bef9f85",
+  "last_seen": "2026-12-16",
+  "name": "Arts, Humanities & Historic Preservation Grants 2027 (Wisconsin)",
+  "relevant": false,
+  "source": "fundsforngos-us",
+  "state": "Wisconsin",
+  "status": "open",
+  "summary": "",
+  "tags": [
+   "Grant Duration>Grant Duration Not Mentioned",
+   "Grant Size>$1000 to $10,000",
+   "Type of Eligible Entity>Organizations>Local Government Agencies",
+   "Type of Eligible Entity>Organizations>Municipalities",
+   "Type of Eligible Entity>Organizations>Nonprofits with 501(c)(3)",
+   "Type of Eligible Entity>Organizations>Schools",
+   "Type of Grant>Grant",
+   "Architecture and Planning",
+   "Art History and Preservation",
+   "Arts & Culture",
+   "Community Development",
+   "Dance"
+  ],
+  "url": "https://us.fundsforngos.org/type-of-grantgrant/arts-humanities-historic-preservation-grants-2027-wisconsin/",
   "url_verified": false,
   "verified": false
  },
@@ -15143,6 +15374,33 @@
   "url_verified": false,
   "verified": false
  },
+ "ed9f6d91dfaef2a8": {
+  "amount_text": "$1000 to $10,000",
+  "deadline": "2027-01-08",
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "County of Riverside",
+  "id": "ed9f6d91dfaef2a8",
+  "last_seen": "2026-12-16",
+  "name": "2027–2028 Emergency Solutions Grant Program (California)",
+  "relevant": false,
+  "source": "fundsforngos-us",
+  "state": "California",
+  "status": "open",
+  "summary": "",
+  "tags": [
+   "Grant Duration>Grant Duration Not Mentioned",
+   "Grant Size>$1000 to $10,000",
+   "Type of Eligible Entity>Organizations>Local Government Agencies",
+   "Type of Eligible Entity>Organizations>Nonprofits with 501(c)(3)",
+   "Type of Eligible Entity>Organizations>Tribal Government",
+   "Type of Eligible Entity>Organizations>Tribal Organizations",
+   "Type of Grant>Grant"
+  ],
+  "url": "https://us.fundsforngos.org/type-of-grantgrant/2027-2028-emergency-solutions-grant-program-california/",
+  "url_verified": false,
+  "verified": false
+ },
  "ee5b1bfbe5ec6524": {
   "amount_text": "",
   "deadline": null,
@@ -15281,6 +15539,52 @@
    "Financial Assistance"
   ],
   "url": "https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-rauschenberg-dancer-emergency-grants/",
+  "url_verified": false,
+  "verified": false
+ },
+ "f0e873a9f595b3e7": {
+  "amount_text": "",
+  "deadline": null,
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "",
+  "id": "f0e873a9f595b3e7",
+  "last_seen": "2026-12-16",
+  "name": "Open Call: Realization of Feature Film and Long Animated Film Grant (Netherlands)",
+  "relevant": false,
+  "source": "fundsforngos",
+  "state": "",
+  "status": "unknown",
+  "summary": "",
+  "tags": [
+   "How to Apply"
+  ],
+  "url": "https://www.fundsforngos.org/how-to-apply/open-call-realization-of-feature-film-and-long-animated-film-grant-netherlands/",
+  "url_verified": false,
+  "verified": false
+ },
+ "f135ad0642837208": {
+  "amount_text": "Not Mentioned",
+  "deadline": "2027-01-06",
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "City of Raleigh",
+  "id": "f135ad0642837208",
+  "last_seen": "2026-12-16",
+  "name": "Apply now for Raleigh Arts Commission Grants (North Carolina)",
+  "relevant": false,
+  "source": "fundsforngos-us",
+  "state": "North Carolina",
+  "status": "open",
+  "summary": "",
+  "tags": [
+   "Grant Duration>1 Year",
+   "Grant Size>Not Mentioned",
+   "Type of Eligible Entity>Organizations>Arts and Culture Organization",
+   "Type of Eligible Entity>Organizations>Nonprofits with 501(c)(3)",
+   "Type of Grant>Grant"
+  ],
+  "url": "https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-raleigh-arts-commission-grants-north-carolina/",
   "url_verified": false,
   "verified": false
  },
@@ -15423,6 +15727,32 @@
    "Type of Grant>Fellowship"
   ],
   "url": "https://us.fundsforngos.org/type-of-grantfellowship/applications-open-for-ilsgc-graduate-fellowship/",
+  "url_verified": false,
+  "verified": false
+ },
+ "f4c56902912b6355": {
+  "amount_text": "$10,000 to $100,000",
+  "deadline": "2027-02-01",
+  "eligibility": "",
+  "first_seen": "2026-12-16",
+  "funder": "Greater Toledo Community Foundation",
+  "id": "f4c56902912b6355",
+  "last_seen": "2026-12-16",
+  "name": "FSCGF Civic Engagement and Environmental Impact Grants",
+  "relevant": false,
+  "source": "fundsforngos-us",
+  "state": "All States",
+  "status": "open",
+  "summary": "",
+  "tags": [
+   "Grant Duration>Grant Duration Not Mentioned",
+   "Grant Size>$10,000 to $100,000",
+   "Type of Eligible Entity>Organizations>Charitable Organizations",
+   "Type of Eligible Entity>Organizations>Latest and Upcoming Grants for Nonprofit Organizations",
+   "Type of Eligible Entity>Organizations>Nonprofits with 501(c)(3)",
+   "Type of Grant>Grant"
+  ],
+  "url": "https://us.fundsforngos.org/type-of-grantgrant/fscgf-civic-engagement-and-environmental-impact-grants/",
   "url_verified": false,
   "verified": false
  },

@@ -61,6 +61,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Submit Applications for Vision Arts Grant Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vision-arts-grant-program-oklahoma/) | City of Tulsa |  | Oklahoma | not yet |
 | [The Meadows Foundation Grants in Texas](https://us.fundsforngos.org/type-of-grantgrant/the-meadows-foundation-grants-in-texas/) | The Meadows Foundation | Not Available | Texas | not yet |
 | [UNICEF Venture Fund](https://www.impactopen.org/opportunities/unicef-venture-fund) | UNICEF | Up to $100K equity-free | - | not yet |
+| [Valley Arts Initiative 2027 (Minnesota and Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/valley-arts-initiative-2027-minnesota-and-wisconsin/) |  |  | - | not yet |
 | [Virginia: External Agency Grant Program](https://us.fundsforngos.org/type-of-grantgrant/virginia-external-agency-grant-program/) | City of Roanoke | $100,000 to $500,000 | County: All Counties | not yet |
 | [William G. Baker, Jr. Memorial Fund 2026 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/william-g-baker-jr-memorial-fund-2026-maryland/) |  |  | - | not yet |
 | [William T. Grant Foundation announces Research Grants on Improving the Use of Research Evidence](https://us.fundsforngos.org/type-of-grantgrant/william-t-grant-foundation-announces-research-grants-on-improving-the-use-of-research-evidence/) | William T. Grant Foundation |  | All States | not yet |

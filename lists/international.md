@@ -57,6 +57,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Call for Ukrainian Non-Profit Organisations to Join Future Humanitarian and Recovery Initiatives](https://www.fundsforngos.org/how-to-apply/call-for-ukrainian-non-profit-organisations-to-join-future-humanitarian-and-recovery-initiatives/) |  |  |
 | [Canada Fund for Local Initiatives – Vanuatu 2026](https://www.fundsforngos.org/how-to-apply/canada-fund-for-local-initiatives-vanuatu-2026/) |  |  |
 | [CFAs: Feasibility Studies to Inform the Design of Future Clinical Trials (United States)](https://www.fundsforngos.org/how-to-apply/cfas-feasibility-studies-to-inform-the-design-of-future-clinical-trials-united-states/) |  |  |
+| [CFAs: Rebecca Scott Rome Residency for Artists in North West England (UK)](https://www.fundsforngos.org/how-to-apply/cfas-rebecca-scott-rome-residency-for-artists-in-north-west-england-uk/) |  |  |
 | [CFAs: Securing Gains and Securing Rights by Advancing Women’s Participation in Governance, Peace and Security (Zimbabwe)](https://www.fundsforngos.org/how-to-apply/cfas-securing-gains-and-securing-rights-by-advancing-womens-participation-in-governance-peace-and-security-zimbabwe/) |  |  |
 | [CFAs: Severn Waste Services Community Action Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/cfas-severn-waste-services-community-action-fund-united-kingdom/) |  |  |
 | [CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine)](https://www.fundsforngos.org/how-to-apply/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine/) |  |  |
@@ -80,6 +81,8 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Open Call: Contemporary Use of Crafts (Netherlands)](https://www.fundsforngos.org/how-to-apply/open-call-contemporary-use-of-crafts-netherlands/) |  |  |
 | [Open Call: Gambling Harms Research and Innovation Partnerships: Phase Two (United Kingdom)](https://www.fundsforngos.org/how-to-apply/open-call-gambling-harms-research-and-innovation-partnerships-phase-two-united-kingdom/) |  |  |
 | [Open Call: Knight Science Journalism Academic-Year Fellowship Program](https://www.fundsforngos.org/how-to-apply/open-call-knight-science-journalism-academic-year-fellowship-program/) |  |  |
+| [Open Call: Realization of Feature Film and Long Animated Film Grant (Netherlands)](https://www.fundsforngos.org/how-to-apply/open-call-realization-of-feature-film-and-long-animated-film-grant-netherlands/) |  |  |
+| [Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK)](https://www.fundsforngos.org/how-to-apply/open-call-rome-residency-in-drawing-painting-and-sculpture-uk/) |  |  |
 | [Request for Applications: Rural Action Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/request-for-applications-rural-action-fund-united-kingdom/) |  |  |
 | [Request for Applications: Vilcek Foundation Grants (United States)](https://www.fundsforngos.org/how-to-apply/request-for-applications-vilcek-foundation-grants-united-states/) |  |  |
 | [RFAs: Circular Industry Support Program for Egyptian SMEs](https://www.fundsforngos.org/how-to-apply/rfas-circular-industry-support-program-for-egyptian-smes/) |  |  |
