@@ -26,9 +26,9 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-15 | [Applications Open for Senior Programs of Santa Barbara Grants – California](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-senior-programs-of-santa-barbara-grants-california/) | Santa Barbara Foundation | Not Available |
 | 2026-12-18 | [Submit Applications for Large Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-large-grant-program-california/) | LA84 Foundation | Not Available Grant […] The post Submit Applications for Large Grant Program (California) first appeared on fundsforNGOs - United States . |
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available |
+| 2027-01-13 | [Request for Applications for Aquatic & Recreation Center Level 5 Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-aquatic-recreation-center-level-5-grants-california/) | City of West Hollywood | Not Available […] The post Request for Applications for Aquatic & Recreation Center Level 5 Grants (California) first appeared on fundsforNGOs - United States . |
 | 2027-01-15 | [Apply now for Sacramento Film + Media Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-sacramento-film-media-grant-program-california/) | Sacramento Film + Media | $1000 to $10,000 |
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available |
 | 2027-05-30 | [Harold J. Miossi Charitable Trust Grant in California](https://us.fundsforngos.org/type-of-grantgrant/harold-j-miossi-charitable-trust-grant-in-california/) | Harold J. Miossi Charitable Trust | […] The post Harold J. Miossi Charitable Trust Grant in California first appeared on fundsforNGOs - United States . |
@@ -114,7 +114,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-15 | [Submit Applications for Youth Engagement in Philanthropy Grants (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-youth-engagement-in-philanthropy-grants-illinois/) | DeKalb County Community Foundation | $1000 to $10,000 |
 | 2026-12-16 | [Applications Open for Chicago Cause Prize (Illinois)](https://us.fundsforngos.org/type-of-grantawards-and-prizes/applications-open-for-chicago-cause-prize-illinois/) | Orbit Media Studios | $10,000 to $100,000 |
 | 2027-01-11 | [Illinois: DKG Mini Grant Program](https://us.fundsforngos.org/type-of-grantgrant/illinois-dkg-mini-grant-program/) | Community Foundation of Northern Illinois | Not Available |
 | 2027-02-16 | [Call for Applications for CDBG Small Grants (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-cdbg-small-grants-illinois/) | City of Chicago | $100,000 to $500,000 |
@@ -150,12 +149,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-15 | [Nemaha County STEP Foundation Grants (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/nemaha-county-step-foundation-grants-kansas/) | Nemaha County STEP Foundation | Not Available |
 | Rolling or not stated | [Solomon Valley Community Foundation Grant Program in Kansas](https://us.fundsforngos.org/type-of-grantgrant/solomon-valley-community-foundation-grant-program-in-kansas/) | Solomon Valley Community Foundation | Not Available |
 
-## Kansas City: Parsons
-
-| Deadline | Opportunity | Funder | Amount |
-|---|---|---|---|
-| 2026-12-15 | [Pete & Mary Hughes Impact Fund for Mini-Grants in Kansas](https://us.fundsforngos.org/type-of-grantgrant/pete-mary-hughes-impact-fund-for-mini-grants-in-kansas/) | Parsons Area Community Foundation | $1000 to $10,000 |
-
 ## Kentucky
 
 | Deadline | Opportunity | Funder | Amount |
@@ -168,7 +161,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-15 | [Call for Applications for Baltimore Women’s Giving Circle in Maryland](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-baltimore-womens-giving-circle-in-maryland/) | Baltimore Community Foundation | $10,000 to $100,000 |
 | 2027-01-08 | [Healthy Soils Competitive Fund 2027 – Maryland](https://us.fundsforngos.org/type-of-grantgrant/healthy-soils-competitive-fund-2027-maryland/) | Maryland Department of Agriculture (MDA) | $10,000 to $100,000 |
 | 2027-01-29 | [Community Partnership Grant Program 2027 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/community-partnership-grant-program-2027-maryland/) | Frederick County Government | $10,000 to $100,000 |
 | 2027-02-15 | [Wheaton Cultural Project Grant Program (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/wheaton-cultural-project-grant-program-maryland/) | Arts and Humanities Council of Montgomery County | $1000 to $10,000 |
@@ -217,22 +209,25 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
+| 2027-01-05 | [Apply now for Arts Access Grant Program (Minnesota)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-access-grant-program-minnesota/) | Region 2 Arts Council | $1000 to $10,000 |
 | 2027-01-08 | [Minnesota: Community-Based Suicide Prevention Coalition Grant Program 2027](https://us.fundsforngos.org/type-of-grantgrant/minnesota-community-based-suicide-prevention-coalition-grant-program-2027/) | Minnesota Department of Health (MDH) | $100,000 to $500,000 |
 | 2027-04-01 | [Community Grants Program in Minnesota](https://us.fundsforngos.org/type-of-grantgrant/community-grants-program-in-minnesota/) | Patrick and Aimee Butler Family Foundation | $10,000 to $100,000 |
+| 2027-04-01 | [Community Grants Program in Minnesota](https://us.fundsforngos.org/type-of-grantgrant/community-grants-program-in-minnesota-2/) | Patrick and Aimee Butler Family Foundation | $10,000 to $100,000 |
 
 ## Missouri
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-15 | [Apply now for David Risberg Memorial Affiliate Grants (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-david-risberg-memorial-affiliate-grants-missouri/) | Conservation Federation of Missouri | $1000 to $10,000 |
 | 2026-12-17 | [Missouri: Aurora Area Affiliate Grantmaking Program 2027](https://us.fundsforngos.org/type-of-grantgrant/missouri-aurora-area-affiliate-grantmaking-program-2027/) | Aurora Area Community Foundation | $1000 to $10,000 |
 | 2026-12-18 | [Applications open for Artist Laureate Program 2027 (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-artist-laureate-program-2027-missouri/) | City of Columbia | $1000 to $10,000 |
+| Rolling or not stated | [City of Nixa Façade Grant Program (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/city-of-nixa-facade-grant-program-missouri/) | City of Nixa | $1000 to $10,000 |
 
 ## Montana
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-01-15 | [Apply now for Trail Stewardship Program – Montana](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-trail-stewardship-program-montana/) | Fish, Wildlife & Parks | $10,000 to $100,000 Grant […] The post Apply now for Trail Stewardship Program – Montana first appeared on fundsforNGOs - United States . |
+| 2027-01-15 | [Recreational Trails Program 2027 (Montana)](https://us.fundsforngos.org/type-of-grantgrant/recreational-trails-program-2027-montana/) | Fish, Wildlife & Parks | $10,000 to $100,000 |
 | 2027-01-15 | [SLCF Community Grants 2027 – Montana](https://us.fundsforngos.org/type-of-grantgrant/slcf-community-grants-2027-montana/) | Seeley Lake Community Foundation | $1000 to $10,000 |
 
 ## Nebraska
@@ -259,11 +254,15 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-17 | [Applications Open for William F. Thiel Grants -New York](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-william-f-thiel-grants-new-york/) | Community Foundation for Greater Buffalo | Not Available |
+| 2027-01-08 | [Request for Applications for John F. Wegman Fund – New York](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-john-f-wegman-fund-new-york/) | Rochester Area Community Foundation | $1000 to $10,000 |
 | 2027-01-15 | [Apply now for Capacity Building Project Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-capacity-building-project-program-new-york/) | University of Rochester Environmental Health Sciences Center (EHSC) | $1000 to $10,000 |
+| 2027-01-29 | [2027 Emergency Solutions Grant Program – New York](https://us.fundsforngos.org/type-of-grantgrant/2027-emergency-solutions-grant-program-new-york/) | City of Albany | Not Available |
+| 2027-01-29 | [Community Development Block Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-new-york/) | City of Albany | $100,000 to $500,000 |
 | 2027-01-31 | [Call for Applications for DCLA Premier Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-dcla-premier-grants-new-york/) | Staten Island Arts | $1000 to $10,000 |
 | 2027-02-01 | [Apply now for Neighborhood Business Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-neighborhood-business-grant-program-new-york/) | Citizens Committee for New York City | $1000 to $10,000 |
 | 2027-02-01 | [Literature Writing Grant in New York](https://us.fundsforngos.org/type-of-grantgrant/literature-writing-grant-in-new-york/) | Café Royal Cultural Foundation NYC | $1000 to $10,000 |
 | 2027-02-01 | [Submit Applications for Community Leaders Grants in New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-leaders-grants-in-new-york/) | Citizens Committee for New York City | $1000 to $10,000 |
+| 2027-02-05 | [Community Housing Development Organization Grants 2027 (New York)](https://us.fundsforngos.org/type-of-grantgrant/community-housing-development-organization-grants-2027-new-york/) | City of Albany | $100,000 to $500,000 |
 | Rolling or not stated | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  |
 | Rolling or not stated | [Creative Opportunity Fund for Theatres in New York](https://us.fundsforngos.org/type-of-grantgrant/creative-opportunity-fund-for-theatres-in-new-york/) | Alliance of Resident Theatres/New York |  |
 
@@ -291,7 +290,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-15 | [Submit Applications for Vernon L. Odom Fund – Ohio](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vernon-l-odom-fund-ohio/) | Akron Community Foundation | Not Available |
 | 2027-01-15 | [Applications Open for Core Support Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-core-support-grant-program-ohio/) | Community Foundation of the Mahoning Valley | $1000 to $10,000 |
 | 2027-01-15 | [Applications Open for Trumbull Memorial Health Foundation – Ohio](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-trumbull-memorial-health-foundation-ohio/) | Trumbull Memorial Health Foundation | $10,000 to $100,000 |
 | 2027-01-15 | [Community Forward Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/community-forward-grant-program-ohio/) | Community Forward Grant Program ( | Not Available |
@@ -310,7 +308,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-15 | [Submit Applications for Community Grants – Oregon](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-grants-oregon/) | Oregon Community Foundation | Not Available |
 | 2026-12-17 | [Apply now for Partners in Conservation Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-partners-in-conservation-grant-program-oregon/) | East Multnomah Soil and Water Conservation District | $10,000 to $100,000 |
 | 2026-12-31 | [Submit Applications for Tourism Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-tourism-grant-program-oregon/) | City of Roseburg | $1000 to $10,000 |
 | 2027-01-14 | [Call for Applications for Edna E. Harrell Community Children’s Fund – Oregon](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-edna-e-harrell-community-childrens-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 |

@@ -29,6 +29,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Apply for Youth AI4SDGs Impact Challenge Grant in Asia-Pacific](https://www.fundsforngos.org/how-to-apply/apply-for-youth-ai4sdgs-impact-challenge-grant-in-asia-pacific/) |  |  |
 | [Apply now for Congestion Relief Competitive Grant Program (United States)](https://www.fundsforngos.org/how-to-apply/apply-now-for-congestion-relief-competitive-grant-program-united-states/) |  |  |
 | [Apply now for RESTORE Act Direct Component – Non-Construction Activities (United States)](https://www.fundsforngos.org/how-to-apply/apply-now-for-restore-act-direct-component-non-construction-activities-united-states/) |  |  |
+| [Apply now for Social Cohesion Communities that Support, Remember and Recover Grant (Ukraine)](https://www.fundsforngos.org/how-to-apply/apply-now-for-social-cohesion-communities-that-support-remember-and-recover-grant-ukraine/) |  |  |
 | [Apply now for USGS Cooperative Landslide Hazard Mapping and Assessment Program (United States)](https://www.fundsforngos.org/how-to-apply/apply-now-for-usgs-cooperative-landslide-hazard-mapping-and-assessment-program-united-states/) |  |  |
 | [Apply Now: Canada Fund for Local Initiatives – Solomon Islands](https://www.fundsforngos.org/how-to-apply/apply-now-canada-fund-for-local-initiatives-solomon-islands/) |  |  |
 | [Apply Now: Community Growing Fund for Mid Suffolk Communities (United Kingdom)](https://www.fundsforngos.org/how-to-apply/apply-now-community-growing-fund-for-mid-suffolk-communities-united-kingdom/) |  |  |
@@ -58,6 +59,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [CFAs: Feasibility Studies to Inform the Design of Future Clinical Trials (United States)](https://www.fundsforngos.org/how-to-apply/cfas-feasibility-studies-to-inform-the-design-of-future-clinical-trials-united-states/) |  |  |
 | [CFAs: Securing Gains and Securing Rights by Advancing Women’s Participation in Governance, Peace and Security (Zimbabwe)](https://www.fundsforngos.org/how-to-apply/cfas-securing-gains-and-securing-rights-by-advancing-womens-participation-in-governance-peace-and-security-zimbabwe/) |  |  |
 | [CFAs: Severn Waste Services Community Action Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/cfas-severn-waste-services-community-action-fund-united-kingdom/) |  |  |
+| [CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine)](https://www.fundsforngos.org/how-to-apply/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine/) |  |  |
 | [CFPs: Skills Training and Employment/Business Support Pathways in the Northern Cape (South Africa)](https://www.fundsforngos.org/how-to-apply/cfps-skills-training-and-employment-business-support-pathways-in-the-northern-cape-south-africa/) |  |  |
 | [City of Edmonton Music Prize for Edmonton Artists (Canada)](https://www.fundsforngos.org/how-to-apply/city-of-edmonton-music-prize-for-edmonton-artists-canada/) |  |  |
 | [Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development](https://www.fundsforngos.org/how-to-apply/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development/) |  |  |
@@ -78,6 +80,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Open Call: Contemporary Use of Crafts (Netherlands)](https://www.fundsforngos.org/how-to-apply/open-call-contemporary-use-of-crafts-netherlands/) |  |  |
 | [Open Call: Gambling Harms Research and Innovation Partnerships: Phase Two (United Kingdom)](https://www.fundsforngos.org/how-to-apply/open-call-gambling-harms-research-and-innovation-partnerships-phase-two-united-kingdom/) |  |  |
 | [Open Call: Knight Science Journalism Academic-Year Fellowship Program](https://www.fundsforngos.org/how-to-apply/open-call-knight-science-journalism-academic-year-fellowship-program/) |  |  |
+| [Request for Applications: Rural Action Fund (United Kingdom)](https://www.fundsforngos.org/how-to-apply/request-for-applications-rural-action-fund-united-kingdom/) |  |  |
 | [Request for Applications: Vilcek Foundation Grants (United States)](https://www.fundsforngos.org/how-to-apply/request-for-applications-vilcek-foundation-grants-united-states/) |  |  |
 | [RFAs: Circular Industry Support Program for Egyptian SMEs](https://www.fundsforngos.org/how-to-apply/rfas-circular-industry-support-program-for-egyptian-smes/) |  |  |
 | [RFAs: College and Community Social Innovation Fund Grant (Canada)](https://www.fundsforngos.org/how-to-apply/rfas-college-and-community-social-innovation-fund-grant-canada/) |  |  |

@@ -4,8 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-15 | [Apply now for David Risberg Memorial Affiliate Grants (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-david-risberg-memorial-affiliate-grants-missouri/) | Conservation Federation of Missouri | $1000 to $10,000 | Missouri |
-| 2026-12-15 | [Submit Applications for Vernon L. Odom Fund – Ohio](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vernon-l-odom-fund-ohio/) | Akron Community Foundation | Not Available | Ohio |
 | 2026-12-16 | [Community Development Block Grant Program in Florida](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-florida/) | City of Delray Beach | $10,000 to $100,000 | Florida |
 | 2026-12-17 | [Apply now for Partners in Conservation Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-partners-in-conservation-grant-program-oregon/) | East Multnomah Soil and Water Conservation District | $10,000 to $100,000 | Oregon |
 | 2026-12-18 | [Applications Open for Autzen Foundation Grants (Oregon, Washington)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-autzen-foundation-grants-oregon-washington/) | Autzen Foundation | Not Available | Oregon, Washington |

@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-15 | [Hiring Our Heroes’ Small Business Grant Program](https://us.fundsforngos.org/type-of-grantgrant/hiring-our-heroes-small-business-grant-program/) | Hiring Our Heroes | $10,000 to $100,000 | All States |
 | 2026-12-31 | [2027-2028 Community Impact Grant Program (South Dakota)](https://us.fundsforngos.org/type-of-grantgrant/2027-2028-community-impact-grant-program-south-dakota/) | United Way of the Black Hills | $10,000 to $100,000 | South Dakota |
 | 2026-12-31 | [Applications Open for Hey Helen Grants](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-hey-helen-grants/) | Visionaries Media LLC | $1000 to $10,000 | All States |
 | 2026-12-31 | [Business Freedom Grant Program 2026](https://us.fundsforngos.org/type-of-grantgrant/business-freedom-grant-program-2026/) | Darcy’s Business | Less than $1000 | All States |
