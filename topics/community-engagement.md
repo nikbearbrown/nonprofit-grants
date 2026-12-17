@@ -13,3 +13,4 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-04-01 | [Community Grants Program in Minnesota](https://us.fundsforngos.org/type-of-grantgrant/community-grants-program-in-minnesota/) | Patrick and Aimee Butler Family Foundation | $10,000 to $100,000 | Minnesota |
 | Rolling or not stated | [Creative Communities San Diego Grants 2028 (California)](https://us.fundsforngos.org/type-of-grantgrant/creative-communities-san-diego-grants-2028-california/) |  |  | - |
 | Rolling or not stated | [Request for Proposals Conservation Opportunity Fund 2027 (New Hampshire)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-conservation-opportunity-fund-2027-new-hampshire/) |  |  | - |
+| Rolling or not stated | [Student Led Unity Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/student-led-unity-grant-program-california/) | City of San Pablo |  | California |

@@ -32,9 +32,12 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available |
 | 2027-01-13 | [Request for Applications for Aquatic & Recreation Center Level 5 Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-aquatic-recreation-center-level-5-grants-california/) | City of West Hollywood | Not Available […] The post Request for Applications for Aquatic & Recreation Center Level 5 Grants (California) first appeared on fundsforNGOs - United States . |
 | 2027-01-15 | [Apply now for Sacramento Film + Media Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-sacramento-film-media-grant-program-california/) | Sacramento Film + Media | $1000 to $10,000 |
+| 2027-01-19 | [City of Perris Community Development Block Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/city-of-perris-community-development-block-grant-program-california/) | City of Perris | $500,000 to $1 million |
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available |
 | 2027-05-30 | [Harold J. Miossi Charitable Trust Grant in California](https://us.fundsforngos.org/type-of-grantgrant/harold-j-miossi-charitable-trust-grant-in-california/) | Harold J. Miossi Charitable Trust | […] The post Harold J. Miossi Charitable Trust Grant in California first appeared on fundsforNGOs - United States . |
+| Rolling or not stated | [Applications Open for Small Arts Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-small-arts-grants-california/) | Fleishhacker Foundation |  |
 | Rolling or not stated | [Apply now for Operating Grant Program 2027-2028 – California](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-operating-grant-program-2027-2028-california/) | City of San José |  |
+| Rolling or not stated | [Student Led Unity Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/student-led-unity-grant-program-california/) | City of San Pablo |  |
 
 ## California City: Chino Hills
 
@@ -70,6 +73,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
+| 2027-01-15 | [NFL Foundation Grassroots Program 2027](https://us.fundsforngos.org/type-of-grantgrant/nfl-foundation-grassroots-program-2027/) | NFL Foundation | $100,000 […] The post NFL Foundation Grassroots Program 2027 first appeared on fundsforNGOs - United States . |
 | Rolling or not stated | [Call for Applications for Environmental Mini-Grants Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-environmental-mini-grants-program-washington/) | City of Shoreline | $1000 to $10,000 |
 | Rolling or not stated | [Laurel Race Course Impact Fund Grants 2028 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/laurel-race-course-impact-fund-grants-2028-maryland/) | Arundel Community Development Services (ACDS) | $10,000 to $100,000 |
 | Rolling or not stated | [Virginia: External Agency Grant Program](https://us.fundsforngos.org/type-of-grantgrant/virginia-external-agency-grant-program/) | City of Roanoke | $100,000 to $500,000 |
@@ -89,7 +93,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-16 | [Community Development Block Grant Program in Florida](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-florida/) | City of Delray Beach | $10,000 to $100,000 |
 | 2027-01-07 | [Florida: Community Investment Grants 2027-2028](https://us.fundsforngos.org/type-of-grantgrant/florida-community-investment-grants-2027-2028/) | United Way of Collier and the Keys | Not Available […] The post Florida: Community Investment Grants 2027-2028 first appeared on fundsforNGOs - United States . |
 | 2027-01-08 | [Community Foundation Tampa Bay Grant Program – Florida](https://us.fundsforngos.org/type-of-grantgrant/community-foundation-tampa-bay-grant-program-florida/) | Community Foundation Tampa Bay | […] The post Community Foundation Tampa Bay Grant Program – Florida first appeared on fundsforNGOs - United States . |
 | 2027-01-20 | [Florida: Women’s Giving Alliance Grant Program](https://us.fundsforngos.org/type-of-grantgrant/florida-womens-giving-alliance-grant-program/) | Women’s Giving Alliance | $100,000 to $500,000 |
@@ -116,7 +119,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-16 | [Applications Open for Chicago Cause Prize (Illinois)](https://us.fundsforngos.org/type-of-grantawards-and-prizes/applications-open-for-chicago-cause-prize-illinois/) | Orbit Media Studios | $10,000 to $100,000 |
 | 2026-12-31 | [Applications Open for Enter Friends Photo Contest Prize (Illinois)](https://us.fundsforngos.org/type-of-grantawards-and-prizes/applications-open-for-enter-friends-photo-contest-prize-illinois/) | Friends of the Forest Preserves | Less than $1000 |
 | 2027-01-11 | [Illinois: DKG Mini Grant Program](https://us.fundsforngos.org/type-of-grantgrant/illinois-dkg-mini-grant-program/) | Community Foundation of Northern Illinois | Not Available |
 | 2027-02-16 | [Call for Applications for CDBG Small Grants (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-cdbg-small-grants-illinois/) | City of Chicago | $100,000 to $500,000 |
@@ -136,6 +138,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-02-01 | [Dallas County Foundation Grant Program in Iowa](https://us.fundsforngos.org/type-of-grantgrant/dallas-county-foundation-grant-program-in-iowa/) | Dallas County Foundation | $10,000 to $100,000 |
+| 2027-03-15 | [Sioux County Community Foundation Grants (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/sioux-county-community-foundation-grants-iowa/) | Sioux County Community Foundation | $10,000 to $100,000 |
 | Rolling or not stated | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  |
 
 ## Iowa, Nebraska, South Dakota, Wyoming
@@ -184,6 +187,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-06 | [Apply now for Community Fund (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-fund-massachusetts/) | Cambridge Community Foundation | Not Available |
 | 2027-01-15 | [Submit Applications for CDBG Grant Program 2027-2028(Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-cdbg-grant-program-2027-2028massachusetts/) | Town of Arlington | Not Available |
 | 2027-01-22 | [Innovation Ecosystem Program 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/innovation-ecosystem-program-2027-massachusetts/) | Massachusetts Clean Energy Technology Center | $500,000 to $1 million […] The post Innovation Ecosystem Program 2027 (Massachusetts) first appeared on fundsforNGOs - United States . |
+| 2027-01-31 | [Submit Applications for Collaborative Grants (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-collaborative-grants-massachusetts/) | Brookline Education Foundation | $10,000 to $100,000 |
 | 2027-02-26 | [Equity Workforce Training Implementation Grants 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/equity-workforce-training-implementation-grants-2027-massachusetts/) | Massachusetts Clean Energy Technology Center (MassCEC) | $500,000 to $1 million |
 | Rolling or not stated | [Applications Open for Tourism Fund Grants (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-tourism-fund-grants-massachusetts/) | Town of Provincetown | Not Available |
 
@@ -284,6 +288,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2026-12-31 | [North Carolina: Paper Cup Recycling Education Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/north-carolina-paper-cup-recycling-education-grants-2026/) | North Carolina Department of Environmental Quality (DEQ) | $10,000 to $100,000 |
 | 2026-12-31 | [Provident Benevolent Foundation Grant Program (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/provident-benevolent-foundation-grant-program-north-carolina/) | Provident Benevolent Foundation | $10,000 to $100,000 |
 | 2027-01-06 | [Apply now for Raleigh Arts Commission Grants (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-raleigh-arts-commission-grants-north-carolina/) | City of Raleigh | Not Mentioned |
+| 2027-01-26 | [Apply now for Community Progress Fund (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-progress-fund-north-carolina/) | Z. Smith Reynolds Foundation | $10,000 to […] The post Apply now for Community Progress Fund (North Carolina) first appeared on fundsforNGOs - United States . |
 | 2027-01-31 | [Women’s Professional Forum Foundation Grants 2027 (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/womens-professional-forum-foundation-grants-2027-north-carolina/) | Women’s Professional Forum Foundation | $1000 to $10,000 |
 | 2027-02-01 | [Cary Non-Profit General Services Grant Program in North Corolina](https://us.fundsforngos.org/type-of-grantgrant/cary-non-profit-general-services-grant-program-in-north-corolina/) | Town of Cary | Not Available |
 | 2027-02-01 | [The Fund for Mitchell County Grants in North Carolina](https://us.fundsforngos.org/type-of-grantgrant/the-fund-for-mitchell-county-grants-in-north-carolina/) | The Community Foundation of Western North Carolina | $1000 to […] The post The Fund for Mitchell County Grants in North Carolina first appeared on fundsforNGOs - United States . |
@@ -307,6 +312,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
+| 2027-01-14 | [Apply now for Goddard Foundation Grant Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-goddard-foundation-grant-program-oklahoma/) | The Charles B. Goddard Foundation | Not […] The post Apply now for Goddard Foundation Grant Program (Oklahoma) first appeared on fundsforNGOs - United States . |
 | 2027-01-27 | [Oklahoma Foundation for Excellence announces Fund for Teachers Fellowships](https://us.fundsforngos.org/type-of-grantfellowship/oklahoma-foundation-for-excellence-announces-fund-for-teachers-fellowships/) | Oklahoma Foundation for Excellence | $1000 to […] The post Oklahoma Foundation for Excellence announces Fund for Teachers Fellowships first appeared on fundsforNGOs - United States . |
 | Rolling or not stated | [Submit Applications for Vision Arts Grant Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vision-arts-grant-program-oklahoma/) | City of Tulsa |  |
 

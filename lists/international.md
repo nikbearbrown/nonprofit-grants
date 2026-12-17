@@ -15,9 +15,11 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [8 Funding Sources for Grassroots Human Rights NGOs in Nigeria](https://www.fundsforngos.org/how-to-apply/8-funding-sources-for-grassroots-human-rights-ngos-in-nigeria/) |  |  |
 | [Advancing Patient-Centered Comparative Effectiveness Research (US)](https://www.fundsforngos.org/how-to-apply/advancing-patient-centered-comparative-effectiveness-research-us/) |  |  |
 | [Applications Invited for CYD Doctoral Fellowship Program](https://www.fundsforngos.org/how-to-apply/applications-invited-for-cyd-doctoral-fellowship-program/) |  |  |
+| [Applications Invited for Thriving Girls Fellowship](https://www.fundsforngos.org/how-to-apply/applications-invited-for-thriving-girls-fellowship/) |  |  |
 | [Applications open for Age-Friendly Communities Grant (Canada)](https://www.fundsforngos.org/how-to-apply/applications-open-for-age-friendly-communities-grant-canada/) |  |  |
 | [Applications Open for Eat Right India Photography Contest (India)](https://www.fundsforngos.org/how-to-apply/applications-open-for-eat-right-india-photography-contest-india/) |  |  |
 | [Applications Open for Guts UK/Falk Foundation Awards (United Kingdom)](https://www.fundsforngos.org/how-to-apply/applications-open-for-guts-uk-falk-foundation-awards-united-kingdom/) |  |  |
+| [Applications Open for KWI International Fellowships](https://www.fundsforngos.org/how-to-apply/applications-open-for-kwi-international-fellowships/) |  |  |
 | [Applications Open for NEI Center Core Grant for Vision Research (United States)](https://www.fundsforngos.org/how-to-apply/applications-open-for-nei-center-core-grant-for-vision-research-united-states/) |  |  |
 | [Applications Open for Steno National Collaborative Grant (Denmark)](https://www.fundsforngos.org/how-to-apply/applications-open-for-steno-national-collaborative-grant-denmark/) |  |  |
 | [Apply for Annual Activity and New Initiative Culture Grant Programs (Canada)](https://www.fundsforngos.org/how-to-apply/apply-for-annual-activity-and-new-initiative-culture-grant-programs-canada/) |  |  |
@@ -76,6 +78,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Nominations Open for MacRobert Award (United Kingdom)](https://www.fundsforngos.org/how-to-apply/nominations-open-for-macrobert-award-united-kingdom/) |  |  |
 | [Open Call for ESA Φ-LAB Grand Marathon](https://www.fundsforngos.org/how-to-apply/open-call-for-esa-%cf%86-lab-grand-marathon/) |  |  |
 | [Open Call for Hosting Grant Program (Canada)](https://www.fundsforngos.org/how-to-apply/open-call-for-hosting-grant-program-canada/) |  |  |
+| [Open Call for Thyssen KWI Fellowship Program](https://www.fundsforngos.org/how-to-apply/open-call-for-thyssen-kwi-fellowship-program/) |  |  |
 | [Open Call: Canada Fund for Local Initiatives – Papua New Guinea](https://www.fundsforngos.org/how-to-apply/open-call-canada-fund-for-local-initiatives-papua-new-guinea/) |  |  |
 | [Open Call: Constitution Day Quiz for Indian Citizens](https://www.fundsforngos.org/how-to-apply/open-call-constitution-day-quiz-for-indian-citizens/) |  |  |
 | [Open Call: Contemporary Use of Crafts (Netherlands)](https://www.fundsforngos.org/how-to-apply/open-call-contemporary-use-of-crafts-netherlands/) |  |  |

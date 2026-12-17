@@ -5,6 +5,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Opportunity | Funder | Amount | Where | Checked |
 |---|---|---|---|---|
 | [2027 Health Effects of Low-Level Air Pollution Exposure Research Grant](https://us.fundsforngos.org/type-of-grantgrant/2027-health-effects-of-low-level-air-pollution-exposure-research-grant/) |  |  | - | not yet |
+| [2027 Icicle Fund Community Grant Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/2027-icicle-fund-community-grant-program-washington/) |  |  | - | not yet |
 | [2027 Neighborhood Grant Program – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/2027-neighborhood-grant-program-south-dakota/) |  |  | - | not yet |
 | [Anthropic Claude Corps](https://www.impactopen.org/opportunities/anthropic-claude-corps) | Anthropic | Placed fellow plus $10K | - | not yet |
 | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  | New York | not yet |
@@ -15,6 +16,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Applications Open for Manufacturing 4.0 Grant Program (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-manufacturing-4-0-grant-program-maryland/) | Maryland Department of Commerce |  | Maryland | not yet |
 | [Applications Open for Medi-Cal Capacity Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-medi-cal-capacity-grant-program-california/) |  |  | - | not yet |
 | [Applications Open for Responsible Gaming Grants Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-responsible-gaming-grants-program-colorado/) |  |  | - | not yet |
+| [Applications Open for Small Arts Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-small-arts-grants-california/) | Fleishhacker Foundation |  | California | not yet |
 | [Applications Open for Tourism Fund Grants (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-tourism-fund-grants-massachusetts/) | Town of Provincetown | Not Available | Massachusetts | not yet |
 | [Apply now for Arts Journalism Grants](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-journalism-grants/) | South Arts |  | Selected States | not yet |
 | [Apply now for Arts Miles Program Grant Program (Kentucky)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-miles-program-grant-program-kentucky/) | Kentucky Arts Council | $1000 to […] The post Apply now for Arts Miles Program Grant Program (Kentucky) first appeared on fundsforNGOs - United States . | Kentucky | not yet |
@@ -55,6 +57,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Rhode Island: Small Business Innovation Research and Small Business Technology Transfer Programs](https://us.fundsforngos.org/type-of-grantprogram/rhode-island-small-business-innovation-research-and-small-business-technology-transfer-programs/) | Rhode Island Science & Technology Advisory Council | $1000 to […] The post Rhode Island: Small Business Innovation Research and Small Business Technology Transfer Programs first appeared on fundsforNGOs - United States . | Rhode Island | not yet |
 | [Robert E. Lucas Memorial Fund 2027 – Ohio](https://us.fundsforngos.org/type-of-grantgrant/robert-e-lucas-memorial-fund-2027-ohio/) | Clinton County Foundation | $1000 to $10,000 | Ohio | not yet |
 | [Solomon Valley Community Foundation Grant Program in Kansas](https://us.fundsforngos.org/type-of-grantgrant/solomon-valley-community-foundation-grant-program-in-kansas/) | Solomon Valley Community Foundation | Not Available | Kansas | not yet |
+| [Student Led Unity Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/student-led-unity-grant-program-california/) | City of San Pablo |  | California | not yet |
 | [Submit Applications for Community Resilience Fund (Indiana, Illinois)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-resilience-fund-indiana-illinois/) |  |  | - | not yet |
 | [Submit Applications for SisterFund (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-sisterfund-virginia/) |  |  | - | not yet |
 | [Submit Applications for Small Grant Program – New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-small-grant-program-new-york/) |  |  | - | not yet |

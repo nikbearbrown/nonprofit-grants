@@ -16,7 +16,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "section": "curated"
  },
  {
@@ -36,7 +36,7 @@
   "verified": true,
   "url_verified": true,
   "first_seen": "2026-11-22",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "section": "curated"
  },
  {
@@ -56,19 +56,22 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "section": "curated"
  },
  {
-  "id": "cc89381dcc8c9f49",
-  "name": "Apply Now: $1 Million for AI EduTech Transformation in Schools",
-  "funder": "",
-  "url": "https://www.ictworks.org/global-schools-prize-for-ai-transformation-and-stem-education-schools/",
-  "source": "ictworks",
-  "deadline": null,
   "amount_text": "",
+  "deadline": null,
   "eligibility": "",
+  "first_seen": "2026-11-23",
+  "funder": "",
+  "id": "cc89381dcc8c9f49",
+  "last_seen": "2026-12-16",
+  "name": "Apply Now: $1 Million for AI EduTech Transformation in Schools",
+  "relevant": true,
+  "source": "ictworks",
   "state": "",
+  "status": "unknown",
   "summary": "",
   "tags": [
    "Education",
@@ -79,12 +82,9 @@
    "School",
    "School ICT"
   ],
-  "status": "unknown",
-  "verified": false,
+  "url": "https://www.ictworks.org/global-schools-prize-for-ai-transformation-and-stem-education-schools/",
   "url_verified": false,
-  "relevant": true,
-  "first_seen": "2026-11-23",
-  "last_seen": "2026-12-16",
+  "verified": false,
   "section": "lead"
  },
  {
@@ -136,7 +136,7 @@
   "url_verified": false,
   "relevant": true,
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "section": "lead"
  },
  {
@@ -182,7 +182,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "section": "curated"
  },
  {
@@ -202,7 +202,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "section": "curated"
  },
  {
@@ -222,7 +222,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "section": "curated"
  },
  {
@@ -242,7 +242,7 @@
   "verified": false,
   "url_verified": true,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "section": "curated"
  },
  {
@@ -262,7 +262,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "section": "curated"
  },
  {
@@ -282,7 +282,7 @@
   "verified": false,
   "url_verified": false,
   "first_seen": "2026-11-04",
-  "last_seen": "2026-12-16",
+  "last_seen": "2026-12-17",
   "section": "curated"
  },
  {
