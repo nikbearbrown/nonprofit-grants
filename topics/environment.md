@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-17 | [Apply now for Partners in Conservation Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-partners-in-conservation-grant-program-oregon/) | East Multnomah Soil and Water Conservation District | $10,000 to $100,000 | Oregon |
 | 2026-12-18 | [Applications Open for Autzen Foundation Grants (Oregon, Washington)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-autzen-foundation-grants-oregon-washington/) | Autzen Foundation | Not Available | Oregon, Washington |
 | 2027-01-04 | [The Neighborhood Match Grant Program 2027- Indiana](https://us.fundsforngos.org/type-of-grantgrant/the-neighborhood-match-grant-program-2027-indiana/) | City of Noblesville | $1000 to $10,000 […] The post The Neighborhood Match Grant Program 2027- Indiana first appeared on fundsforNGOs - United States . | Indiana |
 | 2027-01-06 | [Apply now for Community Fund (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-fund-massachusetts/) | Cambridge Community Foundation | Not Available | Massachusetts |

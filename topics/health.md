@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-17 | [Apply now for Partners in Conservation Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-partners-in-conservation-grant-program-oregon/) | East Multnomah Soil and Water Conservation District | $10,000 to $100,000 | Oregon |
 | 2026-12-18 | [Supporting Complex Care Patients Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/supporting-complex-care-patients-grants-2026/) | The Cigna Group Foundation | $100,000 to $500,000 | Selected States |
 | 2026-12-31 | [Apply now for Stardust Fertility Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-stardust-fertility-foundation-grant-program/) | Stardust Fertility Foundation | $10,000 to $100,000 | Connecticut, New Jersey, New York |
 | 2026-12-31 | [Emergency Responder Health & Wellness Grant Program 2027 – Texas](https://us.fundsforngos.org/type-of-grantgrant/emergency-responder-health-wellness-grant-program-2027-texas/) | VFIS of Texas | $1000 to $10,000 Grant […] The post Emergency Responder Health & Wellness Grant Program 2027 – Texas first appeared on fundsforNGOs - United States . | Texas |
@@ -38,6 +37,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-12-15 | [Texas: Hildur H. Michel Charitable Trust Grant Program](https://us.fundsforngos.org/type-of-grantgrant/texas-hildur-h-michel-charitable-trust-grant-program/) | Hildur H. Michel Charitable Trust | $1000 to $10,000 | Texas City: El Paso |
 | Rolling or not stated | [2027 Health Effects of Low-Level Air Pollution Exposure Research Grant](https://us.fundsforngos.org/type-of-grantgrant/2027-health-effects-of-low-level-air-pollution-exposure-research-grant/) |  |  | - |
 | Rolling or not stated | [Applications Open for CORE Grant Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-core-grant-program-arizona/) |  |  | - |
+| Rolling or not stated | [Caplan Foundation for Early Childhood Grants](https://us.fundsforngos.org/type-of-grantgrant/caplan-foundation-for-early-childhood-grants/) |  |  | - |
 | Rolling or not stated | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  | Iowa |
 | Rolling or not stated | [Clay County Community Foundation Grant Program – Iowa](https://us.fundsforngos.org/type-of-grantgrant/clay-county-community-foundation-grant-program-iowa/) |  |  | - |
 | Rolling or not stated | [Funds For Greater Green Bay Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/funds-for-greater-green-bay-grants-in-wisconsin/) | Greater Green Bay Community Foundation |  | Wisconsin |

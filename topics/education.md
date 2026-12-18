@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-17 | [Apply now for Partners in Conservation Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-partners-in-conservation-grant-program-oregon/) | East Multnomah Soil and Water Conservation District | $10,000 to $100,000 | Oregon |
 | 2026-12-18 | [Applications Open for Autzen Foundation Grants (Oregon, Washington)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-autzen-foundation-grants-oregon-washington/) | Autzen Foundation | Not Available | Oregon, Washington |
 | 2026-12-31 | [Call for Applications for County Grant Program 2026 – Texas](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-county-grant-program-2026-texas/) | Texas 4-H Foundation | Not Available | Texas |
 | 2026-12-31 | [FCSAmerica Working Here Fund Grant Program](https://us.fundsforngos.org/type-of-grantgrant/fcsamerica-working-here-fund-grant-program/) | Farm Credit Services of America | $10,000 to $100,000 […] The post FCSAmerica Working Here Fund Grant Program first appeared on fundsforNGOs - United States . | Iowa, Nebraska, South Dakota, Wyoming |
@@ -58,6 +57,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Rolling or not stated | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  | New York |
 | Rolling or not stated | [Applications Open for Responsible Gaming Grants Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-responsible-gaming-grants-program-colorado/) |  |  | - |
 | Rolling or not stated | [Call for Applications for Hawthorn Foundation Scholarship Fund (Wyoming)](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-hawthorn-foundation-scholarship-fund-wyoming/) |  |  | - |
+| Rolling or not stated | [Caplan Foundation for Early Childhood Grants](https://us.fundsforngos.org/type-of-grantgrant/caplan-foundation-for-early-childhood-grants/) |  |  | - |
 | Rolling or not stated | [Creative Communities San Diego Grants 2028 (California)](https://us.fundsforngos.org/type-of-grantgrant/creative-communities-san-diego-grants-2028-california/) |  |  | - |
 | Rolling or not stated | [Funds For Greater Green Bay Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/funds-for-greater-green-bay-grants-in-wisconsin/) | Greater Green Bay Community Foundation |  | Wisconsin |
 | Rolling or not stated | [Ohio State Bar Foundation Grant Program for non profit organization](https://us.fundsforngos.org/type-of-grantgrant/ohio-state-bar-foundation-grant-program-for-non-profit-organization/) |  |  | - |

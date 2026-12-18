@@ -1,13 +1,13 @@
 # Nonprofit grants
 
 An open list of small grants, technology credits and fellowships that a nonprofit could apply for. It is
-not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-17.
+not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-18.
 
 Listings are leads, not endorsements or awards. Rows marked "not yet" come from aggregator sites: read the funder's own page before applying. Dates are sponsor deadlines as listed by the source. This list does not
 apply for anything on anyone's behalf.
 
-**163** open with a deadline · **66** rolling or no deadline stated · **98** international ·
-**5** leads from news sources · **74** closed (kept for next year's cycle).
+**160** open with a deadline · **67** rolling or no deadline stated · **101** international ·
+**5** leads from news sources · **77** closed (kept for next year's cycle).
 
 Humanitarians AI keeps its own shortlist in [hai-grants](https://github.com/nikbearbrown/hai-grants); the rows
 that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.json).
@@ -16,9 +16,6 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 | Deadline | Opportunity | Funder | Amount | Where | Checked |
 |---|---|---|---|---|---|
-| 2026-12-17 | [Applications Open for William F. Thiel Grants -New York](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-william-f-thiel-grants-new-york/) | Community Foundation for Greater Buffalo | Not Available | New York | not yet |
-| 2026-12-17 | [Apply now for Partners in Conservation Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-partners-in-conservation-grant-program-oregon/) | East Multnomah Soil and Water Conservation District | $10,000 to $100,000 | Oregon | not yet |
-| 2026-12-17 | [Missouri: Aurora Area Affiliate Grantmaking Program 2027](https://us.fundsforngos.org/type-of-grantgrant/missouri-aurora-area-affiliate-grantmaking-program-2027/) | Aurora Area Community Foundation | $1000 to $10,000 | Missouri | not yet |
 | 2026-12-18 | [Applications open for Artist Laureate Program 2027 (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-artist-laureate-program-2027-missouri/) | City of Columbia | $1000 to $10,000 | Missouri | not yet |
 | 2026-12-18 | [Applications Open for Autzen Foundation Grants (Oregon, Washington)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-autzen-foundation-grants-oregon-washington/) | Autzen Foundation | Not Available | Oregon, Washington | not yet |
 | 2026-12-18 | [Apply now for Meet the Moment Grant Program (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-meet-the-moment-grant-program-delaware/) | Delaware Community Foundation | $10,000 to $100,000 | Delaware | not yet |
@@ -182,12 +179,12 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 ## Browse another way
 
-- [Rolling or no deadline stated](lists/rolling.md) (66): credits, programs and calls with no posted date
+- [Rolling or no deadline stated](lists/rolling.md) (67): credits, programs and calls with no posted date
 - [By topic](topics/README.md): education, health, arts, technology and more
 - [By state](lists/by-state.md): where the funder or program is based, for state and local programs
-- [International](lists/international.md) (98): calls from outside the US; deadlines not parsed
+- [International](lists/international.md) (101): calls from outside the US; deadlines not parsed
 - [Leads from news sources](lists/leads.md) (5): articles about funding, not applications
-- [Closed](lists/closed.md) (74): past deadlines, useful for planning next cycle
+- [Closed](lists/closed.md) (77): past deadlines, useful for planning next cycle
 - [Funder locations](data/funder-locations.json): addresses and coordinates for named funders, collected by AI agents and all unreviewed
 - Raw data: [data/opportunities.json](data/opportunities.json), [data/opportunities.csv](data/opportunities.csv)
 

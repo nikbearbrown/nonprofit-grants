@@ -227,7 +227,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-17 | [Missouri: Aurora Area Affiliate Grantmaking Program 2027](https://us.fundsforngos.org/type-of-grantgrant/missouri-aurora-area-affiliate-grantmaking-program-2027/) | Aurora Area Community Foundation | $1000 to $10,000 |
 | 2026-12-18 | [Applications open for Artist Laureate Program 2027 (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-artist-laureate-program-2027-missouri/) | City of Columbia | $1000 to $10,000 |
 | Rolling or not stated | [City of Nixa Façade Grant Program (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/city-of-nixa-facade-grant-program-missouri/) | City of Nixa | $1000 to $10,000 |
 
@@ -262,7 +261,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-17 | [Applications Open for William F. Thiel Grants -New York](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-william-f-thiel-grants-new-york/) | Community Foundation for Greater Buffalo | Not Available |
 | 2027-01-08 | [Request for Applications for John F. Wegman Fund – New York](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-john-f-wegman-fund-new-york/) | Rochester Area Community Foundation | $1000 to $10,000 |
 | 2027-01-15 | [Apply now for Capacity Building Project Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-capacity-building-project-program-new-york/) | University of Rochester Environmental Health Sciences Center (EHSC) | $1000 to $10,000 |
 | 2027-01-29 | [2027 Emergency Solutions Grant Program – New York](https://us.fundsforngos.org/type-of-grantgrant/2027-emergency-solutions-grant-program-new-york/) | City of Albany | Not Available |
@@ -320,7 +318,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-17 | [Apply now for Partners in Conservation Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-partners-in-conservation-grant-program-oregon/) | East Multnomah Soil and Water Conservation District | $10,000 to $100,000 |
 | 2026-12-31 | [Submit Applications for Tourism Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-tourism-grant-program-oregon/) | City of Roseburg | $1000 to $10,000 |
 | 2027-01-14 | [Call for Applications for Edna E. Harrell Community Children’s Fund – Oregon](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-edna-e-harrell-community-childrens-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 |
 | 2027-01-15 | [Apply now for Douglas Community Fund (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-douglas-community-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 |

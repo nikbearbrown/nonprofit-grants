@@ -17,6 +17,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Applications Invited for CYD Doctoral Fellowship Program](https://www.fundsforngos.org/how-to-apply/applications-invited-for-cyd-doctoral-fellowship-program/) |  |  |
 | [Applications Invited for Thriving Girls Fellowship](https://www.fundsforngos.org/how-to-apply/applications-invited-for-thriving-girls-fellowship/) |  |  |
 | [Applications open for Age-Friendly Communities Grant (Canada)](https://www.fundsforngos.org/how-to-apply/applications-open-for-age-friendly-communities-grant-canada/) |  |  |
+| [Applications Open for COLOURS Cultural Heritage Pilot Projects](https://www.fundsforngos.org/how-to-apply/applications-open-for-colours-cultural-heritage-pilot-projects/) |  |  |
 | [Applications Open for Eat Right India Photography Contest (India)](https://www.fundsforngos.org/how-to-apply/applications-open-for-eat-right-india-photography-contest-india/) |  |  |
 | [Applications Open for Guts UK/Falk Foundation Awards (United Kingdom)](https://www.fundsforngos.org/how-to-apply/applications-open-for-guts-uk-falk-foundation-awards-united-kingdom/) |  |  |
 | [Applications Open for KWI International Fellowships](https://www.fundsforngos.org/how-to-apply/applications-open-for-kwi-international-fellowships/) |  |  |
@@ -39,6 +40,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Apply Now: Disaster Risk Reduction for Resilience Program](https://www.fundsforngos.org/how-to-apply/apply-now-disaster-risk-reduction-for-resilience-program/) |  |  |
 | [Apply Now: Evaluation Fellowship Program (US)](https://www.fundsforngos.org/how-to-apply/apply-now-evaluation-fellowship-program-us/) |  |  |
 | [Apply Now: Te Mātāwai Investment Round for Māori Language Revitalisation (New Zealand)](https://www.fundsforngos.org/how-to-apply/apply-now-te-matawai-investment-round-for-maori-language-revitalisation-new-zealand/) |  |  |
+| [Apply Now: Voice Talent Scholarship Program](https://www.fundsforngos.org/how-to-apply/apply-now-voice-talent-scholarship-program/) |  |  |
 | [Bhumi Fellowship for Education Change Leaders (India)](https://www.fundsforngos.org/how-to-apply/bhumi-fellowship-for-education-change-leaders-india/) |  |  |
 | [Broad Agency Announcement for Oceanic and Atmospheric Research (US)](https://www.fundsforngos.org/how-to-apply/broad-agency-announcement-for-oceanic-and-atmospheric-research-us/) |  |  |
 | [Call for Applications: ADG Community Grants Program (Australia)](https://www.fundsforngos.org/how-to-apply/call-for-applications-adg-community-grants-program-australia/) |  |  |
@@ -65,6 +67,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [CFAs: Women IDPs Voice, Participation, Recovery Grant Competition (Ukraine)](https://www.fundsforngos.org/how-to-apply/cfas-women-idps-voice-participation-recovery-grant-competition-ukraine/) |  |  |
 | [CFPs: Skills Training and Employment/Business Support Pathways in the Northern Cape (South Africa)](https://www.fundsforngos.org/how-to-apply/cfps-skills-training-and-employment-business-support-pathways-in-the-northern-cape-south-africa/) |  |  |
 | [City of Edmonton Music Prize for Edmonton Artists (Canada)](https://www.fundsforngos.org/how-to-apply/city-of-edmonton-music-prize-for-edmonton-artists-canada/) |  |  |
+| [Entries Open: International Bursary for Film and TV Postgraduate Studies (South Africa)](https://www.fundsforngos.org/how-to-apply/entries-open-international-bursary-for-film-and-tv-postgraduate-studies-south-africa/) |  |  |
 | [Food Security & Agriculture: New Grants for Innovation, Nutrition and Rural Development](https://www.fundsforngos.org/how-to-apply/food-security-agriculture-new-grants-for-innovation-nutrition-and-rural-development/) |  |  |
 | [Funding for Women-Led Startups Developing Innovative Women’s Health Solutions (India)](https://www.fundsforngos.org/how-to-apply/funding-for-women-led-startups-developing-innovative-womens-health-solutions-india/) |  |  |
 | [Funding to Boost Plantation Establishment in Australia’s Forestry Industry](https://www.fundsforngos.org/how-to-apply/funding-to-boost-plantation-establishment-in-australias-forestry-industry/) |  |  |
