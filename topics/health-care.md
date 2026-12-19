@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-18 | [Supporting Complex Care Patients Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/supporting-complex-care-patients-grants-2026/) | The Cigna Group Foundation | $100,000 to $500,000 | Selected States |
 | 2026-12-31 | [Emergency Responder Health & Wellness Grant Program 2027 – Texas](https://us.fundsforngos.org/type-of-grantgrant/emergency-responder-health-wellness-grant-program-2027-texas/) | VFIS of Texas | $1000 to $10,000 Grant […] The post Emergency Responder Health & Wellness Grant Program 2027 – Texas first appeared on fundsforNGOs - United States . | Texas |
 | 2026-12-31 | [FCSAmerica Working Here Fund Grant Program](https://us.fundsforngos.org/type-of-grantgrant/fcsamerica-working-here-fund-grant-program/) | Farm Credit Services of America | $10,000 to $100,000 […] The post FCSAmerica Working Here Fund Grant Program first appeared on fundsforNGOs - United States . | Iowa, Nebraska, South Dakota, Wyoming |
 | 2027-01-04 | [Request for Proposals for Making a Difference Grants 2027](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-making-a-difference-grants-2027/) | The Greenwall Foundation | Not Available | All States |

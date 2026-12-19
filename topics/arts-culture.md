@@ -4,8 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-18 | [Applications open for Artist Laureate Program 2027 (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-artist-laureate-program-2027-missouri/) | City of Columbia | $1000 to $10,000 | Missouri |
-| 2026-12-18 | [Applications Open for Autzen Foundation Grants (Oregon, Washington)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-autzen-foundation-grants-oregon-washington/) | Autzen Foundation | Not Available | Oregon, Washington |
 | 2026-12-31 | [Provident Benevolent Foundation Grant Program (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/provident-benevolent-foundation-grant-program-north-carolina/) | Provident Benevolent Foundation | $10,000 to $100,000 | North Carolina |
 | 2027-01-01 | [Arts Investment Fund Grant Program 2027 – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/arts-investment-fund-grant-program-2027-south-dakota/) | Rapid City Arts Council | Not Available | South Dakota City: Rapid City |
 | 2027-01-04 | [Michigan: Irving S. Gilmore Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/michigan-irving-s-gilmore-foundation-grant-program/) | Irving S. Gilmore Foundation | Not Available | Michigan |

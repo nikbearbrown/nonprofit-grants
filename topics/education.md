@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-18 | [Applications Open for Autzen Foundation Grants (Oregon, Washington)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-autzen-foundation-grants-oregon-washington/) | Autzen Foundation | Not Available | Oregon, Washington |
 | 2026-12-31 | [Call for Applications for County Grant Program 2026 – Texas](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-county-grant-program-2026-texas/) | Texas 4-H Foundation | Not Available | Texas |
 | 2026-12-31 | [FCSAmerica Working Here Fund Grant Program](https://us.fundsforngos.org/type-of-grantgrant/fcsamerica-working-here-fund-grant-program/) | Farm Credit Services of America | $10,000 to $100,000 […] The post FCSAmerica Working Here Fund Grant Program first appeared on fundsforNGOs - United States . | Iowa, Nebraska, South Dakota, Wyoming |
 | 2026-12-31 | [North Carolina: Paper Cup Recycling Education Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/north-carolina-paper-cup-recycling-education-grants-2026/) | North Carolina Department of Environmental Quality (DEQ) | $10,000 to $100,000 | North Carolina |

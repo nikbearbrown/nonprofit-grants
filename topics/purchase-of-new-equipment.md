@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-18 | [Submit Applications for Large Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-large-grant-program-california/) | LA84 Foundation | Not Available Grant […] The post Submit Applications for Large Grant Program (California) first appeared on fundsforNGOs - United States . | California |
 | 2026-12-31 | [Business Freedom Grant Program 2026](https://us.fundsforngos.org/type-of-grantgrant/business-freedom-grant-program-2026/) | Darcy’s Business | Less than $1000 | All States |
 | 2026-12-31 | [Call for Applications for County Grant Program 2026 – Texas](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-county-grant-program-2026-texas/) | Texas 4-H Foundation | Not Available | Texas |
 | 2026-12-31 | [Emergency Responder Health & Wellness Grant Program 2027 – Texas](https://us.fundsforngos.org/type-of-grantgrant/emergency-responder-health-wellness-grant-program-2027-texas/) | VFIS of Texas | $1000 to $10,000 Grant […] The post Emergency Responder Health & Wellness Grant Program 2027 – Texas first appeared on fundsforNGOs - United States . | Texas |

@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-18 | [Apply now for Meet the Moment Grant Program (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-meet-the-moment-grant-program-delaware/) | Delaware Community Foundation | $10,000 to $100,000 | Delaware |
 | 2027-01-04 | [Request for Proposals for Making a Difference Grants 2027](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-making-a-difference-grants-2027/) | The Greenwall Foundation | Not Available | All States |
 | 2027-01-08 | [Healthy Soils Competitive Fund 2027 – Maryland](https://us.fundsforngos.org/type-of-grantgrant/healthy-soils-competitive-fund-2027-maryland/) | Maryland Department of Agriculture (MDA) | $10,000 to $100,000 | Maryland |
 | 2027-01-15 | [Applications Open for Penguin Random House Creative Writing Awards](https://us.fundsforngos.org/type-of-grantawards-and-prizes/applications-open-for-penguin-random-house-creative-writing-awards/) | Penguin Random House | $1000 to $10,000 | All States |

@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-18 | [Applications open for Artist Laureate Program 2027 (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-artist-laureate-program-2027-missouri/) | City of Columbia | $1000 to $10,000 | Missouri |
 | 2026-12-31 | [Business Freedom Grant Program 2026](https://us.fundsforngos.org/type-of-grantgrant/business-freedom-grant-program-2026/) | Darcy’s Business | Less than $1000 | All States |
 | 2027-01-08 | [Apply now for Creative Placemaking Grant Program (Tennessee)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-creative-placemaking-grant-program-tennessee/) | Tennessee Arts Commission | $10,000 to $100,000 | Tennessee |
 | 2027-01-11 | [Illinois: DKG Mini Grant Program](https://us.fundsforngos.org/type-of-grantgrant/illinois-dkg-mini-grant-program/) | Community Foundation of Northern Illinois | Not Available | Illinois |

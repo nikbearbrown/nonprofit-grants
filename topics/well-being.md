@@ -4,7 +4,6 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
-| 2026-12-18 | [Apply now for Meet the Moment Grant Program (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-meet-the-moment-grant-program-delaware/) | Delaware Community Foundation | $10,000 to $100,000 | Delaware |
 | 2026-12-31 | [Emergency Responder Health & Wellness Grant Program 2027 – Texas](https://us.fundsforngos.org/type-of-grantgrant/emergency-responder-health-wellness-grant-program-2027-texas/) | VFIS of Texas | $1000 to $10,000 Grant […] The post Emergency Responder Health & Wellness Grant Program 2027 – Texas first appeared on fundsforNGOs - United States . | Texas |
 | 2027-01-15 | [NFL Foundation Grassroots Program 2027](https://us.fundsforngos.org/type-of-grantgrant/nfl-foundation-grassroots-program-2027/) | NFL Foundation | $100,000 […] The post NFL Foundation Grassroots Program 2027 first appeared on fundsforNGOs - United States . | County: All Counties |
 | 2027-01-15 | [Submit Applications Community Forward Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-community-forward-grant-program-ohio/) | Community Foundation of the Mahoning Valley | $1000 to $10,000 | Ohio |

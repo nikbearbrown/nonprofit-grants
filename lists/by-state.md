@@ -26,7 +26,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-18 | [Submit Applications for Large Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-large-grant-program-california/) | LA84 Foundation | Not Available Grant […] The post Submit Applications for Large Grant Program (California) first appeared on fundsforNGOs - United States . |
 | 2027-01-04 | [The San Marcos Community Foundation Grant Program – California](https://us.fundsforngos.org/type-of-grantgrant/the-san-marcos-community-foundation-grant-program-california/) | The San Marcos Community Foundation | Not Available |
 | 2027-01-08 | [2027–2028 Emergency Solutions Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/2027-2028-emergency-solutions-grant-program-california/) | County of Riverside | $1000 to $10,000 |
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available |
@@ -82,7 +81,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-18 | [Apply now for Meet the Moment Grant Program (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-meet-the-moment-grant-program-delaware/) | Delaware Community Foundation | $10,000 to $100,000 |
 | 2027-01-15 | [Applications Open for StartUp Program Grants – Delaware](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-startup-program-grants-delaware/) | Delaware Division of the Arts | $1000 to $10,000 |
 | 2027-03-01 | [Arts Stabilization Fund Grants in Delaware](https://us.fundsforngos.org/type-of-grantgrant/arts-stabilization-fund-grants-in-delaware/) | Delaware Division of the Arts | […] The post Arts Stabilization Fund Grants in Delaware first appeared on fundsforNGOs - United States . |
 | 2027-03-01 | [Call for Applications for Education Resource Grants (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-education-resource-grants-delaware/) | Delaware Division of the Arts | $10,000 to $100,000 |
@@ -227,7 +225,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-18 | [Applications open for Artist Laureate Program 2027 (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-artist-laureate-program-2027-missouri/) | City of Columbia | $1000 to $10,000 |
 | Rolling or not stated | [City of Nixa Façade Grant Program (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/city-of-nixa-facade-grant-program-missouri/) | City of Nixa | $1000 to $10,000 |
 
 ## Montana
@@ -323,12 +320,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-15 | [Apply now for Douglas Community Fund (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-douglas-community-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 |
 | Rolling or not stated | [Linn County Cultural Coalition Grants (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/linn-county-cultural-coalition-grants-oregon/) | Linn County Cultural Coalition |  |
 
-## Oregon, Washington
-
-| Deadline | Opportunity | Funder | Amount |
-|---|---|---|---|
-| 2026-12-18 | [Applications Open for Autzen Foundation Grants (Oregon, Washington)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-autzen-foundation-grants-oregon-washington/) | Autzen Foundation | Not Available |
-
 ## Pennsylvania
 
 | Deadline | Opportunity | Funder | Amount |
@@ -350,7 +341,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
-| 2026-12-18 | [Supporting Complex Care Patients Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/supporting-complex-care-patients-grants-2026/) | The Cigna Group Foundation | $100,000 to $500,000 |
 | 2027-01-07 | [Submit Applications for New Music Creator Fund](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-new-music-creator-fund/) | New Music USA | $1000 to $10,000 |
 | Rolling or not stated | [Apply now for Arts Journalism Grants](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-journalism-grants/) | South Arts |  |
 
