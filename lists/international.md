@@ -31,6 +31,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Apply for New Initiative Grant for Regina Community Initiatives (Canada)](https://www.fundsforngos.org/how-to-apply/apply-for-new-initiative-grant-for-regina-community-initiatives-canada/) |  |  |
 | [Apply for Youth AI4SDGs Impact Challenge Grant in Asia-Pacific](https://www.fundsforngos.org/how-to-apply/apply-for-youth-ai4sdgs-impact-challenge-grant-in-asia-pacific/) |  |  |
 | [Apply now for Congestion Relief Competitive Grant Program (United States)](https://www.fundsforngos.org/how-to-apply/apply-now-for-congestion-relief-competitive-grant-program-united-states/) |  |  |
+| [Apply now for Innovation in Transition Labs for Future Living Environments in Sweden](https://www.fundsforngos.org/how-to-apply/apply-now-for-innovation-in-transition-labs-for-future-living-environments-in-sweden/) |  |  |
 | [Apply now for RESTORE Act Direct Component – Non-Construction Activities (United States)](https://www.fundsforngos.org/how-to-apply/apply-now-for-restore-act-direct-component-non-construction-activities-united-states/) |  |  |
 | [Apply now for Social Cohesion Communities that Support, Remember and Recover Grant (Ukraine)](https://www.fundsforngos.org/how-to-apply/apply-now-for-social-cohesion-communities-that-support-remember-and-recover-grant-ukraine/) |  |  |
 | [Apply now for USGS Cooperative Landslide Hazard Mapping and Assessment Program (United States)](https://www.fundsforngos.org/how-to-apply/apply-now-for-usgs-cooperative-landslide-hazard-mapping-and-assessment-program-united-states/) |  |  |
@@ -85,6 +86,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Open Call: Canada Fund for Local Initiatives – Papua New Guinea](https://www.fundsforngos.org/how-to-apply/open-call-canada-fund-for-local-initiatives-papua-new-guinea/) |  |  |
 | [Open Call: Constitution Day Quiz for Indian Citizens](https://www.fundsforngos.org/how-to-apply/open-call-constitution-day-quiz-for-indian-citizens/) |  |  |
 | [Open Call: Contemporary Use of Crafts (Netherlands)](https://www.fundsforngos.org/how-to-apply/open-call-contemporary-use-of-crafts-netherlands/) |  |  |
+| [Open Call: Farmed Animal Welfare Grants and Funding Opportunities](https://www.fundsforngos.org/how-to-apply/open-call-farmed-animal-welfare-grants-and-funding-opportunities/) |  |  |
 | [Open Call: Gambling Harms Research and Innovation Partnerships: Phase Two (United Kingdom)](https://www.fundsforngos.org/how-to-apply/open-call-gambling-harms-research-and-innovation-partnerships-phase-two-united-kingdom/) |  |  |
 | [Open Call: Knight Science Journalism Academic-Year Fellowship Program](https://www.fundsforngos.org/how-to-apply/open-call-knight-science-journalism-academic-year-fellowship-program/) |  |  |
 | [Open Call: Realization of Feature Film and Long Animated Film Grant (Netherlands)](https://www.fundsforngos.org/how-to-apply/open-call-realization-of-feature-film-and-long-animated-film-grant-netherlands/) |  |  |
@@ -93,6 +95,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Request for Applications: Vilcek Foundation Grants (United States)](https://www.fundsforngos.org/how-to-apply/request-for-applications-vilcek-foundation-grants-united-states/) |  |  |
 | [RFAs: Circular Industry Support Program for Egyptian SMEs](https://www.fundsforngos.org/how-to-apply/rfas-circular-industry-support-program-for-egyptian-smes/) |  |  |
 | [RFAs: College and Community Social Innovation Fund Grant (Canada)](https://www.fundsforngos.org/how-to-apply/rfas-college-and-community-social-innovation-fund-grant-canada/) |  |  |
+| [RFAs: Coordination of Transition Labs for Future Living Environments Grant (Sweden)](https://www.fundsforngos.org/how-to-apply/rfas-coordination-of-transition-labs-for-future-living-environments-grant-sweden/) |  |  |
 | [RFAs: GROW Project Business Plan Competition Grant (Uganda)](https://www.fundsforngos.org/how-to-apply/rfas-grow-project-business-plan-competition-grant-uganda/) |  |  |
 | [RFAs: International Community Access to Child Health Grant](https://www.fundsforngos.org/how-to-apply/rfas-international-community-access-to-child-health-grant/) |  |  |
 | [RFAs: Jean Monnet Network on Internal Policy – The Role of Education and Culture for Integration and Cooperation](https://www.fundsforngos.org/how-to-apply/rfas-jean-monnet-network-on-internal-policy-the-role-of-education-and-culture-for-integration-and-cooperation/) |  |  |

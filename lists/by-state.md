@@ -30,6 +30,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-08 | [2027–2028 Emergency Solutions Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/2027-2028-emergency-solutions-grant-program-california/) | County of Riverside | $1000 to $10,000 |
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available |
 | 2027-01-13 | [Request for Applications for Aquatic & Recreation Center Level 5 Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-aquatic-recreation-center-level-5-grants-california/) | City of West Hollywood | Not Available […] The post Request for Applications for Aquatic & Recreation Center Level 5 Grants (California) first appeared on fundsforNGOs - United States . |
+| 2027-01-13 | [UC SAREP Small Grants Program (California)](https://us.fundsforngos.org/type-of-grantgrant/uc-sarep-small-grants-program-california/) | UC Sustainable Agriculture Research and Education Program | […] The post UC SAREP Small Grants Program (California) first appeared on fundsforNGOs - United States . |
 | 2027-01-15 | [Apply now for Sacramento Film + Media Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-sacramento-film-media-grant-program-california/) | Sacramento Film + Media | $1000 to $10,000 |
 | 2027-01-19 | [City of Perris Community Development Block Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/city-of-perris-community-development-block-grant-program-california/) | City of Perris | $500,000 to $1 million |
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available |
@@ -44,11 +45,18 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2027-01-21 | [Community Development Block Grant Program in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-california/) | City of Chino Hills | $100,000 to $500,000 |
 
+## California City: Redwood City
+
+| Deadline | Opportunity | Funder | Amount |
+|---|---|---|---|
+| 2027-01-14 | [Community Development Block Grant – California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-california/) | City of Redwood City | $100,000 to $500,000 […] The post Community Development Block Grant – California first appeared on fundsforNGOs - United States . |
+
 ## Colorado
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-01-08 | [Submit Applications for Small Grants Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-small-grants-program-colorado/) | Boulder County Parks & Open Space | $10,000 to $100,000 |
+| 2027-01-21 | [Commission on Arts and Culture Funding Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/commission-on-arts-and-culture-funding-program-colorado/) | City of Grand Junction | $1000 to $10,000 […] The post Commission on Arts and Culture Funding Program (Colorado) first appeared on fundsforNGOs - United States . |
 
 ## Colorado, New Mexico, North Dakota
 
@@ -82,6 +90,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-01-15 | [Applications Open for StartUp Program Grants – Delaware](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-startup-program-grants-delaware/) | Delaware Division of the Arts | $1000 to $10,000 |
+| 2027-01-15 | [Individual Artist Opportunity Grants (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/individual-artist-opportunity-grants-delaware/) | Delaware Division of the Arts | Less than $1000 |
 | 2027-03-01 | [Arts Stabilization Fund Grants in Delaware](https://us.fundsforngos.org/type-of-grantgrant/arts-stabilization-fund-grants-in-delaware/) | Delaware Division of the Arts | […] The post Arts Stabilization Fund Grants in Delaware first appeared on fundsforNGOs - United States . |
 | 2027-03-01 | [Call for Applications for Education Resource Grants (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-education-resource-grants-delaware/) | Delaware Division of the Arts | $10,000 to $100,000 |
 | Rolling or not stated | [Arts Access Grant Program – Delaware](https://us.fundsforngos.org/type-of-grantgrant/arts-access-grant-program-delaware/) | Delaware Division of the Arts | $1000 to $10,000 |
@@ -170,6 +179,8 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-08 | [Healthy Soils Competitive Fund 2027 – Maryland](https://us.fundsforngos.org/type-of-grantgrant/healthy-soils-competitive-fund-2027-maryland/) | Maryland Department of Agriculture (MDA) | $10,000 to $100,000 |
 | 2027-01-29 | [Community Partnership Grant Program 2027 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/community-partnership-grant-program-2027-maryland/) | Frederick County Government | $10,000 to $100,000 |
 | 2027-02-15 | [Wheaton Cultural Project Grant Program (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/wheaton-cultural-project-grant-program-maryland/) | Arts and Humanities Council of Montgomery County | $1000 to $10,000 |
+| 2027-02-19 | [Applications open for Enhanced Agricultural Grant (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-enhanced-agricultural-grant-maryland/) | Howard County | $100,000 to $500,000 |
+| 2027-02-19 | [Howard County Agricultural Innovation Grant (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/howard-county-agricultural-innovation-grant-maryland/) | Howard County | $10,000 to $100,000 |
 | Rolling or not stated | [Applications Open for Manufacturing 4.0 Grant Program (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-manufacturing-4-0-grant-program-maryland/) | Maryland Department of Commerce |  |
 
 ## Maryland, New York, Pennsylvania
@@ -266,6 +277,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-02-01 | [Apply now for Neighborhood Business Grant Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-neighborhood-business-grant-program-new-york/) | Citizens Committee for New York City | $1000 to $10,000 |
 | 2027-02-01 | [Literature Writing Grant in New York](https://us.fundsforngos.org/type-of-grantgrant/literature-writing-grant-in-new-york/) | Café Royal Cultural Foundation NYC | $1000 to $10,000 |
 | 2027-02-01 | [Submit Applications for Community Leaders Grants in New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-leaders-grants-in-new-york/) | Citizens Committee for New York City | $1000 to $10,000 |
+| 2027-02-01 | [Visual Arts Exhibition/Project Grant (New York)](https://us.fundsforngos.org/type-of-grantgrant/visual-arts-exhibition-project-grant-new-york/) | Café Royal Cultural Foundation NYC | $1000 to $10,000 |
 | 2027-02-05 | [Community Housing Development Organization Grants 2027 (New York)](https://us.fundsforngos.org/type-of-grantgrant/community-housing-development-organization-grants-2027-new-york/) | City of Albany | $100,000 to $500,000 |
 | Rolling or not stated | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  |
 | Rolling or not stated | [Creative Opportunity Fund for Theatres in New York](https://us.fundsforngos.org/type-of-grantgrant/creative-opportunity-fund-for-theatres-in-new-york/) | Alliance of Resident Theatres/New York |  |
@@ -316,6 +328,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-31 | [Submit Applications for Tourism Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-tourism-grant-program-oregon/) | City of Roseburg | $1000 to $10,000 |
+| 2027-01-08 | [Career-Connected Learning Grants in Oregon](https://us.fundsforngos.org/type-of-grantgrant/career-connected-learning-grants-in-oregon/) | PGE Foundation | $10,000 to $100,000 |
 | 2027-01-14 | [Call for Applications for Edna E. Harrell Community Children’s Fund – Oregon](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-edna-e-harrell-community-childrens-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 |
 | 2027-01-15 | [Apply now for Douglas Community Fund (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-douglas-community-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 |
 | Rolling or not stated | [Linn County Cultural Coalition Grants (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/linn-county-cultural-coalition-grants-oregon/) | Linn County Cultural Coalition |  |
@@ -413,6 +426,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 |---|---|---|---|
 | 2027-01-08 | [Arts, Humanities & Historic Preservation Grants 2027 (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/arts-humanities-historic-preservation-grants-2027-wisconsin/) | Sauk County Extension Education Arts and Culture Committee | $1000 […] The post Arts, Humanities & Historic Preservation Grants 2027 (Wisconsin) first appeared on fundsforNGOs - United States . |
 | 2027-01-14 | [CBK Small Grants Program for Nonprofit Organizations](https://us.fundsforngos.org/type-of-grantgrant/cbk-small-grants-program-for-nonprofit-organizations/) | Kenosha Community Foundation | Not Mentioned |
+| 2027-01-15 | [Applications open for Youth Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-youth-grant-program-wisconsin/) | Oshkosh Area Community Foundation | $1000 to $10,000 |
 | 2027-01-15 | [Apply now for Community Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-grant-program-wisconsin/) | Eau Claire Community Foundation (ECCF) | $10,000 to $100,000 |
 | 2027-02-01 | [AnnMarie Foundation Grant Program – Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/annmarie-foundation-grant-program-wisconsin/) | AnnMarie Foundation | Not Available |
 | Rolling or not stated | [Funds For Greater Green Bay Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/funds-for-greater-green-bay-grants-in-wisconsin/) | Greater Green Bay Community Foundation |  |
