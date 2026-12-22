@@ -5,7 +5,9 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
 | 2027-01-04 | [Michigan: Irving S. Gilmore Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/michigan-irving-s-gilmore-foundation-grant-program/) | Irving S. Gilmore Foundation | Not Available | Michigan |
+| 2027-01-10 | [Submit Applications for Otto Schoitz Foundation Grant Program (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-otto-schoitz-foundation-grant-program-iowa/) | Otto Schoitz Foundation | Not Mentioned | Iowa |
 | 2027-01-15 | [Community Forward Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/community-forward-grant-program-ohio/) | Community Forward Grant Program ( | Not Available | Ohio |
+| 2027-01-15 | [JTDA Promotions Grant 2028 – North Carolina](https://us.fundsforngos.org/type-of-grantgrant/jtda-promotions-grant-2028-north-carolina/) | Jacksonville Tourism Development Authority | Not Mentioned | North Carolina |
 | 2027-01-15 | [Nemaha County STEP Foundation Grants (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/nemaha-county-step-foundation-grants-kansas/) | Nemaha County STEP Foundation | Not Available | Kansas |
 | 2027-01-29 | [Community Partnership Grant Program 2027 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/community-partnership-grant-program-2027-maryland/) | Frederick County Government | $10,000 to $100,000 | Maryland |
 | 2027-02-01 | [The Fund for Mitchell County Grants in North Carolina](https://us.fundsforngos.org/type-of-grantgrant/the-fund-for-mitchell-county-grants-in-north-carolina/) | The Community Foundation of Western North Carolina | $1000 to […] The post The Fund for Mitchell County Grants in North Carolina first appeared on fundsforNGOs - United States . | North Carolina |

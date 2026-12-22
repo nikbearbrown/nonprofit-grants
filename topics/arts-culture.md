@@ -5,6 +5,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
 | 2026-12-31 | [Provident Benevolent Foundation Grant Program (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/provident-benevolent-foundation-grant-program-north-carolina/) | Provident Benevolent Foundation | $10,000 to $100,000 | North Carolina |
+| 2027-01-01 | [Applications Open for Roy W. and Mary L. Pearson Charitable Fund (Nebraska)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-roy-w-and-mary-l-pearson-charitable-fund-nebraska/) | Phelps County Community Foundation | Not Mentioned | Nebraska |
 | 2027-01-01 | [Arts Investment Fund Grant Program 2027 – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/arts-investment-fund-grant-program-2027-south-dakota/) | Rapid City Arts Council | Not Available | South Dakota City: Rapid City |
 | 2027-01-04 | [Michigan: Irving S. Gilmore Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/michigan-irving-s-gilmore-foundation-grant-program/) | Irving S. Gilmore Foundation | Not Available | Michigan |
 | 2027-01-05 | [Applications Open for Student Art Scholarship (Texas)](https://us.fundsforngos.org/type-of-grantscholarship/applications-open-for-student-art-scholarship-texas/) | The Woodlands Arts Council (TWAC) | $1000 to $10,000 | Texas |
@@ -23,6 +24,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | 2027-01-15 | [SLCF Community Grants 2027 – Montana](https://us.fundsforngos.org/type-of-grantgrant/slcf-community-grants-2027-montana/) | Seeley Lake Community Foundation | $1000 to $10,000 | Montana |
 | 2027-01-16 | [Arts & Humanities Cultural Grants in Texas](https://us.fundsforngos.org/type-of-grantgrant/arts-humanities-cultural-grants-in-texas/) | Rowlett Arts and Humanities Commission | $1000 to $10,000 | Texas |
 | 2027-01-21 | [Apply now for William Penn Foundation Fund – Pennsylvania](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-william-penn-foundation-fund-pennsylvania/) | William Penn Foundation | Not Available | Pennsylvania |
+| 2027-01-22 | [Forest County Potawatomi Foundation Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/forest-county-potawatomi-foundation-grants-in-wisconsin/) | Forest County Potawatomi Foundation | Not Mentioned | Wisconsin |
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available | California |
 | 2027-01-24 | [Cultural Arts Operating Support Grant Program in Washington](https://us.fundsforngos.org/type-of-grantgrant/cultural-arts-operating-support-grant-program-in-washington/) | City of Redmond | $1000 to $10,000 | Washington |
 | 2027-01-31 | [Call for Applications for DCLA Premier Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-dcla-premier-grants-new-york/) | Staten Island Arts | $1000 to $10,000 | New York |

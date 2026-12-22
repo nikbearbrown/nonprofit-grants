@@ -1,12 +1,12 @@
 # Nonprofit grants
 
 An open list of small grants, technology credits and fellowships that a nonprofit could apply for. It is
-not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-21.
+not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-22.
 
 Listings are leads, not endorsements or awards. Rows marked "not yet" come from aggregator sites: read the funder's own page before applying. Dates are sponsor deadlines as listed by the source. This list does not
 apply for anything on anyone's behalf.
 
-**165** open with a deadline · **67** rolling or no deadline stated · **104** international ·
+**170** open with a deadline · **69** rolling or no deadline stated · **107** international ·
 **5** leads from news sources · **82** closed (kept for next year's cycle).
 
 Humanitarians AI keeps its own shortlist in [hai-grants](https://github.com/nikbearbrown/hai-grants); the rows
@@ -33,7 +33,9 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2026-12-31 | [Submit Applications for AEI Youth Sports Fund (Indiana)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-aei-youth-sports-fund-indiana/) | Heritage Fund – The Community Foundation of Bartholomew County | Not Available | Indiana | not yet |
 | 2026-12-31 | [Submit Applications for Anytime Give Matching Grants (Nebraska)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-anytime-give-matching-grants-nebraska/) | Sherman County Community Foundation | Not Available | Nebraska | not yet |
 | 2026-12-31 | [Submit Applications for Tourism Grant Program (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-tourism-grant-program-oregon/) | City of Roseburg | $1000 to $10,000 | Oregon | not yet |
+| 2027-01-01 | [Applications Open for Roy W. and Mary L. Pearson Charitable Fund (Nebraska)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-roy-w-and-mary-l-pearson-charitable-fund-nebraska/) | Phelps County Community Foundation | Not Mentioned | Nebraska | not yet |
 | 2027-01-01 | [Arts Investment Fund Grant Program 2027 – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/arts-investment-fund-grant-program-2027-south-dakota/) | Rapid City Arts Council | Not Available | South Dakota City: Rapid City | not yet |
+| 2027-01-04 | [Anarchists United Writers Discovery Fellowship Program 2027](https://us.fundsforngos.org/type-of-grantfellowship/anarchists-united-writers-discovery-fellowship-program-2027/) | Anarchists United Foundation | $1000 to $10,000 | All States | not yet |
 | 2027-01-04 | [Michigan: Irving S. Gilmore Foundation Grant Program](https://us.fundsforngos.org/type-of-grantgrant/michigan-irving-s-gilmore-foundation-grant-program/) | Irving S. Gilmore Foundation | Not Available | Michigan | not yet |
 | 2027-01-04 | [Request for Proposals for Making a Difference Grants 2027](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-making-a-difference-grants-2027/) | The Greenwall Foundation | Not Available | All States | not yet |
 | 2027-01-04 | [The Neighborhood Match Grant Program 2027- Indiana](https://us.fundsforngos.org/type-of-grantgrant/the-neighborhood-match-grant-program-2027-indiana/) | City of Noblesville | $1000 to $10,000 […] The post The Neighborhood Match Grant Program 2027- Indiana first appeared on fundsforNGOs - United States . | Indiana | not yet |
@@ -60,6 +62,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-01-08 | [Submit Applications for Youth Fund – Michigan](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-youth-fund-michigan/) | Grand Rapids Community Foundation | $1000 to […] The post Submit Applications for Youth Fund – Michigan first appeared on fundsforNGOs - United States . | Michigan | not yet |
 | 2027-01-08 | [Summer Youth Program Fund in Arizona](https://us.fundsforngos.org/type-of-grantgrant/summer-youth-program-fund-in-arizona/) | Arizona Community Foundation | $10,000 to $100,000 | Arizona | not yet |
 | 2027-01-10 | [Applications Open for Farm Grants (Georgia)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-farm-grants-georgia/) | Food Well Alliance | $10,000 to $100,000 | Georgia | not yet |
+| 2027-01-10 | [Submit Applications for Otto Schoitz Foundation Grant Program (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-otto-schoitz-foundation-grant-program-iowa/) | Otto Schoitz Foundation | Not Mentioned | Iowa | not yet |
 | 2027-01-11 | [Illinois: DKG Mini Grant Program](https://us.fundsforngos.org/type-of-grantgrant/illinois-dkg-mini-grant-program/) | Community Foundation of Northern Illinois | Not Available | Illinois | not yet |
 | 2027-01-13 | [Call for Applications for Creative Forces Grant Program](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-creative-forces-grant-program/) | Mid-America Arts Alliance | $10,000 to $100,000 Grant […] The post Call for Applications for Creative Forces Grant Program first appeared on fundsforNGOs - United States . | All States | not yet |
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available | California | not yet |
@@ -91,6 +94,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-01-15 | [Community Forward Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/community-forward-grant-program-ohio/) | Community Forward Grant Program ( | Not Available | Ohio | not yet |
 | 2027-01-15 | [Impact100 Garden State Grant Program 2027 – New Jersey](https://us.fundsforngos.org/type-of-grantgrant/impact100-garden-state-grant-program-2027-new-jersey/) | Impact100 Garden State | $10,000 to $100,000 | New Jersey | not yet |
 | 2027-01-15 | [Individual Artist Opportunity Grants (Delaware)](https://us.fundsforngos.org/type-of-grantgrant/individual-artist-opportunity-grants-delaware/) | Delaware Division of the Arts | Less than $1000 | Delaware | not yet |
+| 2027-01-15 | [JTDA Promotions Grant 2028 – North Carolina](https://us.fundsforngos.org/type-of-grantgrant/jtda-promotions-grant-2028-north-carolina/) | Jacksonville Tourism Development Authority | Not Mentioned | North Carolina | not yet |
 | 2027-01-15 | [Leo Niessen, Jr. Charitable Trust Grant Program (Pennsylvania, New Jersey)](https://us.fundsforngos.org/type-of-grantgrant/leo-niessen-jr-charitable-trust-grant-program-pennsylvania-new-jersey/) | Leo Niessen, Jr. Charitable Trust | Not Available | New Jersey, Pennsylvania | not yet |
 | 2027-01-15 | [Methow Valley Fund Legacy Grants in Washington](https://us.fundsforngos.org/type-of-grantgrant/methow-valley-fund-legacy-grants-in-washington/) | Community Foundation of NCW | $10,000 to $100,000 | Washington | not yet |
 | 2027-01-15 | [Nemaha County STEP Foundation Grants (Kansas)](https://us.fundsforngos.org/type-of-grantgrant/nemaha-county-step-foundation-grants-kansas/) | Nemaha County STEP Foundation | Not Available | Kansas | not yet |
@@ -109,6 +113,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-01-21 | [Apply now for William Penn Foundation Fund – Pennsylvania](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-william-penn-foundation-fund-pennsylvania/) | William Penn Foundation | Not Available | Pennsylvania | not yet |
 | 2027-01-21 | [Commission on Arts and Culture Funding Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/commission-on-arts-and-culture-funding-program-colorado/) | City of Grand Junction | $1000 to $10,000 […] The post Commission on Arts and Culture Funding Program (Colorado) first appeared on fundsforNGOs - United States . | Colorado | not yet |
 | 2027-01-21 | [Community Development Block Grant Program in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-california/) | City of Chino Hills | $100,000 to $500,000 | California City: Chino Hills | not yet |
+| 2027-01-22 | [Forest County Potawatomi Foundation Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/forest-county-potawatomi-foundation-grants-in-wisconsin/) | Forest County Potawatomi Foundation | Not Mentioned | Wisconsin | not yet |
 | 2027-01-22 | [Innovation Ecosystem Program 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/innovation-ecosystem-program-2027-massachusetts/) | Massachusetts Clean Energy Technology Center | $500,000 to $1 million […] The post Innovation Ecosystem Program 2027 (Massachusetts) first appeared on fundsforNGOs - United States . | Massachusetts | not yet |
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available | California | not yet |
 | 2027-01-22 | [Submit Applications for Historic Preservation Grant Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-historic-preservation-grant-program-washington/) | Snohomish County | $10,000 to $100,000 | Washington | not yet |
@@ -184,10 +189,10 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 ## Browse another way
 
-- [Rolling or no deadline stated](lists/rolling.md) (67): credits, programs and calls with no posted date
+- [Rolling or no deadline stated](lists/rolling.md) (69): credits, programs and calls with no posted date
 - [By topic](topics/README.md): education, health, arts, technology and more
 - [By state](lists/by-state.md): where the funder or program is based, for state and local programs
-- [International](lists/international.md) (104): calls from outside the US; deadlines not parsed
+- [International](lists/international.md) (107): calls from outside the US; deadlines not parsed
 - [Leads from news sources](lists/leads.md) (5): articles about funding, not applications
 - [Closed](lists/closed.md) (82): past deadlines, useful for planning next cycle
 - [Funder locations](data/funder-locations.json): addresses and coordinates for named funders, collected by AI agents and all unreviewed

@@ -144,6 +144,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
+| 2027-01-10 | [Submit Applications for Otto Schoitz Foundation Grant Program (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-otto-schoitz-foundation-grant-program-iowa/) | Otto Schoitz Foundation | Not Mentioned |
 | 2027-02-01 | [Dallas County Foundation Grant Program in Iowa](https://us.fundsforngos.org/type-of-grantgrant/dallas-county-foundation-grant-program-in-iowa/) | Dallas County Foundation | $10,000 to $100,000 |
 | 2027-03-15 | [Sioux County Community Foundation Grants (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/sioux-county-community-foundation-grants-iowa/) | Sioux County Community Foundation | $10,000 to $100,000 |
 | Rolling or not stated | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  |
@@ -251,6 +252,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-31 | [Submit Applications for Anytime Give Matching Grants (Nebraska)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-anytime-give-matching-grants-nebraska/) | Sherman County Community Foundation | Not Available |
+| 2027-01-01 | [Applications Open for Roy W. and Mary L. Pearson Charitable Fund (Nebraska)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-roy-w-and-mary-l-pearson-charitable-fund-nebraska/) | Phelps County Community Foundation | Not Mentioned |
 
 ## New Jersey
 
@@ -295,6 +297,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2026-12-31 | [North Carolina: Paper Cup Recycling Education Grants 2026](https://us.fundsforngos.org/type-of-grantgrant/north-carolina-paper-cup-recycling-education-grants-2026/) | North Carolina Department of Environmental Quality (DEQ) | $10,000 to $100,000 |
 | 2026-12-31 | [Provident Benevolent Foundation Grant Program (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/provident-benevolent-foundation-grant-program-north-carolina/) | Provident Benevolent Foundation | $10,000 to $100,000 |
 | 2027-01-06 | [Apply now for Raleigh Arts Commission Grants (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-raleigh-arts-commission-grants-north-carolina/) | City of Raleigh | Not Mentioned |
+| 2027-01-15 | [JTDA Promotions Grant 2028 – North Carolina](https://us.fundsforngos.org/type-of-grantgrant/jtda-promotions-grant-2028-north-carolina/) | Jacksonville Tourism Development Authority | Not Mentioned |
 | 2027-01-26 | [Apply now for Community Progress Fund (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-progress-fund-north-carolina/) | Z. Smith Reynolds Foundation | $10,000 to […] The post Apply now for Community Progress Fund (North Carolina) first appeared on fundsforNGOs - United States . |
 | 2027-01-31 | [Women’s Professional Forum Foundation Grants 2027 (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/womens-professional-forum-foundation-grants-2027-north-carolina/) | Women’s Professional Forum Foundation | $1000 to $10,000 |
 | 2027-02-01 | [Cary Non-Profit General Services Grant Program in North Corolina](https://us.fundsforngos.org/type-of-grantgrant/cary-non-profit-general-services-grant-program-in-north-corolina/) | Town of Cary | Not Available |
@@ -402,6 +405,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2026-12-29 | [Communities Caring for Canopy Grants – Vermont](https://us.fundsforngos.org/type-of-grantgrant/communities-caring-for-canopy-grants-vermont/) | Vermont Urban & Community Forestry Program (VT UCF) | $10,000 to $100,000 Grant […] The post Communities Caring for Canopy Grants – Vermont first appeared on fundsforNGOs - United States . |
+| Rolling or not stated | [Canaday Family Charitable Trust Grants in Vermont](https://us.fundsforngos.org/type-of-grantgrant/canaday-family-charitable-trust-grants-in-vermont/) | Canaday Family Charitable Trust |  |
 
 ## Virginia
 
@@ -428,5 +432,6 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-14 | [CBK Small Grants Program for Nonprofit Organizations](https://us.fundsforngos.org/type-of-grantgrant/cbk-small-grants-program-for-nonprofit-organizations/) | Kenosha Community Foundation | Not Mentioned |
 | 2027-01-15 | [Applications open for Youth Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-youth-grant-program-wisconsin/) | Oshkosh Area Community Foundation | $1000 to $10,000 |
 | 2027-01-15 | [Apply now for Community Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-grant-program-wisconsin/) | Eau Claire Community Foundation (ECCF) | $10,000 to $100,000 |
+| 2027-01-22 | [Forest County Potawatomi Foundation Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/forest-county-potawatomi-foundation-grants-in-wisconsin/) | Forest County Potawatomi Foundation | Not Mentioned |
 | 2027-02-01 | [AnnMarie Foundation Grant Program – Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/annmarie-foundation-grant-program-wisconsin/) | AnnMarie Foundation | Not Available |
 | Rolling or not stated | [Funds For Greater Green Bay Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/funds-for-greater-green-bay-grants-in-wisconsin/) | Greater Green Bay Community Foundation |  |

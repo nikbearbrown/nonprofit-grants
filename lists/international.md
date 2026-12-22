@@ -53,6 +53,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Call for Applications: Screen and Digital Games Travel Fund (Australia)](https://www.fundsforngos.org/how-to-apply/call-for-applications-screen-and-digital-games-travel-fund-australia/) |  |  |
 | [Call for Bilateral Collaboration – Lot 1: Partnership Development and Preparation](https://www.fundsforngos.org/how-to-apply/call-for-bilateral-collaboration-lot-1-partnership-development-and-preparation/) |  |  |
 | [Call for Mediators: QUANTUM Program (India)](https://www.fundsforngos.org/how-to-apply/call-for-mediators-quantum-program-india/) |  |  |
+| [Call for Proposals: Advanced Computing Projects A0 and A1 (Portugal)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-advanced-computing-projects-a0-and-a1-portugal/) |  |  |
 | [Call for Proposals: CBO Organisational Strengthening Program (South Africa)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-cbo-organisational-strengthening-program-south-africa/) |  |  |
 | [Call for Proposals: Foreign Qualification Recognition Funding (Canada)](https://www.fundsforngos.org/how-to-apply/call-for-proposals-foreign-qualification-recognition-funding-canada/) |  |  |
 | [Call for Proposals: Science Communication Professional Grants](https://www.fundsforngos.org/how-to-apply/call-for-proposals-science-communication-professional-grants/) |  |  |
@@ -83,11 +84,13 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Open Call for ESA Φ-LAB Grand Marathon](https://www.fundsforngos.org/how-to-apply/open-call-for-esa-%cf%86-lab-grand-marathon/) |  |  |
 | [Open Call for Hosting Grant Program (Canada)](https://www.fundsforngos.org/how-to-apply/open-call-for-hosting-grant-program-canada/) |  |  |
 | [Open Call for Thyssen KWI Fellowship Program](https://www.fundsforngos.org/how-to-apply/open-call-for-thyssen-kwi-fellowship-program/) |  |  |
+| [Open Call: Advanced Computing Projects Call A2 and A3 Fast Track (Portugal)](https://www.fundsforngos.org/how-to-apply/open-call-advanced-computing-projects-call-a2-and-a3-fast-track-portugal/) |  |  |
 | [Open Call: Canada Fund for Local Initiatives – Papua New Guinea](https://www.fundsforngos.org/how-to-apply/open-call-canada-fund-for-local-initiatives-papua-new-guinea/) |  |  |
 | [Open Call: Constitution Day Quiz for Indian Citizens](https://www.fundsforngos.org/how-to-apply/open-call-constitution-day-quiz-for-indian-citizens/) |  |  |
 | [Open Call: Contemporary Use of Crafts (Netherlands)](https://www.fundsforngos.org/how-to-apply/open-call-contemporary-use-of-crafts-netherlands/) |  |  |
 | [Open Call: Farmed Animal Welfare Grants and Funding Opportunities](https://www.fundsforngos.org/how-to-apply/open-call-farmed-animal-welfare-grants-and-funding-opportunities/) |  |  |
 | [Open Call: Gambling Harms Research and Innovation Partnerships: Phase Two (United Kingdom)](https://www.fundsforngos.org/how-to-apply/open-call-gambling-harms-research-and-innovation-partnerships-phase-two-united-kingdom/) |  |  |
+| [Open Call: Grant Assistance for Grass-roots Human Security Projects](https://www.fundsforngos.org/how-to-apply/open-call-grant-assistance-for-grass-roots-human-security-projects/) |  |  |
 | [Open Call: Knight Science Journalism Academic-Year Fellowship Program](https://www.fundsforngos.org/how-to-apply/open-call-knight-science-journalism-academic-year-fellowship-program/) |  |  |
 | [Open Call: Realization of Feature Film and Long Animated Film Grant (Netherlands)](https://www.fundsforngos.org/how-to-apply/open-call-realization-of-feature-film-and-long-animated-film-grant-netherlands/) |  |  |
 | [Open Call: Rome Residency in Drawing, Painting, and Sculpture (UK)](https://www.fundsforngos.org/how-to-apply/open-call-rome-residency-in-drawing-painting-and-sculpture-uk/) |  |  |

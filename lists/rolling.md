@@ -30,10 +30,12 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Call for Applications for Grief Reach Grant Program 2026](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-grief-reach-grant-program-2026/) | National Alliance for Children’s Grief |  | All States | not yet |
 | [Call for Applications for Hawthorn Foundation Scholarship Fund (Wyoming)](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-hawthorn-foundation-scholarship-fund-wyoming/) |  |  | - | not yet |
 | [Call for Applications for Jackie Robinson Foundation Scholarship](https://us.fundsforngos.org/type-of-grantscholarship/call-for-applications-for-jackie-robinson-foundation-scholarship/) | Jackie Robinson Foundation |  | All States | not yet |
+| [Canaday Family Charitable Trust Grants in Vermont](https://us.fundsforngos.org/type-of-grantgrant/canaday-family-charitable-trust-grants-in-vermont/) | Canaday Family Charitable Trust |  | Vermont | not yet |
 | [Caplan Foundation for Early Childhood Grants](https://us.fundsforngos.org/type-of-grantgrant/caplan-foundation-for-early-childhood-grants/) |  |  | - | not yet |
 | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  | Iowa | not yet |
 | [City of Nixa Façade Grant Program (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/city-of-nixa-facade-grant-program-missouri/) | City of Nixa | $1000 to $10,000 | Missouri | not yet |
 | [Clay County Community Foundation Grant Program – Iowa](https://us.fundsforngos.org/type-of-grantgrant/clay-county-community-foundation-grant-program-iowa/) |  |  | - | not yet |
+| [Colorado Soil Health Program for Individual Farmers](https://us.fundsforngos.org/type-of-grantgrant/colorado-soil-health-program-for-individual-farmers/) |  |  | - | not yet |
 | [Community Energy Management Program in Michigan](https://us.fundsforngos.org/type-of-grantgrant/community-energy-management-program-in-michigan/) |  |  | - | not yet |
 | [Creative Communities San Diego Grants 2028 (California)](https://us.fundsforngos.org/type-of-grantgrant/creative-communities-san-diego-grants-2028-california/) |  |  | - | not yet |
 | [Creative Opportunity Fund for Theatres in New York](https://us.fundsforngos.org/type-of-grantgrant/creative-opportunity-fund-for-theatres-in-new-york/) | Alliance of Resident Theatres/New York |  | New York | not yet |
