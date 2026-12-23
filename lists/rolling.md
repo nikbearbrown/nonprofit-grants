@@ -4,6 +4,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 
 | Opportunity | Funder | Amount | Where | Checked |
 |---|---|---|---|---|
+| [2026 Main Street Activation Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/2026-main-street-activation-program-new-york-2/) | Rochester Downtown Development Corporation (RDDC) |  | New York | not yet |
 | [2027 Health Effects of Low-Level Air Pollution Exposure Research Grant](https://us.fundsforngos.org/type-of-grantgrant/2027-health-effects-of-low-level-air-pollution-exposure-research-grant/) |  |  | - | not yet |
 | [2027 Icicle Fund Community Grant Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/2027-icicle-fund-community-grant-program-washington/) |  |  | - | not yet |
 | [2027 Neighborhood Grant Program – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/2027-neighborhood-grant-program-south-dakota/) |  |  | - | not yet |
@@ -33,6 +34,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Canaday Family Charitable Trust Grants in Vermont](https://us.fundsforngos.org/type-of-grantgrant/canaday-family-charitable-trust-grants-in-vermont/) | Canaday Family Charitable Trust |  | Vermont | not yet |
 | [Caplan Foundation for Early Childhood Grants](https://us.fundsforngos.org/type-of-grantgrant/caplan-foundation-for-early-childhood-grants/) |  |  | - | not yet |
 | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  | Iowa | not yet |
+| [Childcare Funding for Capital Improvements in Massachusetts](https://us.fundsforngos.org/type-of-grantgrant/childcare-funding-for-capital-improvements-in-massachusetts/) |  |  | - | not yet |
 | [City of Nixa Façade Grant Program (Missouri)](https://us.fundsforngos.org/type-of-grantgrant/city-of-nixa-facade-grant-program-missouri/) | City of Nixa | $1000 to $10,000 | Missouri | not yet |
 | [Clay County Community Foundation Grant Program – Iowa](https://us.fundsforngos.org/type-of-grantgrant/clay-county-community-foundation-grant-program-iowa/) |  |  | - | not yet |
 | [Colorado Soil Health Program for Individual Farmers](https://us.fundsforngos.org/type-of-grantgrant/colorado-soil-health-program-for-individual-farmers/) |  |  | - | not yet |
@@ -40,9 +42,12 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Creative Communities San Diego Grants 2028 (California)](https://us.fundsforngos.org/type-of-grantgrant/creative-communities-san-diego-grants-2028-california/) |  |  | - | not yet |
 | [Creative Opportunity Fund for Theatres in New York](https://us.fundsforngos.org/type-of-grantgrant/creative-opportunity-fund-for-theatres-in-new-york/) | Alliance of Resident Theatres/New York |  | New York | not yet |
 | [Delaware: General Operating Support Grants](https://us.fundsforngos.org/type-of-grantgrant/delaware-general-operating-support-grants/) | Delaware Division of the Arts |  | Delaware | not yet |
+| [EPA Recovery and Recycling of Critical Minerals from Waste Materials](https://us.fundsforngos.org/type-of-grantgrant/epa-recovery-and-recycling-of-critical-minerals-from-waste-materials/) | U.S. Environmental Protection Agency |  | All States | not yet |
+| [EPA: Chesapeake Bay Program 2027-28](https://us.fundsforngos.org/type-of-grantgrant/epa-chesapeake-bay-program-2027-28/) |  |  | - | not yet |
 | [Funds For Greater Green Bay Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/funds-for-greater-green-bay-grants-in-wisconsin/) | Greater Green Bay Community Foundation |  | Wisconsin | not yet |
 | [Google for Nonprofits (Cloud and AI credits)](https://grantedai.com/grants/google-for-nonprofits-cloud-ai-credits-google-org-google-cloud-b824e26f) | Google.org | Up to $2,000/yr Cloud credits | - | not yet |
 | [Grundy County Community Foundation Grant Program 2027 (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/grundy-county-community-foundation-grant-program-2027-iowa/) |  |  | - | not yet |
+| [HSC Community and Regional Empowerment (CARE) Grant](https://us.fundsforngos.org/type-of-grantgrant/hsc-community-and-regional-empowerment-care-grant/) |  |  | - | not yet |
 | [Laurel Race Course Impact Fund Grants 2028 (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/laurel-race-course-impact-fund-grants-2028-maryland/) | Arundel Community Development Services (ACDS) | $10,000 to $100,000 | County: All Counties | not yet |
 | [Linn County Cultural Coalition Grants (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/linn-county-cultural-coalition-grants-oregon/) | Linn County Cultural Coalition |  | Oregon | not yet |
 | [Maryland: Artists & Scholars Project Grants](https://us.fundsforngos.org/type-of-grantgrant/maryland-artists-scholars-project-grants/) |  |  | - | not yet |
@@ -50,10 +55,12 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Microsoft for Nonprofits (Azure credits)](https://nonprofit.microsoft.com/en-us/getting-started) | Microsoft | Up to $2,000/yr Azure credits, M365 licences | - | not yet |
 | [Mozilla Technology Fund](https://impactcatalyst.substack.com/p/us-grant-opportunities-tech-for-good) | Mozilla | Up to $50,000 | - | not yet |
 | [Ohio State Bar Foundation Grant Program for non profit organization](https://us.fundsforngos.org/type-of-grantgrant/ohio-state-bar-foundation-grant-program-for-non-profit-organization/) |  |  | - | not yet |
+| [OJP: Special Attorneys Program](https://us.fundsforngos.org/type-of-grantgrant/ojp-special-attorneys-program/) | Bureau of Justice Assistance |  | All States | not yet |
 | [Piscataqua Region Environmental Planning Assessment Grant Program (Maine and New Hampshire)](https://us.fundsforngos.org/type-of-grantgrant/piscataqua-region-environmental-planning-assessment-grant-program-maine-and-new-hampshire/) |  |  | - | not yet |
 | [Poetry Society of America announces Four Quartets Prize](https://us.fundsforngos.org/type-of-grantawards-and-prizes/poetry-society-of-america-announces-four-quartets-prize/) | Poetry Society of America |  | All States | not yet |
 | [Request for Applications for Corazón Grants (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-corazon-grants-arizona/) |  |  | - | not yet |
 | [Request for Applications for Rural Health Grants – North Dakota](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-rural-health-grants-north-dakota/) |  |  | - | not yet |
+| [Request for Applications for Strengthening School-Based Health Centers Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-strengthening-school-based-health-centers-grants-california/) | L.A. Care Health Plan |  | California | not yet |
 | [Request for Proposals Conservation Opportunity Fund 2027 (New Hampshire)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-conservation-opportunity-fund-2027-new-hampshire/) |  |  | - | not yet |
 | [Request for Proposals for Eliminating Health Disparities Initiative 2026 – Minnesota](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-for-eliminating-health-disparities-initiative-2026-minnesota/) |  |  | - | not yet |
 | [Request for Proposals for Rural Health Transformation Program (Delaware)](https://us.fundsforngos.org/type-of-grantprogram/request-for-proposals-for-rural-health-transformation-program-delaware/) |  |  | - | not yet |
@@ -65,6 +72,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Submit Applications for SisterFund (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-sisterfund-virginia/) |  |  | - | not yet |
 | [Submit Applications for Small Grant Program – New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-small-grant-program-new-york/) |  |  | - | not yet |
 | [Submit Applications for Vision Arts Grant Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vision-arts-grant-program-oklahoma/) | City of Tulsa |  | Oklahoma | not yet |
+| [Submit Applications Youth Advisory Council Grants (Michigan)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-youth-advisory-council-grants-michigan/) |  |  | - | not yet |
 | [The Meadows Foundation Grants in Texas](https://us.fundsforngos.org/type-of-grantgrant/the-meadows-foundation-grants-in-texas/) | The Meadows Foundation | Not Available | Texas | not yet |
 | [UNICEF Venture Fund](https://www.impactopen.org/opportunities/unicef-venture-fund) | UNICEF | Up to $100K equity-free | - | not yet |
 | [Valley Arts Initiative 2027 (Minnesota and Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/valley-arts-initiative-2027-minnesota-and-wisconsin/) |  |  | - | not yet |
@@ -73,3 +81,4 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [William T. Grant Foundation announces Research Grants on Improving the Use of Research Evidence](https://us.fundsforngos.org/type-of-grantgrant/william-t-grant-foundation-announces-research-grants-on-improving-the-use-of-research-evidence/) | William T. Grant Foundation |  | All States | not yet |
 | [Women’s Giving Circle Grant Program 2026 (West Virginia and Ohio)](https://us.fundsforngos.org/type-of-grantgrant/womens-giving-circle-grant-program-2026-west-virginia-and-ohio/) |  |  | - | not yet |
 | [YCPC Emergency Solutions Grant Program (Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/ycpc-emergency-solutions-grant-program-pennsylvania/) | York County Planning Commission |  | Pennsylvania | not yet |
+| [York and Lancaster Counties Habitat Improvement Grant (Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/york-and-lancaster-counties-habitat-improvement-grant-pennsylvania/) | Pennsylvania Fish and Boat Commission |  | Pennsylvania | not yet |

@@ -41,6 +41,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Rolling or not stated | [Applications Open for CORE Grant Program (Arizona)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-core-grant-program-arizona/) |  |  | - |
 | Rolling or not stated | [Caplan Foundation for Early Childhood Grants](https://us.fundsforngos.org/type-of-grantgrant/caplan-foundation-for-early-childhood-grants/) |  |  | - |
 | Rolling or not stated | [Chickasaw County Community Foundation Grants in Iowa](https://us.fundsforngos.org/type-of-grantgrant/chickasaw-county-community-foundation-grants-in-iowa/) | Chickasaw County Community Foundation |  | Iowa |
+| Rolling or not stated | [Childcare Funding for Capital Improvements in Massachusetts](https://us.fundsforngos.org/type-of-grantgrant/childcare-funding-for-capital-improvements-in-massachusetts/) |  |  | - |
 | Rolling or not stated | [Clay County Community Foundation Grant Program – Iowa](https://us.fundsforngos.org/type-of-grantgrant/clay-county-community-foundation-grant-program-iowa/) |  |  | - |
 | Rolling or not stated | [Funds For Greater Green Bay Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/funds-for-greater-green-bay-grants-in-wisconsin/) | Greater Green Bay Community Foundation |  | Wisconsin |
 | Rolling or not stated | [Grundy County Community Foundation Grant Program 2027 (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/grundy-county-community-foundation-grant-program-2027-iowa/) |  |  | - |

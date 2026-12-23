@@ -37,6 +37,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-05-30 | [Harold J. Miossi Charitable Trust Grant in California](https://us.fundsforngos.org/type-of-grantgrant/harold-j-miossi-charitable-trust-grant-in-california/) | Harold J. Miossi Charitable Trust | […] The post Harold J. Miossi Charitable Trust Grant in California first appeared on fundsforNGOs - United States . |
 | Rolling or not stated | [Applications Open for Small Arts Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-small-arts-grants-california/) | Fleishhacker Foundation |  |
 | Rolling or not stated | [Apply now for Operating Grant Program 2027-2028 – California](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-operating-grant-program-2027-2028-california/) | City of San José |  |
+| Rolling or not stated | [Request for Applications for Strengthening School-Based Health Centers Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-strengthening-school-based-health-centers-grants-california/) | L.A. Care Health Plan |  |
 | Rolling or not stated | [Student Led Unity Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/student-led-unity-grant-program-california/) | City of San Pablo |  |
 
 ## California City: Chino Hills
@@ -259,6 +260,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-01-15 | [Impact100 Garden State Grant Program 2027 – New Jersey](https://us.fundsforngos.org/type-of-grantgrant/impact100-garden-state-grant-program-2027-new-jersey/) | Impact100 Garden State | $10,000 to $100,000 |
+| 2027-01-22 | [Apply now for George A. Ohl, Jr. Trust Grants (New Jersey)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-george-a-ohl-jr-trust-grants-new-jersey/) | George A. Ohl, Jr. Trust | […] The post Apply now for George A. Ohl, Jr. Trust Grants (New Jersey) first appeared on fundsforNGOs - United States . |
 | 2027-12-08 | [Sidney J. Harris Trust Grant Program in New Jersey](https://us.fundsforngos.org/type-of-grantgrant/sidney-j-harris-trust-grant-program-in-new-jersey/) | Sidney J. Harris Trust | $10,000 to $100,000 |
 
 ## New Jersey, Pennsylvania
@@ -281,6 +283,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-02-01 | [Submit Applications for Community Leaders Grants in New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-leaders-grants-in-new-york/) | Citizens Committee for New York City | $1000 to $10,000 |
 | 2027-02-01 | [Visual Arts Exhibition/Project Grant (New York)](https://us.fundsforngos.org/type-of-grantgrant/visual-arts-exhibition-project-grant-new-york/) | Café Royal Cultural Foundation NYC | $1000 to $10,000 |
 | 2027-02-05 | [Community Housing Development Organization Grants 2027 (New York)](https://us.fundsforngos.org/type-of-grantgrant/community-housing-development-organization-grants-2027-new-york/) | City of Albany | $100,000 to $500,000 |
+| Rolling or not stated | [2026 Main Street Activation Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/2026-main-street-activation-program-new-york-2/) | Rochester Downtown Development Corporation (RDDC) |  |
 | Rolling or not stated | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  |
 | Rolling or not stated | [Creative Opportunity Fund for Theatres in New York](https://us.fundsforngos.org/type-of-grantgrant/creative-opportunity-fund-for-theatres-in-new-york/) | Alliance of Resident Theatres/New York |  |
 
@@ -346,6 +349,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-04-01 | [Pennsylvania Restaurant & Lodging Association Educational Foundation Scholarship 2027](https://us.fundsforngos.org/type-of-grantscholarship/pennsylvania-restaurant-lodging-association-educational-foundation-scholarship-2027/) | Pennsylvania Restaurant & Lodging Association | $1000 to $10,000 |
 | Rolling or not stated | [Applications open for Fresh Food Financing Initiative (Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-fresh-food-financing-initiative-pennsylvania/) | Commonwealth of Pennsylvania | $100,000 to […] The post Applications open for Fresh Food Financing Initiative (Pennsylvania) first appeared on fundsforNGOs - United States . |
 | Rolling or not stated | [YCPC Emergency Solutions Grant Program (Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/ycpc-emergency-solutions-grant-program-pennsylvania/) | York County Planning Commission |  |
+| Rolling or not stated | [York and Lancaster Counties Habitat Improvement Grant (Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/york-and-lancaster-counties-habitat-improvement-grant-pennsylvania/) | Pennsylvania Fish and Boat Commission |  |
 
 ## Rhode Island
 

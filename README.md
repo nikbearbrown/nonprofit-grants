@@ -1,12 +1,12 @@
 # Nonprofit grants
 
 An open list of small grants, technology credits and fellowships that a nonprofit could apply for. It is
-not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-22.
+not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-23.
 
 Listings are leads, not endorsements or awards. Rows marked "not yet" come from aggregator sites: read the funder's own page before applying. Dates are sponsor deadlines as listed by the source. This list does not
 apply for anything on anyone's behalf.
 
-**170** open with a deadline · **69** rolling or no deadline stated · **107** international ·
+**171** open with a deadline · **78** rolling or no deadline stated · **110** international ·
 **5** leads from news sources · **82** closed (kept for next year's cycle).
 
 Humanitarians AI keeps its own shortlist in [hai-grants](https://github.com/nikbearbrown/hai-grants); the rows
@@ -113,6 +113,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-01-21 | [Apply now for William Penn Foundation Fund – Pennsylvania](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-william-penn-foundation-fund-pennsylvania/) | William Penn Foundation | Not Available | Pennsylvania | not yet |
 | 2027-01-21 | [Commission on Arts and Culture Funding Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/commission-on-arts-and-culture-funding-program-colorado/) | City of Grand Junction | $1000 to $10,000 […] The post Commission on Arts and Culture Funding Program (Colorado) first appeared on fundsforNGOs - United States . | Colorado | not yet |
 | 2027-01-21 | [Community Development Block Grant Program in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-program-in-california/) | City of Chino Hills | $100,000 to $500,000 | California City: Chino Hills | not yet |
+| 2027-01-22 | [Apply now for George A. Ohl, Jr. Trust Grants (New Jersey)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-george-a-ohl-jr-trust-grants-new-jersey/) | George A. Ohl, Jr. Trust | […] The post Apply now for George A. Ohl, Jr. Trust Grants (New Jersey) first appeared on fundsforNGOs - United States . | New Jersey | not yet |
 | 2027-01-22 | [Forest County Potawatomi Foundation Grants in Wisconsin](https://us.fundsforngos.org/type-of-grantgrant/forest-county-potawatomi-foundation-grants-in-wisconsin/) | Forest County Potawatomi Foundation | Not Mentioned | Wisconsin | not yet |
 | 2027-01-22 | [Innovation Ecosystem Program 2027 (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/innovation-ecosystem-program-2027-massachusetts/) | Massachusetts Clean Energy Technology Center | $500,000 to $1 million […] The post Innovation Ecosystem Program 2027 (Massachusetts) first appeared on fundsforNGOs - United States . | Massachusetts | not yet |
 | 2027-01-22 | [Pebble Beach Company Foundation Grants – California](https://us.fundsforngos.org/type-of-grantgrant/pebble-beach-company-foundation-grants-california/) | Pebble Beach Company Foundation | Not Available | California | not yet |
@@ -189,10 +190,10 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 ## Browse another way
 
-- [Rolling or no deadline stated](lists/rolling.md) (69): credits, programs and calls with no posted date
+- [Rolling or no deadline stated](lists/rolling.md) (78): credits, programs and calls with no posted date
 - [By topic](topics/README.md): education, health, arts, technology and more
 - [By state](lists/by-state.md): where the funder or program is based, for state and local programs
-- [International](lists/international.md) (107): calls from outside the US; deadlines not parsed
+- [International](lists/international.md) (110): calls from outside the US; deadlines not parsed
 - [Leads from news sources](lists/leads.md) (5): articles about funding, not applications
 - [Closed](lists/closed.md) (82): past deadlines, useful for planning next cycle
 - [Funder locations](data/funder-locations.json): addresses and coordinates for named funders, collected by AI agents and all unreviewed
