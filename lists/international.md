@@ -76,6 +76,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Funding for Women-Led Startups Developing Innovative Women’s Health Solutions (India)](https://www.fundsforngos.org/how-to-apply/funding-for-women-led-startups-developing-innovative-womens-health-solutions-india/) |  |  |
 | [Funding to Boost Plantation Establishment in Australia’s Forestry Industry](https://www.fundsforngos.org/how-to-apply/funding-to-boost-plantation-establishment-in-australias-forestry-industry/) |  |  |
 | [George Town Festival Call for Program Proposals](https://www.fundsforngos.org/how-to-apply/george-town-festival-call-for-program-proposals/) |  |  |
+| [High-Value Grants: Funding Opportunities Above USD 1 Million](https://www.fundsforngos.org/how-to-apply/high-value-grants-funding-opportunities-above-usd-1-million/) |  |  |
 | [How to Ask a Human Rights Donor to Cover Rent, Salaries and Other Core Costs](https://www.fundsforngos.org/how-to-apply/how-to-ask-a-human-rights-donor-to-cover-rent-salaries-and-other-core-costs/) |  |  |
 | [IJ4EU Grants for Cross-Border Investigative Journalism in Europe](https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe/) |  |  |
 | [JDS Scholarships for Public Sector Officers (Sri Lanka)](https://www.fundsforngos.org/how-to-apply/jds-scholarships-for-public-sector-officers-sri-lanka/) |  |  |

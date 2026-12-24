@@ -5,6 +5,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Deadline | Opportunity | Funder | Amount | Where |
 |---|---|---|---|---|
 | 2027-01-08 | [Minnesota: Community-Based Suicide Prevention Coalition Grant Program 2027](https://us.fundsforngos.org/type-of-grantgrant/minnesota-community-based-suicide-prevention-coalition-grant-program-2027/) | Minnesota Department of Health (MDH) | $100,000 to $500,000 | Minnesota |
+| 2027-01-15 | [Apply now for Anschutz Family Foundation Grants (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-anschutz-family-foundation-grants-colorado/) | Anschutz Family Foundation | $1000 to $10,000 | Colorado |
 | 2027-01-15 | [Apply now for Capacity Building Project Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-capacity-building-project-program-new-york/) | University of Rochester Environmental Health Sciences Center (EHSC) | $1000 to $10,000 | New York |
 | 2027-02-01 | [Cary Non-Profit General Services Grant Program in North Corolina](https://us.fundsforngos.org/type-of-grantgrant/cary-non-profit-general-services-grant-program-in-north-corolina/) | Town of Cary | Not Available | North Carolina |
 | 2027-02-02 | [Submit Applications for Libraries Transform Communities Engagement Grant](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-libraries-transform-communities-engagement-grant/) | American Library Association | $1000 to $10,000 | All States |

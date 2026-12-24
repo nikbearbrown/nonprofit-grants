@@ -12,3 +12,4 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | Rolling or not stated | [2027 Icicle Fund Community Grant Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/2027-icicle-fund-community-grant-program-washington/) |  |  | - |
 | Rolling or not stated | [Colorado Soil Health Program for Individual Farmers](https://us.fundsforngos.org/type-of-grantgrant/colorado-soil-health-program-for-individual-farmers/) |  |  | - |
 | Rolling or not stated | [Request for Proposals Conservation Opportunity Fund 2027 (New Hampshire)](https://us.fundsforngos.org/type-of-grantgrant/request-for-proposals-conservation-opportunity-fund-2027-new-hampshire/) |  |  | - |
+| Rolling or not stated | [The Quinnipiac River Fund 2027(Connecticut)](https://us.fundsforngos.org/type-of-grantgrant/the-quinnipiac-river-fund-2027connecticut/) | The Community Foundation for Greater New Haven |  | Connecticut |

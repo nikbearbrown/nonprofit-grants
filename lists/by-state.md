@@ -57,6 +57,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-01-08 | [Submit Applications for Small Grants Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-small-grants-program-colorado/) | Boulder County Parks & Open Space | $10,000 to $100,000 |
+| 2027-01-15 | [Apply now for Anschutz Family Foundation Grants (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-anschutz-family-foundation-grants-colorado/) | Anschutz Family Foundation | $1000 to $10,000 |
 | 2027-01-21 | [Commission on Arts and Culture Funding Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/commission-on-arts-and-culture-funding-program-colorado/) | City of Grand Junction | $1000 to $10,000 […] The post Commission on Arts and Culture Funding Program (Colorado) first appeared on fundsforNGOs - United States . |
 
 ## Colorado, New Mexico, North Dakota
@@ -70,6 +71,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-01-15 | [Call for Applications for Community Impact Grants – Connecticut](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-community-impact-grants-connecticut/) | Community Foundation of Eastern Connecticut | Not Available |
+| Rolling or not stated | [The Quinnipiac River Fund 2027(Connecticut)](https://us.fundsforngos.org/type-of-grantgrant/the-quinnipiac-river-fund-2027connecticut/) | The Community Foundation for Greater New Haven |  |
 
 ## Connecticut, New Jersey, New York
 
@@ -116,6 +118,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
 | 2027-01-10 | [Applications Open for Farm Grants (Georgia)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-farm-grants-georgia/) | Food Well Alliance | $10,000 to $100,000 |
+| Rolling or not stated | [Applications Open for Mary Allen Lindsey Branan Foundation Grants (Georgia)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-mary-allen-lindsey-branan-foundation-grants-georgia/) | Mary Allen Lindsey Branan Foundation |  |
 
 ## Hawaii
 
@@ -131,6 +134,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 | 2027-01-11 | [Illinois: DKG Mini Grant Program](https://us.fundsforngos.org/type-of-grantgrant/illinois-dkg-mini-grant-program/) | Community Foundation of Northern Illinois | Not Available |
 | 2027-02-16 | [Call for Applications for CDBG Small Grants (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-cdbg-small-grants-illinois/) | City of Chicago | $100,000 to $500,000 |
 | 2027-06-30 | [SBIR/STTR Match Program 2027 (Illinois)](https://us.fundsforngos.org/type-of-grantprogram/sbir-sttr-match-program-2027-illinois/) | Illinois Department of Commerce & Economic Opportunity | $10,000 to $100,000 |
+| Rolling or not stated | [2027 Individual Artists Program – Illinois](https://us.fundsforngos.org/type-of-grantgrant/2027-individual-artists-program-illinois/) | City of Chicago |  |
 | Rolling or not stated | [Applications Open for Community Development Large Grants – Illinois](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-community-development-large-grants-illinois/) | City of Chicago | More than $1 million |
 
 ## Indiana
@@ -314,6 +318,7 @@ Open programs tied to one state. Programs open in every state are in the [main l
 
 | Deadline | Opportunity | Funder | Amount |
 |---|---|---|---|
+| 2027-01-12 | [Applications Open for Verge Fellowship (Ohio)](https://us.fundsforngos.org/type-of-grantfellowship/applications-open-for-verge-fellowship-ohio/) | Cleveland Arts Prize | $1000 to $10,000 |
 | 2027-01-15 | [Applications Open for Core Support Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-core-support-grant-program-ohio/) | Community Foundation of the Mahoning Valley | $1000 to $10,000 |
 | 2027-01-15 | [Applications Open for Trumbull Memorial Health Foundation – Ohio](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-trumbull-memorial-health-foundation-ohio/) | Trumbull Memorial Health Foundation | $10,000 to $100,000 |
 | 2027-01-15 | [Community Forward Grant Program (Ohio)](https://us.fundsforngos.org/type-of-grantgrant/community-forward-grant-program-ohio/) | Community Forward Grant Program ( | Not Available |

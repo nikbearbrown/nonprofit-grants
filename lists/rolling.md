@@ -7,6 +7,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [2026 Main Street Activation Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/2026-main-street-activation-program-new-york-2/) | Rochester Downtown Development Corporation (RDDC) |  | New York | not yet |
 | [2027 Health Effects of Low-Level Air Pollution Exposure Research Grant](https://us.fundsforngos.org/type-of-grantgrant/2027-health-effects-of-low-level-air-pollution-exposure-research-grant/) |  |  | - | not yet |
 | [2027 Icicle Fund Community Grant Program (Washington)](https://us.fundsforngos.org/type-of-grantgrant/2027-icicle-fund-community-grant-program-washington/) |  |  | - | not yet |
+| [2027 Individual Artists Program – Illinois](https://us.fundsforngos.org/type-of-grantgrant/2027-individual-artists-program-illinois/) | City of Chicago |  | Illinois | not yet |
 | [2027 Neighborhood Grant Program – South Dakota](https://us.fundsforngos.org/type-of-grantgrant/2027-neighborhood-grant-program-south-dakota/) |  |  | - | not yet |
 | [Anthropic Claude Corps](https://www.impactopen.org/opportunities/anthropic-claude-corps) | Anthropic | Placed fellow plus $10K | - | not yet |
 | [Applications open for Arts Education Grants (New York)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-arts-education-grants-new-york/) | Delaware Valley Arts Alliance |  | New York | not yet |
@@ -15,6 +16,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Applications open for Fresh Food Financing Initiative (Pennsylvania)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-fresh-food-financing-initiative-pennsylvania/) | Commonwealth of Pennsylvania | $100,000 to […] The post Applications open for Fresh Food Financing Initiative (Pennsylvania) first appeared on fundsforNGOs - United States . | Pennsylvania | not yet |
 | [Applications open for Grocery Rescue Program (Illinois)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-grocery-rescue-program-illinois/) |  |  | - | not yet |
 | [Applications Open for Manufacturing 4.0 Grant Program (Maryland)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-manufacturing-4-0-grant-program-maryland/) | Maryland Department of Commerce |  | Maryland | not yet |
+| [Applications Open for Mary Allen Lindsey Branan Foundation Grants (Georgia)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-mary-allen-lindsey-branan-foundation-grants-georgia/) | Mary Allen Lindsey Branan Foundation |  | Georgia | not yet |
 | [Applications Open for Medi-Cal Capacity Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-medi-cal-capacity-grant-program-california/) |  |  | - | not yet |
 | [Applications Open for Responsible Gaming Grants Program (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-responsible-gaming-grants-program-colorado/) |  |  | - | not yet |
 | [Applications Open for Small Arts Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-small-arts-grants-california/) | Fleishhacker Foundation |  | California | not yet |
@@ -54,6 +56,7 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Microsoft AI for Humanitarian Action](https://research.ubc.ca/microsoft-ai-humantiarian-action) | Microsoft | Not stated | - | not yet |
 | [Microsoft for Nonprofits (Azure credits)](https://nonprofit.microsoft.com/en-us/getting-started) | Microsoft | Up to $2,000/yr Azure credits, M365 licences | - | not yet |
 | [Mozilla Technology Fund](https://impactcatalyst.substack.com/p/us-grant-opportunities-tech-for-good) | Mozilla | Up to $50,000 | - | not yet |
+| [NHTSA Data Driven Approaches to Crime and Traffic Safety Program](https://us.fundsforngos.org/type-of-grantgrant/nhtsa-data-driven-approaches-to-crime-and-traffic-safety-program/) |  |  | - | not yet |
 | [Ohio State Bar Foundation Grant Program for non profit organization](https://us.fundsforngos.org/type-of-grantgrant/ohio-state-bar-foundation-grant-program-for-non-profit-organization/) |  |  | - | not yet |
 | [OJP: Special Attorneys Program](https://us.fundsforngos.org/type-of-grantgrant/ojp-special-attorneys-program/) | Bureau of Justice Assistance |  | All States | not yet |
 | [Piscataqua Region Environmental Planning Assessment Grant Program (Maine and New Hampshire)](https://us.fundsforngos.org/type-of-grantgrant/piscataqua-region-environmental-planning-assessment-grant-program-maine-and-new-hampshire/) |  |  | - | not yet |
@@ -69,11 +72,13 @@ Listings are leads, not endorsements or awards. Rows marked "not yet" come from 
 | [Solomon Valley Community Foundation Grant Program in Kansas](https://us.fundsforngos.org/type-of-grantgrant/solomon-valley-community-foundation-grant-program-in-kansas/) | Solomon Valley Community Foundation | Not Available | Kansas | not yet |
 | [Student Led Unity Grant Program (California)](https://us.fundsforngos.org/type-of-grantgrant/student-led-unity-grant-program-california/) | City of San Pablo |  | California | not yet |
 | [Submit Applications for Community Resilience Fund (Indiana, Illinois)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-community-resilience-fund-indiana-illinois/) |  |  | - | not yet |
+| [Submit Applications for for Chelsea Community Foundation Grants (Michigan)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-for-chelsea-community-foundation-grants-michigan/) |  |  | - | not yet |
 | [Submit Applications for SisterFund (Virginia)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-sisterfund-virginia/) |  |  | - | not yet |
 | [Submit Applications for Small Grant Program – New York](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-small-grant-program-new-york/) |  |  | - | not yet |
 | [Submit Applications for Vision Arts Grant Program (Oklahoma)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-vision-arts-grant-program-oklahoma/) | City of Tulsa |  | Oklahoma | not yet |
 | [Submit Applications Youth Advisory Council Grants (Michigan)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-youth-advisory-council-grants-michigan/) |  |  | - | not yet |
 | [The Meadows Foundation Grants in Texas](https://us.fundsforngos.org/type-of-grantgrant/the-meadows-foundation-grants-in-texas/) | The Meadows Foundation | Not Available | Texas | not yet |
+| [The Quinnipiac River Fund 2027(Connecticut)](https://us.fundsforngos.org/type-of-grantgrant/the-quinnipiac-river-fund-2027connecticut/) | The Community Foundation for Greater New Haven |  | Connecticut | not yet |
 | [UNICEF Venture Fund](https://www.impactopen.org/opportunities/unicef-venture-fund) | UNICEF | Up to $100K equity-free | - | not yet |
 | [Valley Arts Initiative 2027 (Minnesota and Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/valley-arts-initiative-2027-minnesota-and-wisconsin/) |  |  | - | not yet |
 | [Virginia: External Agency Grant Program](https://us.fundsforngos.org/type-of-grantgrant/virginia-external-agency-grant-program/) | City of Roanoke | $100,000 to $500,000 | County: All Counties | not yet |

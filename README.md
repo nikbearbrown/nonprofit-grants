@@ -1,12 +1,12 @@
 # Nonprofit grants
 
 An open list of small grants, technology credits and fellowships that a nonprofit could apply for. It is
-not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-23.
+not limited to one organization: most rows will not fit you, and some will fit well. Updated 2026-12-24.
 
 Listings are leads, not endorsements or awards. Rows marked "not yet" come from aggregator sites: read the funder's own page before applying. Dates are sponsor deadlines as listed by the source. This list does not
 apply for anything on anyone's behalf.
 
-**171** open with a deadline · **78** rolling or no deadline stated · **110** international ·
+**174** open with a deadline · **83** rolling or no deadline stated · **111** international ·
 **5** leads from news sources · **82** closed (kept for next year's cycle).
 
 Humanitarians AI keeps its own shortlist in [hai-grants](https://github.com/nikbearbrown/hai-grants); the rows
@@ -42,6 +42,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-01-04 | [The San Marcos Community Foundation Grant Program – California](https://us.fundsforngos.org/type-of-grantgrant/the-san-marcos-community-foundation-grant-program-california/) | The San Marcos Community Foundation | Not Available | California | not yet |
 | 2027-01-05 | [Applications Open for Student Art Scholarship (Texas)](https://us.fundsforngos.org/type-of-grantscholarship/applications-open-for-student-art-scholarship-texas/) | The Woodlands Arts Council (TWAC) | $1000 to $10,000 | Texas | not yet |
 | 2027-01-05 | [Apply now for Arts Access Grant Program (Minnesota)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-arts-access-grant-program-minnesota/) | Region 2 Arts Council | $1000 to $10,000 | Minnesota | not yet |
+| 2027-01-05 | [Apply Now for HEI Summer Fellowship Program 2027](https://us.fundsforngos.org/type-of-grantfellowship/apply-now-for-hei-summer-fellowship-program-2027/) | Health Effects Institute | $1000 to $10,000 | All States | not yet |
 | 2027-01-06 | [Apply now for Community Fund (Massachusetts)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-fund-massachusetts/) | Cambridge Community Foundation | Not Available | Massachusetts | not yet |
 | 2027-01-06 | [Apply now for Raleigh Arts Commission Grants (North Carolina)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-raleigh-arts-commission-grants-north-carolina/) | City of Raleigh | Not Mentioned | North Carolina | not yet |
 | 2027-01-07 | [Florida: Community Investment Grants 2027-2028](https://us.fundsforngos.org/type-of-grantgrant/florida-community-investment-grants-2027-2028/) | United Way of Collier and the Keys | Not Available […] The post Florida: Community Investment Grants 2027-2028 first appeared on fundsforNGOs - United States . | Florida | not yet |
@@ -64,6 +65,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-01-10 | [Applications Open for Farm Grants (Georgia)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-farm-grants-georgia/) | Food Well Alliance | $10,000 to $100,000 | Georgia | not yet |
 | 2027-01-10 | [Submit Applications for Otto Schoitz Foundation Grant Program (Iowa)](https://us.fundsforngos.org/type-of-grantgrant/submit-applications-for-otto-schoitz-foundation-grant-program-iowa/) | Otto Schoitz Foundation | Not Mentioned | Iowa | not yet |
 | 2027-01-11 | [Illinois: DKG Mini Grant Program](https://us.fundsforngos.org/type-of-grantgrant/illinois-dkg-mini-grant-program/) | Community Foundation of Northern Illinois | Not Available | Illinois | not yet |
+| 2027-01-12 | [Applications Open for Verge Fellowship (Ohio)](https://us.fundsforngos.org/type-of-grantfellowship/applications-open-for-verge-fellowship-ohio/) | Cleveland Arts Prize | $1000 to $10,000 | Ohio | not yet |
 | 2027-01-13 | [Call for Applications for Creative Forces Grant Program](https://us.fundsforngos.org/type-of-grantgrant/call-for-applications-for-creative-forces-grant-program/) | Mid-America Arts Alliance | $10,000 to $100,000 Grant […] The post Call for Applications for Creative Forces Grant Program first appeared on fundsforNGOs - United States . | All States | not yet |
 | 2027-01-13 | [Community Development Block Grant in California](https://us.fundsforngos.org/type-of-grantgrant/community-development-block-grant-in-california/) | City of Palo Alto | Not Available | California | not yet |
 | 2027-01-13 | [Request for Applications for Aquatic & Recreation Center Level 5 Grants (California)](https://us.fundsforngos.org/type-of-grantgrant/request-for-applications-for-aquatic-recreation-center-level-5-grants-california/) | City of West Hollywood | Not Available […] The post Request for Applications for Aquatic & Recreation Center Level 5 Grants (California) first appeared on fundsforNGOs - United States . | California | not yet |
@@ -80,6 +82,7 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 | 2027-01-15 | [Applications Open for StartUp Program Grants – Delaware](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-startup-program-grants-delaware/) | Delaware Division of the Arts | $1000 to $10,000 | Delaware | not yet |
 | 2027-01-15 | [Applications Open for Trumbull Memorial Health Foundation – Ohio](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-trumbull-memorial-health-foundation-ohio/) | Trumbull Memorial Health Foundation | $10,000 to $100,000 | Ohio | not yet |
 | 2027-01-15 | [Applications open for Youth Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/applications-open-for-youth-grant-program-wisconsin/) | Oshkosh Area Community Foundation | $1000 to $10,000 | Wisconsin | not yet |
+| 2027-01-15 | [Apply now for Anschutz Family Foundation Grants (Colorado)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-anschutz-family-foundation-grants-colorado/) | Anschutz Family Foundation | $1000 to $10,000 | Colorado | not yet |
 | 2027-01-15 | [Apply now for Capacity Building Project Program (New York)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-capacity-building-project-program-new-york/) | University of Rochester Environmental Health Sciences Center (EHSC) | $1000 to $10,000 | New York | not yet |
 | 2027-01-15 | [Apply now for Community Grant Program (Wisconsin)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-community-grant-program-wisconsin/) | Eau Claire Community Foundation (ECCF) | $10,000 to $100,000 | Wisconsin | not yet |
 | 2027-01-15 | [Apply now for Douglas Community Fund (Oregon)](https://us.fundsforngos.org/type-of-grantgrant/apply-now-for-douglas-community-fund-oregon/) | Oregon Community Foundation | $1000 to $10,000 | Oregon | not yet |
@@ -190,10 +193,10 @@ that fit its work (14 today) are in [data/hai-relevant.json](data/hai-relevant.j
 
 ## Browse another way
 
-- [Rolling or no deadline stated](lists/rolling.md) (78): credits, programs and calls with no posted date
+- [Rolling or no deadline stated](lists/rolling.md) (83): credits, programs and calls with no posted date
 - [By topic](topics/README.md): education, health, arts, technology and more
 - [By state](lists/by-state.md): where the funder or program is based, for state and local programs
-- [International](lists/international.md) (110): calls from outside the US; deadlines not parsed
+- [International](lists/international.md) (111): calls from outside the US; deadlines not parsed
 - [Leads from news sources](lists/leads.md) (5): articles about funding, not applications
 - [Closed](lists/closed.md) (82): past deadlines, useful for planning next cycle
 - [Funder locations](data/funder-locations.json): addresses and coordinates for named funders, collected by AI agents and all unreviewed
